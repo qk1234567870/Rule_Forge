@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.swin.edu.au",
+        "rocky-linux-australia-southeast1.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-australia-southeast2.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

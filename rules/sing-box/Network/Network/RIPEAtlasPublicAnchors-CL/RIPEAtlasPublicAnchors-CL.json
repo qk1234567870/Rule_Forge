@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cl-ccp-as64112.anchors.atlas.ripe.net",
+        "cl-scl-as20015-client.anchors.atlas.ripe.net",
+        "cl-scl-as27678.anchors.atlas.ripe.net",
+        "cl-scl-as28120.anchors.atlas.ripe.net",
+        "cl-scl-as36236.anchors.atlas.ripe.net",
+        "cl-scl-as42473.anchors.atlas.ripe.net",
+        "cl-scl-as52511.anchors.atlas.ripe.net",
+        "cl-scl-as64112.anchors.atlas.ripe.net",
+        "cl-vap-as61506.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

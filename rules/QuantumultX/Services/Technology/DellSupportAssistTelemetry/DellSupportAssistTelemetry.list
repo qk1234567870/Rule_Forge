@@ -1,0 +1,4 @@
+host,agent.api.astra.dell.com,proxy
+host,api.agent.dcca.dell.com,proxy
+host,csgdtm-svc-agent.dell.com,proxy
+host,hb.apis.dell.com,proxy

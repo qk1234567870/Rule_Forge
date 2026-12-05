@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,networkmanager-fips.us-west-2.amazonaws.com"
+  - "DOMAIN,networkmanager-fips.us-west-2.api.aws"
+  - "DOMAIN,networkmanager.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,networkmanager.us-gov-west-1.api.aws"
+  - "DOMAIN,networkmanager.us-west-2.amazonaws.com"
+  - "DOMAIN,networkmanager.us-west-2.api.aws"

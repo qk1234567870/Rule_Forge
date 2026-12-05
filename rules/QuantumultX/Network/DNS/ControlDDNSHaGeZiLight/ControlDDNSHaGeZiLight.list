@@ -1,0 +1,5 @@
+host,x-hagezi-light.freedns.controld.com,proxy
+ip-cidr,76.76.2.37/32,proxy
+ip-cidr,76.76.10.37/32,proxy
+ip6-cidr,2606:1a40::37/128,proxy
+ip6-cidr,2606:1a40:1::37/128,proxy

@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ao-lad-as37468.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

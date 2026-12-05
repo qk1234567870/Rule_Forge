@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ankiweb.net",
+        "sync.ankiweb.net",
+        "sync2.ankiweb.net"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.ankiweb\\.net$"
+      ]
+    }
+  ]
+}

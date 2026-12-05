@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "be-anr-as2611-client.anchors.atlas.ripe.net",
+        "be-bru-as204059.anchors.atlas.ripe.net",
+        "be-dgb-as8368.anchors.atlas.ripe.net",
+        "be-leu-as39923.anchors.atlas.ripe.net",
+        "be-lln-as2611-client.anchors.atlas.ripe.net",
+        "be-zav-as212882.anchors.atlas.ripe.net",
+        "be-zav-as39923.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

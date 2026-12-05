@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gentoo-mirror.nog.net.za",
+        "gentoo.dimensiondata.com",
+        "gentoo.uls.co.za",
+        "mirror.ufs.ac.za",
+        "setebos.za.ext.planetunix.net",
+        "za.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

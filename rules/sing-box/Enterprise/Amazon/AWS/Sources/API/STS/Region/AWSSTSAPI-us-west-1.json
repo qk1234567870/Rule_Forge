@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sts-fips.us-west-1.amazonaws.com",
+        "sts-fips.us-west-1.api.aws",
+        "sts.us-west-1.amazonaws.com",
+        "sts.us-west-1.api.aws"
+      ]
+    }
+  ]
+}

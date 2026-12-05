@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "www.canva.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.canva\\-apps\\.com$",
+        "^.+\\.canva\\.ai$",
+        "^.+\\.canva\\.com$",
+        "^.+\\.canva\\.link$",
+        "^.+\\.canvacode\\.com$"
+      ]
+    }
+  ]
+}

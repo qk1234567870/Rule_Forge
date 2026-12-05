@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "alma.mirror.serversaustralia.com.au",
+        "almalinux.mirror.digitalpacific.com.au",
+        "bne.aws.repo.almalinux.org",
+        "ftp.swin.edu.au",
+        "gsl-syd.mm.fcix.net",
+        "mirror.aarnet.edu.au",
+        "mirror.internet.asn.au",
+        "mirror.lchs.network",
+        "mirrors.xtom.au",
+        "per.aws.repo.almalinux.org",
+        "syd.mirror.rackspace.com"
+      ]
+    }
+  ]
+}

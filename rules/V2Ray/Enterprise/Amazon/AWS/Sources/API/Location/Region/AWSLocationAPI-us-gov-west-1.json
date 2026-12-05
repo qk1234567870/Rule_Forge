@@ -1,0 +1,14 @@
+[
+  "full:geofencing.geo-fips.us-gov-west-1.amazonaws.com",
+  "full:geofencing.geo.us-gov-west-1.amazonaws.com",
+  "full:maps.geo-fips.us-gov-west-1.amazonaws.com",
+  "full:maps.geo.us-gov-west-1.amazonaws.com",
+  "full:metadata.geo-fips.us-gov-west-1.amazonaws.com",
+  "full:metadata.geo.us-gov-west-1.amazonaws.com",
+  "full:places.geo-fips.us-gov-west-1.amazonaws.com",
+  "full:places.geo.us-gov-west-1.amazonaws.com",
+  "full:routes.geo-fips.us-gov-west-1.amazonaws.com",
+  "full:routes.geo.us-gov-west-1.amazonaws.com",
+  "full:tracking.geo-fips.us-gov-west-1.amazonaws.com",
+  "full:tracking.geo.us-gov-west-1.amazonaws.com"
+]

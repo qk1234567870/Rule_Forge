@@ -1,0 +1,4 @@
+IP-CIDR,18.96.11.0/24,no-resolve
+IP-CIDR6,2600:1f22:e::/64,no-resolve
+IP-CIDR6,2600:1f22:e:1::/64,no-resolve
+IP-CIDR6,2600:1f22:e:2::/64,no-resolve

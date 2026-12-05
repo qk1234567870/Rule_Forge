@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "artfiles.org",
+        "ftp.fau.de",
+        "ftp.halifax.rwth-aachen.de",
+        "ftp.hostserver.de",
+        "ftp.spline.de",
+        "mirror.junda.nl"
+      ]
+    }
+  ]
+}

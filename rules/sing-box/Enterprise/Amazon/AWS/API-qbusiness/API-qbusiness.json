@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "qbusiness.af-south-1.api.aws",
+        "qbusiness.ap-east-1.api.aws",
+        "qbusiness.ap-east-2.amazonaws.com",
+        "qbusiness.ap-northeast-1.api.aws",
+        "qbusiness.ap-northeast-2.api.aws",
+        "qbusiness.ap-northeast-3.api.aws",
+        "qbusiness.ap-south-1.api.aws",
+        "qbusiness.ap-south-2.api.aws",
+        "qbusiness.ap-southeast-1.api.aws",
+        "qbusiness.ap-southeast-2.api.aws",
+        "qbusiness.ap-southeast-3.api.aws",
+        "qbusiness.ap-southeast-4.api.aws",
+        "qbusiness.ap-southeast-5.api.aws",
+        "qbusiness.ap-southeast-6.amazonaws.com",
+        "qbusiness.ap-southeast-7.api.aws",
+        "qbusiness.ca-central-1.api.aws",
+        "qbusiness.ca-west-1.api.aws",
+        "qbusiness.cn-north-1.api.amazonwebservices.com.cn",
+        "qbusiness.cn-northwest-1.api.amazonwebservices.com.cn",
+        "qbusiness.eu-central-1.api.aws",
+        "qbusiness.eu-central-2.api.aws",
+        "qbusiness.eu-north-1.api.aws",
+        "qbusiness.eu-south-1.api.aws",
+        "qbusiness.eu-south-2.api.aws",
+        "qbusiness.eu-west-1.api.aws",
+        "qbusiness.eu-west-2.api.aws",
+        "qbusiness.eu-west-3.api.aws",
+        "qbusiness.eusc-de-east-1.amazonaws.eu",
+        "qbusiness.il-central-1.api.aws",
+        "qbusiness.me-central-1.api.aws",
+        "qbusiness.me-south-1.api.aws",
+        "qbusiness.mx-central-1.api.aws",
+        "qbusiness.sa-east-1.api.aws",
+        "qbusiness.us-east-1.api.aws",
+        "qbusiness.us-east-2.api.aws",
+        "qbusiness.us-gov-east-1.api.aws",
+        "qbusiness.us-gov-west-1.api.aws",
+        "qbusiness.us-west-1.api.aws",
+        "qbusiness.us-west-2.api.aws"
+      ]
+    }
+  ]
+}

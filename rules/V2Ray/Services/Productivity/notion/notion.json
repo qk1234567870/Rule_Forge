@@ -1,0 +1,21 @@
+[
+  "full:api.notion.com",
+  "full:app.notion.com",
+  "full:audioprocessor.app.notion.com",
+  "full:desktop-release.notion-static.com",
+  "full:img.notionusercontent.com",
+  "full:notion-custom.com",
+  "full:notion.com",
+  "full:notion.site",
+  "full:notion.so",
+  "full:notionusercontent.com",
+  "full:secure.notion-static.com",
+  "domain:notion-static.com",
+  "domain:notion-status.com",
+  "domain:notion.com",
+  "domain:notion.new",
+  "domain:notion.site",
+  "domain:notion.so",
+  "domain:notionusercontent.com",
+  "regexp:^.+\\.notion\\.com$"
+]

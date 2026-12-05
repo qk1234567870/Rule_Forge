@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fr.mirrors.cicku.me",
+        "gentoo.mirrors.ovh.net",
+        "mirror.ibcp.fr",
+        "mirrors.ircam.fr",
+        "mirrors.soeasyto.com",
+        "nereid.fr.ext.planetunix.net"
+      ]
+    }
+  ]
+}

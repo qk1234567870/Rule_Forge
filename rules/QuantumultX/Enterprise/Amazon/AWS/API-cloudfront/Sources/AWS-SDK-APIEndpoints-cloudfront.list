@@ -1,0 +1,2 @@
+host,cloudfront.amazonaws.com,proxy
+host,cloudfront.cn-northwest-1.amazonaws.com.cn,proxy

@@ -1,0 +1,5 @@
+[
+  "regexp:^.+\\.figma\\-gov\\.com$",
+  "regexp:^.+\\.figma\\-gov\\.site$",
+  "regexp:^.+\\.makeproxy\\-c\\.figma\\-gov\\.site$"
+]

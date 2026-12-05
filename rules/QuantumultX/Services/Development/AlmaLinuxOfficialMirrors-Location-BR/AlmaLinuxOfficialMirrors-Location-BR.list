@@ -1,0 +1,4 @@
+host,almalinux-mirror.unifique.cloud,proxy
+host,for.aws.repo.almalinux.org,proxy
+host,mirror.uepg.br,proxy
+host,mirrors.rda.poa.br,proxy

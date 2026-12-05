@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,ftp.swin.edu.au"
+  - "DOMAIN,rocky-linux-australia-southeast1.production.gcp.mirrors.ctrliq.cloud"
+  - "DOMAIN,rocky-linux-australia-southeast2.production.gcp.mirrors.ctrliq.cloud"

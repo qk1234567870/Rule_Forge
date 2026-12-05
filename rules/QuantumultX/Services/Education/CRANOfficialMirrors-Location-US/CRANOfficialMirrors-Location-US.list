@@ -1,0 +1,11 @@
+host,archive.linux.duke.edu,proxy
+host,cloud.r-project.org,proxy
+host,cran.case.edu,proxy
+host,cran.mirrors.hoobly.com,proxy
+host,cran.wustl.edu,proxy
+host,ftp.osuosl.org,proxy
+host,lib.stat.cmu.edu,proxy
+host,mirror.chpc.utah.edu,proxy
+host,mirror.its.umich.edu,proxy
+host,mirrors.cicku.me,proxy
+host,mirrors.nics.utk.edu,proxy

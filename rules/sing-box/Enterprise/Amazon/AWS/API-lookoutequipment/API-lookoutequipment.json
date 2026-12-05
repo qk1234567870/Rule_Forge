@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "lookoutequipment.ap-northeast-2.amazonaws.com",
+        "lookoutequipment.eu-west-1.amazonaws.com",
+        "lookoutequipment.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

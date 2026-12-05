@@ -1,0 +1,5 @@
+host,x-1hosts-xtra.freedns.controld.com,proxy
+ip-cidr,76.76.2.48/32,proxy
+ip-cidr,76.76.10.48/32,proxy
+ip6-cidr,2606:1a40::48/128,proxy
+ip6-cidr,2606:1a40:1::48/128,proxy

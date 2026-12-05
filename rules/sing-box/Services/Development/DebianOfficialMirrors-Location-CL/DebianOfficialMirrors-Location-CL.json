@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian-mirror.puq.apoapsis.cl",
+        "ftp.cl.debian.org",
+        "mirror.hnd.cl",
+        "mirror.insacom.cl"
+      ]
+    }
+  ]
+}

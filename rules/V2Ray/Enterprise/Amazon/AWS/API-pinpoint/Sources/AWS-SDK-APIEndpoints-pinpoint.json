@@ -1,0 +1,20 @@
+[
+  "full:pinpoint-fips.ca-central-1.amazonaws.com",
+  "full:pinpoint-fips.us-east-1.amazonaws.com",
+  "full:pinpoint-fips.us-east-2.amazonaws.com",
+  "full:pinpoint-fips.us-gov-west-1.amazonaws.com",
+  "full:pinpoint-fips.us-west-2.amazonaws.com",
+  "full:pinpoint.ap-northeast-1.amazonaws.com",
+  "full:pinpoint.ap-northeast-2.amazonaws.com",
+  "full:pinpoint.ap-south-1.amazonaws.com",
+  "full:pinpoint.ap-southeast-1.amazonaws.com",
+  "full:pinpoint.ap-southeast-2.amazonaws.com",
+  "full:pinpoint.ca-central-1.amazonaws.com",
+  "full:pinpoint.eu-central-1.amazonaws.com",
+  "full:pinpoint.eu-west-1.amazonaws.com",
+  "full:pinpoint.eu-west-2.amazonaws.com",
+  "full:pinpoint.us-east-1.amazonaws.com",
+  "full:pinpoint.us-east-2.amazonaws.com",
+  "full:pinpoint.us-gov-west-1.amazonaws.com",
+  "full:pinpoint.us-west-2.amazonaws.com"
+]

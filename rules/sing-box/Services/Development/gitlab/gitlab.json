@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+        "gitlab.com",
+        "registry.gitlab.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "gitlab-static.net",
+        "gitlab.com",
+        "gitlab.io",
+        "gitlab.net"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.cdn\\.registry\\.gitlab\\-static\\.net$",
+        "^.+\\.gitlab\\-static\\.net$",
+        "^.+\\.gitlab\\.com$",
+        "^.+\\.gitlab\\.io$",
+        "^.+\\.gitlab\\.net$"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "networkmanager-fips.us-west-2.amazonaws.com",
+        "networkmanager-fips.us-west-2.api.aws",
+        "networkmanager.us-gov-west-1.amazonaws.com",
+        "networkmanager.us-gov-west-1.api.aws",
+        "networkmanager.us-west-2.amazonaws.com",
+        "networkmanager.us-west-2.api.aws"
+      ]
+    }
+  ]
+}

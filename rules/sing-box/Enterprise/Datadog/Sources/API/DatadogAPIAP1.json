@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.ap1.datadoghq.com"
+      ]
+    }
+  ]
+}

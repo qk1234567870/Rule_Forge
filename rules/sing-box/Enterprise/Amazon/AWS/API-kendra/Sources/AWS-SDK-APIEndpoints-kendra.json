@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kendra-fips.ca-central-1.amazonaws.com",
+        "kendra-fips.us-east-1.amazonaws.com",
+        "kendra-fips.us-east-2.amazonaws.com",
+        "kendra-fips.us-gov-west-1.amazonaws.com",
+        "kendra-fips.us-west-2.amazonaws.com",
+        "kendra.ap-northeast-1.amazonaws.com",
+        "kendra.ap-south-1.amazonaws.com",
+        "kendra.ap-southeast-1.amazonaws.com",
+        "kendra.ap-southeast-2.amazonaws.com",
+        "kendra.ca-central-1.amazonaws.com",
+        "kendra.eu-west-1.amazonaws.com",
+        "kendra.eu-west-2.amazonaws.com",
+        "kendra.us-east-1.amazonaws.com",
+        "kendra.us-east-2.amazonaws.com",
+        "kendra.us-gov-west-1.amazonaws.com",
+        "kendra.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mirror.globo.tech",
+        "almalinux.savoirfairelinux.net",
+        "mirror.cpsc.ucalgary.ca",
+        "mirror.csclub.uwaterloo.ca",
+        "mirror.mtl2.ca.leaseweb.net",
+        "mirror.rcg.sfu.ca",
+        "muug.ca"
+      ]
+    }
+  ]
+}

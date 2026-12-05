@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "family-filter-dns.cleanbrowsing.org"
+      ]
+    },
+    {
+      "ip_cidr": [
+        "185.228.168.168/32",
+        "185.228.169.168/32",
+        "2a0d:2a00:1::/128",
+        "2a0d:2a00:2::/128"
+      ]
+    }
+  ]
+}

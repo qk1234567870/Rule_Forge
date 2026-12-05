@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "lt-sqq-as16125.anchors.atlas.ripe.net",
+        "lt-sqq-as25406.anchors.atlas.ripe.net",
+        "lt-vil-as15419.anchors.atlas.ripe.net",
+        "lt-vil-as15440.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN,a.trellocdn.com"
+  - "DOMAIN-REGEX,^.+\\.butlerfortrello\\.com$"
+  - "DOMAIN-REGEX,^.+\\.trello\\.com$"
+  - "DOMAIN-REGEX,^.+\\.trello\\.services$"
+  - "DOMAIN-REGEX,^.+\\.trellostatus\\.com$"

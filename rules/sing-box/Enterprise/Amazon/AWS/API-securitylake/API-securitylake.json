@@ -1,0 +1,38 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "securitylake-fips.us-east-1.amazonaws.com",
+        "securitylake-fips.us-east-1.api.aws",
+        "securitylake-fips.us-east-2.amazonaws.com",
+        "securitylake-fips.us-east-2.api.aws",
+        "securitylake-fips.us-west-1.amazonaws.com",
+        "securitylake-fips.us-west-1.api.aws",
+        "securitylake-fips.us-west-2.amazonaws.com",
+        "securitylake-fips.us-west-2.api.aws",
+        "securitylake.ap-northeast-1.amazonaws.com",
+        "securitylake.ap-northeast-2.amazonaws.com",
+        "securitylake.ap-northeast-3.amazonaws.com",
+        "securitylake.ap-south-1.amazonaws.com",
+        "securitylake.ap-southeast-1.amazonaws.com",
+        "securitylake.ap-southeast-2.amazonaws.com",
+        "securitylake.ca-central-1.amazonaws.com",
+        "securitylake.eu-central-1.amazonaws.com",
+        "securitylake.eu-north-1.amazonaws.com",
+        "securitylake.eu-west-1.amazonaws.com",
+        "securitylake.eu-west-2.amazonaws.com",
+        "securitylake.eu-west-3.amazonaws.com",
+        "securitylake.sa-east-1.amazonaws.com",
+        "securitylake.us-east-1.amazonaws.com",
+        "securitylake.us-east-2.amazonaws.com",
+        "securitylake.us-gov-east-1.amazonaws.com",
+        "securitylake.us-gov-east-1.api.aws",
+        "securitylake.us-gov-west-1.amazonaws.com",
+        "securitylake.us-gov-west-1.api.aws",
+        "securitylake.us-west-1.amazonaws.com",
+        "securitylake.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

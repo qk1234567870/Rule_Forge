@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN,x-stevenblack.freedns.controld.com"
+  - "IP-CIDR,76.76.2.35/32,no-resolve"
+  - "IP-CIDR,76.76.10.35/32,no-resolve"
+  - "IP-CIDR6,2606:1a40::35/128,no-resolve"
+  - "IP-CIDR6,2606:1a40:1::35/128,no-resolve"

@@ -1,0 +1,8 @@
+[
+  "full:attachments.office365-net.cn",
+  "full:partner.outlook.cn",
+  "regexp:^.+\\.mail\\.protection\\.partner\\.outlook\\.cn$",
+  "regexp:^.+\\.partner\\.outlook\\.cn$",
+  "regexp:^.+\\.protection\\.partner\\.outlook\\.cn$",
+  "regexp:^.+\\.sovcloud\\-mx\\.cn$"
+]

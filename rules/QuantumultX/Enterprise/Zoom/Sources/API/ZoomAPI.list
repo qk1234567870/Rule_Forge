@@ -1,0 +1,9 @@
+host,api-au.zoom.us,proxy
+host,api-ca.zoom.us,proxy
+host,api-eu.zoom.us,proxy
+host,api-in.zoom.us,proxy
+host,api-sa.zoom.us,proxy
+host,api-sg.zoom.us,proxy
+host,api-uk.zoom.us,proxy
+host,api-us.zoom.us,proxy
+host,api.zoom.us,proxy

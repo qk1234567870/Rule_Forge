@@ -1,0 +1,11 @@
+host,alma.mirror.serversaustralia.com.au,proxy
+host,almalinux.mirror.digitalpacific.com.au,proxy
+host,bne.aws.repo.almalinux.org,proxy
+host,ftp.swin.edu.au,proxy
+host,gsl-syd.mm.fcix.net,proxy
+host,mirror.aarnet.edu.au,proxy
+host,mirror.internet.asn.au,proxy
+host,mirror.lchs.network,proxy
+host,mirrors.xtom.au,proxy
+host,per.aws.repo.almalinux.org,proxy
+host,syd.mirror.rackspace.com,proxy

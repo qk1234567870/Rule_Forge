@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mirrors.ovh.net",
+        "fr2.rpmfind.net",
+        "ftp.lip6.fr",
+        "mirror.in2p3.fr"
+      ]
+    }
+  ]
+}

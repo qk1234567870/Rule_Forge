@@ -1,0 +1,6 @@
+host,device.autopatch.microsoft.com,proxy
+host,devicelistenerprod.microsoft.com,proxy
+host,devicelistenprod.eudb.microsoft.com,proxy
+host,mmdcustomer.microsoft.com,proxy
+host,mmdls.microsoft.com,proxy
+host,services.autopatch.microsoft.com,proxy

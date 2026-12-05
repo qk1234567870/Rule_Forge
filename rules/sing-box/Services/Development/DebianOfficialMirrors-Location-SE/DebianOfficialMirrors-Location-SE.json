@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cdimage.debian.org",
+        "debian.lth.se",
+        "debian.mirror.su.se",
+        "ftp.acc.umu.se",
+        "ftp.se.debian.org",
+        "ftpmirror1.infania.net",
+        "mirror.braindrainlan.nu",
+        "mirror.retropc.se",
+        "mirror.zyner.org",
+        "mirrors.glesys.net"
+      ]
+    }
+  ]
+}

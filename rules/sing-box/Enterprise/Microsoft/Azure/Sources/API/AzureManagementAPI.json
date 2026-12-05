@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "management.azure.com",
+        "management.chinacloudapi.cn",
+        "management.core.chinacloudapi.cn",
+        "management.core.usgovcloudapi.net",
+        "management.core.windows.net",
+        "management.usgovcloudapi.net"
+      ]
+    }
+  ]
+}

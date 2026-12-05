@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "learn.swayam2.ac.in",
+        "nptel.ac.in",
+        "swayam.gov.in",
+        "swayamplus.education.gov.in"
+      ]
+    }
+  ]
+}

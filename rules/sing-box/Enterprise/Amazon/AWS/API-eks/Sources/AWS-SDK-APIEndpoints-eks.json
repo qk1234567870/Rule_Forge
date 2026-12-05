@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "eks.af-south-1.amazonaws.com",
+        "eks.ap-east-1.amazonaws.com",
+        "eks.ap-east-2.amazonaws.com",
+        "eks.ap-northeast-1.amazonaws.com",
+        "eks.ap-northeast-2.amazonaws.com",
+        "eks.ap-northeast-3.amazonaws.com",
+        "eks.ap-south-1.amazonaws.com",
+        "eks.ap-south-2.amazonaws.com",
+        "eks.ap-southeast-1.amazonaws.com",
+        "eks.ap-southeast-2.amazonaws.com",
+        "eks.ap-southeast-3.amazonaws.com",
+        "eks.ap-southeast-4.amazonaws.com",
+        "eks.ap-southeast-5.amazonaws.com",
+        "eks.ap-southeast-6.amazonaws.com",
+        "eks.ap-southeast-7.amazonaws.com",
+        "eks.ca-central-1.amazonaws.com",
+        "eks.ca-west-1.amazonaws.com",
+        "eks.cn-north-1.amazonaws.com.cn",
+        "eks.cn-northwest-1.amazonaws.com.cn",
+        "eks.eu-central-1.amazonaws.com",
+        "eks.eu-central-2.amazonaws.com",
+        "eks.eu-north-1.amazonaws.com",
+        "eks.eu-south-1.amazonaws.com",
+        "eks.eu-south-2.amazonaws.com",
+        "eks.eu-west-1.amazonaws.com",
+        "eks.eu-west-2.amazonaws.com",
+        "eks.eu-west-3.amazonaws.com",
+        "eks.eusc-de-east-1.amazonaws.eu",
+        "eks.il-central-1.amazonaws.com",
+        "eks.me-central-1.amazonaws.com",
+        "eks.me-south-1.amazonaws.com",
+        "eks.mx-central-1.amazonaws.com",
+        "eks.sa-east-1.amazonaws.com",
+        "eks.us-east-1.amazonaws.com",
+        "eks.us-east-2.amazonaws.com",
+        "eks.us-gov-east-1.amazonaws.com",
+        "eks.us-gov-west-1.amazonaws.com",
+        "eks.us-west-1.amazonaws.com",
+        "eks.us-west-2.amazonaws.com",
+        "fips.eks.us-east-1.amazonaws.com",
+        "fips.eks.us-east-2.amazonaws.com",
+        "fips.eks.us-west-1.amazonaws.com",
+        "fips.eks.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

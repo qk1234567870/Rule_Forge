@@ -1,0 +1,11 @@
+payload:
+  - "DOMAIN,deb.nextgen.ch"
+  - "DOMAIN,debian.ethz.ch"
+  - "DOMAIN,ftp.ch.debian.org"
+  - "DOMAIN,linuxsoft.cern.ch"
+  - "DOMAIN,mirror.init7.net"
+  - "DOMAIN,mirror.iway.ch"
+  - "DOMAIN,mirror.sinavps.ch"
+  - "DOMAIN,mirror1.infomaniak.com"
+  - "DOMAIN,mirror2.infomaniak.com"
+  - "DOMAIN,pkg.adfinis-on-exoscale.ch"

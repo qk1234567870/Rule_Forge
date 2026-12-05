@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "messaging-chime-fips.us-east-1.amazonaws.com",
+        "messaging-chime.eu-central-1.amazonaws.com",
+        "messaging-chime.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

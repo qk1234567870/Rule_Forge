@@ -1,0 +1,45 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "codecommit-fips.ca-central-1.amazonaws.com",
+        "codecommit-fips.us-east-1.amazonaws.com",
+        "codecommit-fips.us-east-2.amazonaws.com",
+        "codecommit-fips.us-gov-east-1.amazonaws.com",
+        "codecommit-fips.us-gov-west-1.amazonaws.com",
+        "codecommit-fips.us-west-1.amazonaws.com",
+        "codecommit-fips.us-west-2.amazonaws.com",
+        "codecommit.af-south-1.amazonaws.com",
+        "codecommit.ap-east-1.amazonaws.com",
+        "codecommit.ap-northeast-1.amazonaws.com",
+        "codecommit.ap-northeast-2.amazonaws.com",
+        "codecommit.ap-northeast-3.amazonaws.com",
+        "codecommit.ap-south-1.amazonaws.com",
+        "codecommit.ap-south-2.amazonaws.com",
+        "codecommit.ap-southeast-1.amazonaws.com",
+        "codecommit.ap-southeast-2.amazonaws.com",
+        "codecommit.ap-southeast-3.amazonaws.com",
+        "codecommit.ca-central-1.amazonaws.com",
+        "codecommit.cn-north-1.amazonaws.com.cn",
+        "codecommit.cn-northwest-1.amazonaws.com.cn",
+        "codecommit.eu-central-1.amazonaws.com",
+        "codecommit.eu-north-1.amazonaws.com",
+        "codecommit.eu-south-1.amazonaws.com",
+        "codecommit.eu-west-1.amazonaws.com",
+        "codecommit.eu-west-2.amazonaws.com",
+        "codecommit.eu-west-3.amazonaws.com",
+        "codecommit.il-central-1.amazonaws.com",
+        "codecommit.me-central-1.amazonaws.com",
+        "codecommit.me-south-1.amazonaws.com",
+        "codecommit.sa-east-1.amazonaws.com",
+        "codecommit.us-east-1.amazonaws.com",
+        "codecommit.us-east-2.amazonaws.com",
+        "codecommit.us-gov-east-1.amazonaws.com",
+        "codecommit.us-gov-west-1.amazonaws.com",
+        "codecommit.us-west-1.amazonaws.com",
+        "codecommit.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

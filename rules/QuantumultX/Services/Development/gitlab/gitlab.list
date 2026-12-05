@@ -1,0 +1,12 @@
+host,gitlab-assets.oss-cn-hongkong.aliyuncs.com,proxy
+host,gitlab.com,proxy
+host,registry.gitlab.com,proxy
+host-suffix,gitlab-static.net,proxy
+host-suffix,gitlab.com,proxy
+host-suffix,gitlab.io,proxy
+host-suffix,gitlab.net,proxy
+host-wildcard,*.cdn.registry.gitlab-static.net,proxy
+host-wildcard,*.gitlab-static.net,proxy
+host-wildcard,*.gitlab.com,proxy
+host-wildcard,*.gitlab.io,proxy
+host-wildcard,*.gitlab.net,proxy

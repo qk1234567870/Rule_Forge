@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sl-fna-as209049.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

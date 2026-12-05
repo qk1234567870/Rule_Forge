@@ -1,0 +1,5 @@
+host,apt.datadoghq.com,proxy
+host,install.datadoghq.com,proxy
+host,keys.datadoghq.com,proxy
+host,windows-agent.datadoghq.com,proxy
+host,yum.datadoghq.com,proxy

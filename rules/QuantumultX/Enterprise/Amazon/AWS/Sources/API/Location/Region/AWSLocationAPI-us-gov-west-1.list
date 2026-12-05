@@ -1,0 +1,12 @@
+host,geofencing.geo-fips.us-gov-west-1.amazonaws.com,proxy
+host,geofencing.geo.us-gov-west-1.amazonaws.com,proxy
+host,maps.geo-fips.us-gov-west-1.amazonaws.com,proxy
+host,maps.geo.us-gov-west-1.amazonaws.com,proxy
+host,metadata.geo-fips.us-gov-west-1.amazonaws.com,proxy
+host,metadata.geo.us-gov-west-1.amazonaws.com,proxy
+host,places.geo-fips.us-gov-west-1.amazonaws.com,proxy
+host,places.geo.us-gov-west-1.amazonaws.com,proxy
+host,routes.geo-fips.us-gov-west-1.amazonaws.com,proxy
+host,routes.geo.us-gov-west-1.amazonaws.com,proxy
+host,tracking.geo-fips.us-gov-west-1.amazonaws.com,proxy
+host,tracking.geo.us-gov-west-1.amazonaws.com,proxy

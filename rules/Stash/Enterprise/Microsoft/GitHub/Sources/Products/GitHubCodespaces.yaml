@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-REGEX,^.+\\.api\\.github\\.com$"
+  - "DOMAIN-REGEX,^.+\\.azureedge\\.net$"
+  - "DOMAIN-REGEX,^.+\\.github\\.com$"
+  - "DOMAIN-REGEX,^.+\\.github\\.dev$"
+  - "DOMAIN-REGEX,^.+\\.microsoft\\.com$"
+  - "DOMAIN-REGEX,^.+\\.msecnd\\.net$"
+  - "DOMAIN-REGEX,^.+\\.visualstudio\\.com$"
+  - "DOMAIN-REGEX,^.+\\.vscode\\-webview\\.net$"
+  - "DOMAIN-REGEX,^.+\\.windows\\.net$"

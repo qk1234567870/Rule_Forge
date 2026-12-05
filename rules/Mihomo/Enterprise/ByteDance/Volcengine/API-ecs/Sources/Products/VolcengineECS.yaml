@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,ecs.ap-southeast-1.volcengineapi.com"
+  - "DOMAIN,ecs.ap-southeast-3.volcengineapi.com"
+  - "DOMAIN,ecs.cn-beijing.volcengineapi.com"
+  - "DOMAIN,ecs.cn-guangzhou.volcengineapi.com"
+  - "DOMAIN,ecs.cn-hongkong.volcengineapi.com"
+  - "DOMAIN,ecs.cn-shanghai.volcengineapi.com"

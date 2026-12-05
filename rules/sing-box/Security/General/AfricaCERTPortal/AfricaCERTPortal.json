@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cyberex.africacert.org",
+        "www.africacert.org"
+      ]
+    }
+  ]
+}

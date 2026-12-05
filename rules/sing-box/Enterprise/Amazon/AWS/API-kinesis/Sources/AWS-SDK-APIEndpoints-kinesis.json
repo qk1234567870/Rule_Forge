@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kinesis-fips.us-east-1.amazonaws.com",
+        "kinesis-fips.us-east-2.amazonaws.com",
+        "kinesis-fips.us-west-1.amazonaws.com",
+        "kinesis-fips.us-west-2.amazonaws.com",
+        "kinesis.af-south-1.amazonaws.com",
+        "kinesis.ap-east-1.amazonaws.com",
+        "kinesis.ap-east-2.amazonaws.com",
+        "kinesis.ap-northeast-1.amazonaws.com",
+        "kinesis.ap-northeast-2.amazonaws.com",
+        "kinesis.ap-northeast-3.amazonaws.com",
+        "kinesis.ap-south-1.amazonaws.com",
+        "kinesis.ap-south-2.amazonaws.com",
+        "kinesis.ap-southeast-1.amazonaws.com",
+        "kinesis.ap-southeast-2.amazonaws.com",
+        "kinesis.ap-southeast-3.amazonaws.com",
+        "kinesis.ap-southeast-4.amazonaws.com",
+        "kinesis.ap-southeast-5.amazonaws.com",
+        "kinesis.ap-southeast-6.amazonaws.com",
+        "kinesis.ap-southeast-7.amazonaws.com",
+        "kinesis.ca-central-1.amazonaws.com",
+        "kinesis.ca-west-1.amazonaws.com",
+        "kinesis.cn-north-1.amazonaws.com.cn",
+        "kinesis.cn-northwest-1.amazonaws.com.cn",
+        "kinesis.eu-central-1.amazonaws.com",
+        "kinesis.eu-central-2.amazonaws.com",
+        "kinesis.eu-north-1.amazonaws.com",
+        "kinesis.eu-south-1.amazonaws.com",
+        "kinesis.eu-south-2.amazonaws.com",
+        "kinesis.eu-west-1.amazonaws.com",
+        "kinesis.eu-west-2.amazonaws.com",
+        "kinesis.eu-west-3.amazonaws.com",
+        "kinesis.eusc-de-east-1.amazonaws.eu",
+        "kinesis.il-central-1.amazonaws.com",
+        "kinesis.me-central-1.amazonaws.com",
+        "kinesis.me-south-1.amazonaws.com",
+        "kinesis.mx-central-1.amazonaws.com",
+        "kinesis.sa-east-1.amazonaws.com",
+        "kinesis.us-east-1.amazonaws.com",
+        "kinesis.us-east-2.amazonaws.com",
+        "kinesis.us-gov-east-1.amazonaws.com",
+        "kinesis.us-gov-west-1.amazonaws.com",
+        "kinesis.us-west-1.amazonaws.com",
+        "kinesis.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

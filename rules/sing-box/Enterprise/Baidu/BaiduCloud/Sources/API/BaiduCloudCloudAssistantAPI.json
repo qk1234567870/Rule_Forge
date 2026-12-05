@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ca.bd.baidubce.com",
+        "ca.bj.baidubce.com",
+        "ca.fwh.baidubce.com",
+        "ca.gz.baidubce.com",
+        "ca.su.baidubce.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "notifications-contacts.us-east-1.api.aws"
+      ]
+    }
+  ]
+}

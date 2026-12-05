@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ir-thr-as204203.anchors.atlas.ripe.net",
+        "ir-thr-as39650.anchors.atlas.ripe.net",
+        "ir-thr-as49556.anchors.atlas.ripe.net",
+        "ir-thr-as59441.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.eu.ossplanet.net",
+        "rocky-linux-europe-north1.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

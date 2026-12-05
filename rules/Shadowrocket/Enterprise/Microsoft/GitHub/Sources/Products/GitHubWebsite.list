@@ -1,0 +1,5 @@
+DOMAIN-WILDCARD,*.github.com
+DOMAIN-WILDCARD,*.github.dev
+DOMAIN-WILDCARD,*.github.io
+DOMAIN-WILDCARD,*.githubassets.com
+DOMAIN-WILDCARD,*.githubusercontent.com

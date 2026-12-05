@@ -1,0 +1,6 @@
+host,debian.connesi.it,proxy
+host,debian.dynamica.it,proxy
+host,debian.mirror.garr.it,proxy
+host,ftp.it.debian.org,proxy
+host,ftp.linux.it,proxy
+host,mirror.units.it,proxy

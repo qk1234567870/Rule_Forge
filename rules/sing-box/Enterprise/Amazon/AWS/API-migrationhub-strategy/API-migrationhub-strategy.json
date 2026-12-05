@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "migrationhub-strategy.ap-northeast-1.amazonaws.com",
+        "migrationhub-strategy.ap-southeast-2.amazonaws.com",
+        "migrationhub-strategy.eu-central-1.amazonaws.com",
+        "migrationhub-strategy.eu-west-1.amazonaws.com",
+        "migrationhub-strategy.eu-west-2.amazonaws.com",
+        "migrationhub-strategy.us-east-1.amazonaws.com",
+        "migrationhub-strategy.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

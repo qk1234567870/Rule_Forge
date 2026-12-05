@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gallery.azure.com",
+        "gallery.chinacloudapi.cn",
+        "gallery.usgovcloudapi.net",
+        "portal.azure.cn",
+        "portal.azure.com",
+        "portal.azure.us"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "admin.microsoft.com",
+        "api.bap.microsoft.com",
+        "api.powerplatform.com",
+        "arc-emea.msn.com",
+        "arc.msn.com",
+        "augloop.svc.cloud.microsoft",
+        "browser.pipe.aria.microsoft.com",
+        "config.centro.core.microsoft",
+        "config.edge.skype.com",
+        "dc.services.visualstudio.com",
+        "ecs.office.com",
+        "eudb.ris.api.iris.microsoft.com",
+        "graph.microsoft.com",
+        "graph.windows.net",
+        "hubble.officeapps.live.com",
+        "js.monitor.azure.com",
+        "login.microsoft.com",
+        "login.microsoftonline.com",
+        "login.windows.net",
+        "management.azure.com",
+        "msmanaged-na.azure-apim.net",
+        "oness.microsoft.com",
+        "petrol.office.microsoft.com",
+        "res.cdn.office.net",
+        "ris.api.iris.microsoft.com",
+        "secure.aadcdn.microsoftonline-p.com"
+      ]
+    }
+  ]
+}

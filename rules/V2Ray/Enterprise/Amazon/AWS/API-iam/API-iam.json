@@ -1,0 +1,7 @@
+[
+  "full:iam-fips.amazonaws.com",
+  "full:iam.amazonaws.com",
+  "full:iam.cn-north-1.amazonaws.com.cn",
+  "full:iam.global.api.aws",
+  "full:iam.us-gov.amazonaws.com"
+]

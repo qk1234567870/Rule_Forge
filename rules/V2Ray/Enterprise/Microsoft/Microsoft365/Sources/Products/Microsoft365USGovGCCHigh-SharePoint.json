@@ -1,0 +1,8 @@
+[
+  "full:admin.onedrive.us",
+  "full:g.live.com",
+  "full:oneclient.sfx.ms",
+  "regexp:^.+\\.sharepoint\\.us$",
+  "regexp:^.+\\.svc\\.ms$",
+  "regexp:^.+\\.wns\\.windows\\.com$"
+]

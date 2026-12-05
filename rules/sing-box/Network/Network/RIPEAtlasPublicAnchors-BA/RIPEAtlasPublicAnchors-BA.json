@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ba-sjj-as8670.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

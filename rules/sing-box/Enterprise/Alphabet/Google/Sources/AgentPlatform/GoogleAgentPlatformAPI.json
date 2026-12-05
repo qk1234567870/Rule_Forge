@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "aiplatform.googleapis.com",
+        "europe-west4-aiplatform.googleapis.com",
+        "us-central1-aiplatform.googleapis.com"
+      ]
+    }
+  ]
+}

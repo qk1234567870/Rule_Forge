@@ -1,0 +1,5 @@
+host,x-adguard.freedns.controld.com,proxy
+ip-cidr,76.76.2.44/32,proxy
+ip-cidr,76.76.10.44/32,proxy
+ip6-cidr,2606:1a40::44/128,proxy
+ip6-cidr,2606:1a40:1::44/128,proxy

@@ -1,0 +1,45 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "servicecatalog-appregistry-fips.ca-central-1.amazonaws.com",
+        "servicecatalog-appregistry-fips.us-east-1.amazonaws.com",
+        "servicecatalog-appregistry-fips.us-east-2.amazonaws.com",
+        "servicecatalog-appregistry-fips.us-west-1.amazonaws.com",
+        "servicecatalog-appregistry-fips.us-west-2.amazonaws.com",
+        "servicecatalog-appregistry.af-south-1.amazonaws.com",
+        "servicecatalog-appregistry.ap-east-1.amazonaws.com",
+        "servicecatalog-appregistry.ap-northeast-1.amazonaws.com",
+        "servicecatalog-appregistry.ap-northeast-2.amazonaws.com",
+        "servicecatalog-appregistry.ap-northeast-3.amazonaws.com",
+        "servicecatalog-appregistry.ap-south-1.amazonaws.com",
+        "servicecatalog-appregistry.ap-south-2.amazonaws.com",
+        "servicecatalog-appregistry.ap-southeast-1.amazonaws.com",
+        "servicecatalog-appregistry.ap-southeast-2.amazonaws.com",
+        "servicecatalog-appregistry.ap-southeast-3.amazonaws.com",
+        "servicecatalog-appregistry.ap-southeast-4.amazonaws.com",
+        "servicecatalog-appregistry.ca-central-1.amazonaws.com",
+        "servicecatalog-appregistry.ca-west-1.amazonaws.com",
+        "servicecatalog-appregistry.eu-central-1.amazonaws.com",
+        "servicecatalog-appregistry.eu-central-2.amazonaws.com",
+        "servicecatalog-appregistry.eu-north-1.amazonaws.com",
+        "servicecatalog-appregistry.eu-south-1.amazonaws.com",
+        "servicecatalog-appregistry.eu-south-2.amazonaws.com",
+        "servicecatalog-appregistry.eu-west-1.amazonaws.com",
+        "servicecatalog-appregistry.eu-west-2.amazonaws.com",
+        "servicecatalog-appregistry.eu-west-3.amazonaws.com",
+        "servicecatalog-appregistry.il-central-1.amazonaws.com",
+        "servicecatalog-appregistry.me-central-1.amazonaws.com",
+        "servicecatalog-appregistry.me-south-1.amazonaws.com",
+        "servicecatalog-appregistry.sa-east-1.amazonaws.com",
+        "servicecatalog-appregistry.us-east-1.amazonaws.com",
+        "servicecatalog-appregistry.us-east-2.amazonaws.com",
+        "servicecatalog-appregistry.us-gov-east-1.amazonaws.com",
+        "servicecatalog-appregistry.us-gov-west-1.amazonaws.com",
+        "servicecatalog-appregistry.us-west-1.amazonaws.com",
+        "servicecatalog-appregistry.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

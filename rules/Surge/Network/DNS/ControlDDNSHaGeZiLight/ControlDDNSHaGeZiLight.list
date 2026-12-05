@@ -1,0 +1,5 @@
+DOMAIN,x-hagezi-light.freedns.controld.com
+IP-CIDR,76.76.2.37/32,no-resolve
+IP-CIDR,76.76.10.37/32,no-resolve
+IP-CIDR6,2606:1a40::37/128,no-resolve
+IP-CIDR6,2606:1a40:1::37/128,no-resolve

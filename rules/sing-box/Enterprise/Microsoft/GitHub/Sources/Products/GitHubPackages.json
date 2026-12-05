@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "containers.pkg.github.com",
+        "docker-proxy.pkg.github.com",
+        "docker.pkg.github.com",
+        "maven.pkg.github.com",
+        "mavenregistryv2prod.blob.core.windows.net",
+        "npm-beta-proxy.pkg.github.com",
+        "npm-beta.pkg.github.com",
+        "npm-proxy.pkg.github.com",
+        "npm.pkg.github.com",
+        "npmregistryv2prod.blob.core.windows.net",
+        "nuget.pkg.github.com",
+        "nugetregistryv2prod.blob.core.windows.net",
+        "rubygems.pkg.github.com",
+        "rubygemsregistryv2prod.blob.core.windows.net"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.ghcr\\.io$",
+        "^.+\\.github\\.com$",
+        "^.+\\.githubassets\\.com$",
+        "^.+\\.githubusercontent\\.com$",
+        "^.+\\.pkg\\.github\\.com$"
+      ]
+    }
+  ]
+}

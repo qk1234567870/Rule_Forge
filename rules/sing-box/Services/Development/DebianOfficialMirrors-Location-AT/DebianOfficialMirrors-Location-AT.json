@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.anexia.at",
+        "debian.lagis.at",
+        "ftp.at.debian.org",
+        "ftp.tugraz.at",
+        "mirror.alwyzon.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.elice.io",
+        "mirror.krfoss.org",
+        "mirror.moack.co.kr",
+        "mirror.siwoo.org",
+        "mirror.wonchan.net",
+        "mirror3.krfoss.org"
+      ]
+    }
+  ]
+}

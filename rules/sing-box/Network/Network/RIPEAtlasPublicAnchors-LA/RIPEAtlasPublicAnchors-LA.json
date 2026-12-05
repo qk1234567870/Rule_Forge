@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "la-vte-as17804.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

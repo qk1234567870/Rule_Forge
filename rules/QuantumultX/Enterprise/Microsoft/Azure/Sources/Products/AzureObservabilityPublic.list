@@ -1,0 +1,3 @@
+host,api.applicationinsights.io,proxy
+host,api.loganalytics.io,proxy
+host,dc.applicationinsights.azure.com,proxy

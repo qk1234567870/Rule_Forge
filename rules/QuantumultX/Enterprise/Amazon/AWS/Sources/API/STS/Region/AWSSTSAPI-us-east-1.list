@@ -1,0 +1,4 @@
+host,sts-fips.us-east-1.amazonaws.com,proxy
+host,sts-fips.us-east-1.api.aws,proxy
+host,sts.us-east-1.amazonaws.com,proxy
+host,sts.us-east-1.api.aws,proxy

@@ -1,0 +1,22 @@
+[
+  "full:inspector-fips.us-east-1.amazonaws.com",
+  "full:inspector-fips.us-east-2.amazonaws.com",
+  "full:inspector-fips.us-gov-east-1.amazonaws.com",
+  "full:inspector-fips.us-gov-west-1.amazonaws.com",
+  "full:inspector-fips.us-west-1.amazonaws.com",
+  "full:inspector-fips.us-west-2.amazonaws.com",
+  "full:inspector.ap-northeast-1.amazonaws.com",
+  "full:inspector.ap-northeast-2.amazonaws.com",
+  "full:inspector.ap-south-1.amazonaws.com",
+  "full:inspector.ap-southeast-2.amazonaws.com",
+  "full:inspector.eu-central-1.amazonaws.com",
+  "full:inspector.eu-north-1.amazonaws.com",
+  "full:inspector.eu-west-1.amazonaws.com",
+  "full:inspector.eu-west-2.amazonaws.com",
+  "full:inspector.us-east-1.amazonaws.com",
+  "full:inspector.us-east-2.amazonaws.com",
+  "full:inspector.us-gov-east-1.amazonaws.com",
+  "full:inspector.us-gov-west-1.amazonaws.com",
+  "full:inspector.us-west-1.amazonaws.com",
+  "full:inspector.us-west-2.amazonaws.com"
+]

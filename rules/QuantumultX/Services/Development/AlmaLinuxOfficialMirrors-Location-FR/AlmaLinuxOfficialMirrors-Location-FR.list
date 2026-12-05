@@ -1,0 +1,4 @@
+host,almalinux.mirrors.ovh.net,proxy
+host,fr2.rpmfind.net,proxy
+host,ftp.lip6.fr,proxy
+host,mirror.in2p3.fr,proxy

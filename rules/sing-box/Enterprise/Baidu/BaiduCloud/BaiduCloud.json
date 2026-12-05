@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "bbc.bd.baidubce.com",
+        "bbc.bj.baidubce.com",
+        "bbc.fsh.baidubce.com",
+        "bbc.fwh.baidubce.com",
+        "bbc.gz.baidubce.com",
+        "bbc.hkg.baidubce.com",
+        "bbc.su.baidubce.com",
+        "bci.bd.baidubce.com",
+        "bci.bj.baidubce.com",
+        "bci.fwh.baidubce.com",
+        "bci.gz.baidubce.com",
+        "bci.su.baidubce.com",
+        "ca.bd.baidubce.com",
+        "ca.bj.baidubce.com",
+        "ca.fwh.baidubce.com",
+        "ca.gz.baidubce.com",
+        "ca.su.baidubce.com"
+      ]
+    }
+  ]
+}

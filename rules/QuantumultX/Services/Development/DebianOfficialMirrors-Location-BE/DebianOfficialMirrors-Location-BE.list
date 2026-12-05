@@ -1,0 +1,4 @@
+host,debian-mirror.behostings.net,proxy
+host,ftp.be.debian.org,proxy
+host,mirror.as35701.net,proxy
+host,mirror.unix-solutions.be,proxy

@@ -1,0 +1,6 @@
+host-wildcard,*.sharepoint.cn,proxy
+host-wildcard,*.wns.windows.com,proxy
+ip-cidr,40.73.129.0/24,proxy
+ip-cidr,40.73.161.0/24,proxy
+ip-cidr,42.159.38.0/23,proxy
+ip6-cidr,2406:e500:4600::/39,proxy

@@ -1,0 +1,8 @@
+ip-cidr,13.105.49.0/24,proxy
+ip-cidr,13.105.117.0/24,proxy
+ip-cidr,13.105.220.0/25,proxy
+ip-cidr,13.105.220.128/27,proxy
+ip-cidr,13.105.220.160/28,proxy
+ip-cidr,13.105.220.176/29,proxy
+ip-cidr,13.105.220.184/30,proxy
+ip-cidr,13.105.220.188/31,proxy

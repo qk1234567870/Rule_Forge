@@ -1,0 +1,11 @@
+[
+  "full:api.applicationinsights.azure.cn",
+  "full:api.applicationinsights.io",
+  "full:api.applicationinsights.us",
+  "full:api.loganalytics.azure.cn",
+  "full:api.loganalytics.io",
+  "full:api.loganalytics.us",
+  "full:dc.applicationinsights.azure.cn",
+  "full:dc.applicationinsights.azure.com",
+  "full:dc.applicationinsights.us"
+]

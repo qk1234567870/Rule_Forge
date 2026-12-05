@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "healthlake.ap-south-1.amazonaws.com",
+        "healthlake.ap-southeast-2.amazonaws.com",
+        "healthlake.ca-central-1.amazonaws.com",
+        "healthlake.eu-west-1.amazonaws.com",
+        "healthlake.eu-west-2.amazonaws.com",
+        "healthlake.us-east-1.amazonaws.com",
+        "healthlake.us-east-2.amazonaws.com",
+        "healthlake.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

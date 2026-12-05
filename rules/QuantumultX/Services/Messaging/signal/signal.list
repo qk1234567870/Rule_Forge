@@ -1,0 +1,16 @@
+host,sfu.voip.signal.org,proxy
+host,signal.art,proxy
+host,signal.group,proxy
+host,signal.link,proxy
+host,signal.me,proxy
+host,signal.tube,proxy
+host,turn3.voip.signal.org,proxy
+host-suffix,signal.art,proxy
+host-suffix,signal.group,proxy
+host-suffix,signal.link,proxy
+host-suffix,signal.me,proxy
+host-suffix,signal.org,proxy
+host-suffix,signal.tube,proxy
+host-suffix,signalusers.org,proxy
+host-suffix,whispersystems.org,proxy
+host-wildcard,*.signal.org,proxy

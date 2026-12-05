@@ -1,0 +1,8 @@
+IP-CIDR,52.127.34.192/31,no-resolve
+IP-CIDR,52.127.35.128/28,no-resolve
+IP-CIDR,52.238.114.8/32,no-resolve
+IP-CIDR,52.238.116.144/32,no-resolve
+IP-CIDR,52.243.154.118/32,no-resolve
+IP-CIDR,62.11.92.0/28,no-resolve
+IP-CIDR6,2001:489a:3403:5::50/124,no-resolve
+IP-CIDR6,2001:489a:3403:402::140/124,no-resolve

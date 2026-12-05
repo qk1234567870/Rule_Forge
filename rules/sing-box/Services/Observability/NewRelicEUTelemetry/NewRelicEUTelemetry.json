@@ -1,0 +1,45 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "aws-api.dualstack.eu01.nr-data.net",
+        "aws-api.eu.newrelic.com",
+        "aws-api.eu01.nr-data.net",
+        "bam.dualstack.eu01.nr-data.net",
+        "bam.eu01.nr-data.net",
+        "cloud-collector.dualstack.eu01.nr-data.net",
+        "cloud-collector.eu.newrelic.com",
+        "collector.dualstack.eu01.nr-data.net",
+        "collector.eu.newrelic.com",
+        "collector.eu01.nr-data.net",
+        "csec.eu01.nr-data.net",
+        "identity-api.dualstack.eu.newrelic.com",
+        "identity-api.eu.newrelic.com",
+        "infra-api.dualstack.eu01.nr-data.net",
+        "infra-api.eu.newrelic.com",
+        "infra-api.eu01.nr-data.net",
+        "infrastructure-command-api.dualstack.eu.newrelic.com",
+        "infrastructure-command-api.eu.newrelic.com",
+        "insights-collector.dualstack.eu01.nr-data.net",
+        "insights-collector.eu01.nr-data.net",
+        "log-api.dualstack.eu01.nr-data.net",
+        "log-api.eu.newrelic.com",
+        "metric-api.dualstack.eu01.nr-data.net",
+        "metric-api.eu.newrelic.com",
+        "mobile-collector.dualstack.eu01.nr-data.net",
+        "mobile-collector.eu01.nr-data.net",
+        "mobile-crash.dualstack.eu01.nr-data.net",
+        "mobile-crash.eu01.nr-data.net",
+        "mobile-symbol-upload.eu01.nr-data.net",
+        "nrql-lookup.service.eu.newrelic.com",
+        "opamp.service.eu.newrelic.com",
+        "otlp.dualstack.eu01.nr-data.net",
+        "otlp.eu01.nr-data.net",
+        "system-identity-oauth.service.eu.newrelic.com",
+        "trace-api.dualstack.eu01.nr-data.net",
+        "trace-api.eu.newrelic.com"
+      ]
+    }
+  ]
+}

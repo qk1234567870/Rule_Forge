@@ -1,0 +1,37 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "bn.wikivoyage.org",
+        "cs.wikivoyage.org",
+        "de.wikivoyage.org",
+        "el.wikivoyage.org",
+        "en.wikivoyage.org",
+        "eo.wikivoyage.org",
+        "es.wikivoyage.org",
+        "fa.wikivoyage.org",
+        "fi.wikivoyage.org",
+        "fr.wikivoyage.org",
+        "he.wikivoyage.org",
+        "hi.wikivoyage.org",
+        "id.wikivoyage.org",
+        "it.wikivoyage.org",
+        "ja.wikivoyage.org",
+        "ml.wikivoyage.org",
+        "nl.wikivoyage.org",
+        "pl.wikivoyage.org",
+        "ps.wikivoyage.org",
+        "pt.wikivoyage.org",
+        "ro.wikivoyage.org",
+        "ru.wikivoyage.org",
+        "shn.wikivoyage.org",
+        "sv.wikivoyage.org",
+        "tr.wikivoyage.org",
+        "uk.wikivoyage.org",
+        "vi.wikivoyage.org",
+        "zh.wikivoyage.org"
+      ]
+    }
+  ]
+}

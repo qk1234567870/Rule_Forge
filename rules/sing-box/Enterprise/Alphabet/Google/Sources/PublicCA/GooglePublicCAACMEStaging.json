@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dv.acme-v02.test-api.pki.goog"
+      ]
+    }
+  ]
+}

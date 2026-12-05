@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.freethought.uk",
+        "mirror.ox.ac.uk",
+        "www.mirrorservice.org"
+      ]
+    }
+  ]
+}

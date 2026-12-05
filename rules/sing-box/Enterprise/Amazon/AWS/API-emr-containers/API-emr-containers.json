@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "emr-containers-fips.ca-central-1.amazonaws.com",
+        "emr-containers-fips.us-east-1.amazonaws.com",
+        "emr-containers-fips.us-east-2.amazonaws.com",
+        "emr-containers-fips.us-west-1.amazonaws.com",
+        "emr-containers-fips.us-west-2.amazonaws.com",
+        "emr-containers.af-south-1.amazonaws.com",
+        "emr-containers.ap-east-1.amazonaws.com",
+        "emr-containers.ap-northeast-1.amazonaws.com",
+        "emr-containers.ap-northeast-2.amazonaws.com",
+        "emr-containers.ap-northeast-3.amazonaws.com",
+        "emr-containers.ap-south-1.amazonaws.com",
+        "emr-containers.ap-south-2.amazonaws.com",
+        "emr-containers.ap-southeast-1.amazonaws.com",
+        "emr-containers.ap-southeast-2.amazonaws.com",
+        "emr-containers.ap-southeast-3.amazonaws.com",
+        "emr-containers.ap-southeast-7.amazonaws.com",
+        "emr-containers.ca-central-1.amazonaws.com",
+        "emr-containers.cn-north-1.amazonaws.com.cn",
+        "emr-containers.cn-northwest-1.amazonaws.com.cn",
+        "emr-containers.eu-central-1.amazonaws.com",
+        "emr-containers.eu-central-2.amazonaws.com",
+        "emr-containers.eu-north-1.amazonaws.com",
+        "emr-containers.eu-south-1.amazonaws.com",
+        "emr-containers.eu-south-2.amazonaws.com",
+        "emr-containers.eu-west-1.amazonaws.com",
+        "emr-containers.eu-west-2.amazonaws.com",
+        "emr-containers.eu-west-3.amazonaws.com",
+        "emr-containers.eusc-de-east-1.amazonaws.eu",
+        "emr-containers.il-central-1.amazonaws.com",
+        "emr-containers.me-central-1.amazonaws.com",
+        "emr-containers.me-south-1.amazonaws.com",
+        "emr-containers.sa-east-1.amazonaws.com",
+        "emr-containers.us-east-1.amazonaws.com",
+        "emr-containers.us-east-2.amazonaws.com",
+        "emr-containers.us-gov-east-1.amazonaws.com",
+        "emr-containers.us-gov-west-1.amazonaws.com",
+        "emr-containers.us-west-1.amazonaws.com",
+        "emr-containers.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

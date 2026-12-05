@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "meetings-chime-fips.ca-central-1.amazonaws.com",
+        "meetings-chime-fips.us-east-1.amazonaws.com",
+        "meetings-chime-fips.us-gov-east-1.amazonaws.com",
+        "meetings-chime-fips.us-gov-west-1.amazonaws.com",
+        "meetings-chime-fips.us-west-2.amazonaws.com",
+        "meetings-chime.af-south-1.amazonaws.com",
+        "meetings-chime.ap-northeast-1.amazonaws.com",
+        "meetings-chime.ap-northeast-2.amazonaws.com",
+        "meetings-chime.ap-south-1.amazonaws.com",
+        "meetings-chime.ap-southeast-1.amazonaws.com",
+        "meetings-chime.ap-southeast-2.amazonaws.com",
+        "meetings-chime.ca-central-1.amazonaws.com",
+        "meetings-chime.eu-central-1.amazonaws.com",
+        "meetings-chime.eu-west-2.amazonaws.com",
+        "meetings-chime.il-central-1.amazonaws.com",
+        "meetings-chime.us-east-1.amazonaws.com",
+        "meetings-chime.us-gov-east-1.amazonaws.com",
+        "meetings-chime.us-gov-west-1.amazonaws.com",
+        "meetings-chime.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

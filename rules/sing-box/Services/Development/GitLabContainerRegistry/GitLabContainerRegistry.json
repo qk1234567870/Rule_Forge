@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cdn.registry.gitlab-static.net",
+        "registry.gitlab.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+DOMAIN,x-oisd-basic.freedns.controld.com
+IP-CIDR,76.76.2.33/32,no-resolve
+IP-CIDR,76.76.10.33/32,no-resolve
+IP-CIDR6,2606:1a40::33/128,no-resolve
+IP-CIDR6,2606:1a40:1::33/128,no-resolve

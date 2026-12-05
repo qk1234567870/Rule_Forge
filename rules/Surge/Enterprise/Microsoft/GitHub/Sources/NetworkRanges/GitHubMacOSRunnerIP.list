@@ -1,0 +1,8 @@
+IP-CIDR,13.105.49.0/24,no-resolve
+IP-CIDR,13.105.117.0/24,no-resolve
+IP-CIDR,13.105.220.0/25,no-resolve
+IP-CIDR,13.105.220.128/27,no-resolve
+IP-CIDR,13.105.220.160/28,no-resolve
+IP-CIDR,13.105.220.176/29,no-resolve
+IP-CIDR,13.105.220.184/30,no-resolve
+IP-CIDR,13.105.220.188/31,no-resolve

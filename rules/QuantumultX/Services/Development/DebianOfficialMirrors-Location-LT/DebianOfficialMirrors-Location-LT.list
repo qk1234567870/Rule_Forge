@@ -1,0 +1,4 @@
+host,debian.balt.net,proxy
+host,debian.mirror.vu.lt,proxy
+host,ftp.lt.debian.org,proxy
+host,mirror.litnet.lt,proxy

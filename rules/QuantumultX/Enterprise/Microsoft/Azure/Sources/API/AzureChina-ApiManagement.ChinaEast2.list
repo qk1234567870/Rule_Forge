@@ -1,0 +1,4 @@
+ip-cidr,40.73.104.4/32,proxy
+ip-cidr,40.73.171.0/31,proxy
+ip-cidr,40.73.171.160/28,proxy
+ip6-cidr,2404:7940:301:402::140/124,proxy

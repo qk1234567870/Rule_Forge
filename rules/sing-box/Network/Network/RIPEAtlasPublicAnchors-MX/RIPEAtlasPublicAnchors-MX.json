@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mx-mex-as42473.anchors.atlas.ripe.net",
+        "mx-mid-as265561.anchors.atlas.ripe.net",
+        "mx-qro-as64112.anchors.atlas.ripe.net",
+        "mx-tte-as22894.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

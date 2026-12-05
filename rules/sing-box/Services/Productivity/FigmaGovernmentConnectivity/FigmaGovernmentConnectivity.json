@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_regex": [
+        "^.+\\.figma\\-gov\\.com$",
+        "^.+\\.figma\\-gov\\.site$",
+        "^.+\\.makeproxy\\-c\\.figma\\-gov\\.site$"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.tunneling.iot-fips.ca-central-1.amazonaws.com",
+        "api.tunneling.iot-fips.us-east-1.amazonaws.com",
+        "api.tunneling.iot-fips.us-east-2.amazonaws.com",
+        "api.tunneling.iot-fips.us-gov-east-1.amazonaws.com",
+        "api.tunneling.iot-fips.us-gov-west-1.amazonaws.com",
+        "api.tunneling.iot-fips.us-west-1.amazonaws.com",
+        "api.tunneling.iot-fips.us-west-2.amazonaws.com",
+        "iotsecuredtunneling.ap-east-1.amazonaws.com",
+        "iotsecuredtunneling.ap-northeast-1.amazonaws.com",
+        "iotsecuredtunneling.ap-northeast-2.amazonaws.com",
+        "iotsecuredtunneling.ap-south-1.amazonaws.com",
+        "iotsecuredtunneling.ap-southeast-1.amazonaws.com",
+        "iotsecuredtunneling.ap-southeast-2.amazonaws.com",
+        "iotsecuredtunneling.ca-central-1.amazonaws.com",
+        "iotsecuredtunneling.cn-north-1.amazonaws.com.cn",
+        "iotsecuredtunneling.cn-northwest-1.amazonaws.com.cn",
+        "iotsecuredtunneling.eu-central-1.amazonaws.com",
+        "iotsecuredtunneling.eu-north-1.amazonaws.com",
+        "iotsecuredtunneling.eu-west-1.amazonaws.com",
+        "iotsecuredtunneling.eu-west-2.amazonaws.com",
+        "iotsecuredtunneling.eu-west-3.amazonaws.com",
+        "iotsecuredtunneling.me-south-1.amazonaws.com",
+        "iotsecuredtunneling.sa-east-1.amazonaws.com",
+        "iotsecuredtunneling.us-east-1.amazonaws.com",
+        "iotsecuredtunneling.us-east-2.amazonaws.com",
+        "iotsecuredtunneling.us-gov-east-1.amazonaws.com",
+        "iotsecuredtunneling.us-gov-west-1.amazonaws.com",
+        "iotsecuredtunneling.us-west-1.amazonaws.com",
+        "iotsecuredtunneling.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

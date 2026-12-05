@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cgit.freebsd.org",
+        "docs.freebsd.org",
+        "download.freebsd.org",
+        "git.freebsd.org",
+        "pkg.freebsd.org",
+        "vuxml.freebsd.org",
+        "www.freebsd.org",
+        "www.vuxml.org"
+      ]
+    }
+  ]
+}

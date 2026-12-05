@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "elasticache-fips.us-east-1.amazonaws.com",
+        "elasticache-fips.us-east-2.amazonaws.com",
+        "elasticache-fips.us-west-1.amazonaws.com",
+        "elasticache-fips.us-west-2.amazonaws.com",
+        "elasticache.af-south-1.amazonaws.com",
+        "elasticache.ap-east-1.amazonaws.com",
+        "elasticache.ap-east-2.amazonaws.com",
+        "elasticache.ap-northeast-1.amazonaws.com",
+        "elasticache.ap-northeast-2.amazonaws.com",
+        "elasticache.ap-northeast-3.amazonaws.com",
+        "elasticache.ap-south-1.amazonaws.com",
+        "elasticache.ap-south-2.amazonaws.com",
+        "elasticache.ap-southeast-1.amazonaws.com",
+        "elasticache.ap-southeast-2.amazonaws.com",
+        "elasticache.ap-southeast-3.amazonaws.com",
+        "elasticache.ap-southeast-4.amazonaws.com",
+        "elasticache.ap-southeast-5.amazonaws.com",
+        "elasticache.ap-southeast-6.amazonaws.com",
+        "elasticache.ap-southeast-7.amazonaws.com",
+        "elasticache.ca-central-1.amazonaws.com",
+        "elasticache.ca-west-1.amazonaws.com",
+        "elasticache.cn-north-1.amazonaws.com.cn",
+        "elasticache.cn-northwest-1.amazonaws.com.cn",
+        "elasticache.eu-central-1.amazonaws.com",
+        "elasticache.eu-central-2.amazonaws.com",
+        "elasticache.eu-north-1.amazonaws.com",
+        "elasticache.eu-south-1.amazonaws.com",
+        "elasticache.eu-south-2.amazonaws.com",
+        "elasticache.eu-west-1.amazonaws.com",
+        "elasticache.eu-west-2.amazonaws.com",
+        "elasticache.eu-west-3.amazonaws.com",
+        "elasticache.eusc-de-east-1.amazonaws.eu",
+        "elasticache.il-central-1.amazonaws.com",
+        "elasticache.me-central-1.amazonaws.com",
+        "elasticache.me-south-1.amazonaws.com",
+        "elasticache.mx-central-1.amazonaws.com",
+        "elasticache.sa-east-1.amazonaws.com",
+        "elasticache.us-east-1.amazonaws.com",
+        "elasticache.us-east-2.amazonaws.com",
+        "elasticache.us-gov-east-1.amazonaws.com",
+        "elasticache.us-gov-west-1.amazonaws.com",
+        "elasticache.us-west-1.amazonaws.com",
+        "elasticache.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

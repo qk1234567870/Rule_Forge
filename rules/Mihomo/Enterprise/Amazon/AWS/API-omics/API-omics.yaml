@@ -1,0 +1,13 @@
+payload:
+  - "DOMAIN,omics-fips.us-east-1.amazonaws.com"
+  - "DOMAIN,omics-fips.us-west-2.amazonaws.com"
+  - "DOMAIN,omics.ap-northeast-1.amazonaws.com"
+  - "DOMAIN,omics.ap-northeast-2.amazonaws.com"
+  - "DOMAIN,omics.ap-southeast-1.amazonaws.com"
+  - "DOMAIN,omics.eu-central-1.amazonaws.com"
+  - "DOMAIN,omics.eu-west-1.amazonaws.com"
+  - "DOMAIN,omics.eu-west-2.amazonaws.com"
+  - "DOMAIN,omics.il-central-1.amazonaws.com"
+  - "DOMAIN,omics.us-east-1.amazonaws.com"
+  - "DOMAIN,omics.us-east-2.amazonaws.com"
+  - "DOMAIN,omics.us-west-2.amazonaws.com"

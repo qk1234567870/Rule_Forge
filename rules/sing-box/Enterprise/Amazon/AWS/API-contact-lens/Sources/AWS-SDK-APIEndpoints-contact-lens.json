@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "contact-lens.ap-northeast-1.amazonaws.com",
+        "contact-lens.ap-northeast-2.amazonaws.com",
+        "contact-lens.ap-south-1.amazonaws.com",
+        "contact-lens.ap-southeast-1.amazonaws.com",
+        "contact-lens.ap-southeast-2.amazonaws.com",
+        "contact-lens.ca-central-1.amazonaws.com",
+        "contact-lens.eu-central-1.amazonaws.com",
+        "contact-lens.eu-west-2.amazonaws.com",
+        "contact-lens.us-east-1.amazonaws.com",
+        "contact-lens.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

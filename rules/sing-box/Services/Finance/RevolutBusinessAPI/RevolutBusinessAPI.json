@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "b2b.revolut.com"
+      ]
+    }
+  ]
+}

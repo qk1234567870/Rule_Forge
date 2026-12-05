@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mirrors.itworxx.de",
+        "almalinux.schlundtech.de",
+        "ftp.fau.de",
+        "ftp.gwdg.de",
+        "ftp.halifax.rwth-aachen.de",
+        "ftp.uni-bayreuth.de",
+        "mirror.23m.com",
+        "mirror.alpha-labs.net",
+        "mirror.de.leaseweb.net",
+        "mirror.diyarciftci.xyz",
+        "mirror.dogado.de",
+        "mirror.hs-esslingen.de",
+        "mirror.netzwerge.de",
+        "mirror.plusline.net",
+        "mirror.rackspeed.de",
+        "mirror.speedkom.de",
+        "mirror.stadtwerke-soest.de",
+        "mirror.vsm.sh",
+        "mirrors.xtom.de"
+      ]
+    }
+  ]
+}

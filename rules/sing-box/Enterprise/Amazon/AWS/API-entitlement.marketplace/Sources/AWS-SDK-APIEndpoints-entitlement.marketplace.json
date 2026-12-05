@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "entitlement-marketplace.cn-northwest-1.amazonaws.com.cn",
+        "entitlement-marketplace.cn-northwest-1.api.amazonwebservices.com.cn",
+        "entitlement-marketplace.us-east-1.api.aws",
+        "entitlement.marketplace.eusc-de-east-1.amazonaws.eu",
+        "entitlement.marketplace.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

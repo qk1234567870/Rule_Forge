@@ -1,0 +1,8 @@
+host,batch.core.usgovcloudapi.net,proxy
+host,gallery.usgovcloudapi.net,proxy
+host,graph.windows.net,proxy
+host,login.microsoftonline.us,proxy
+host,management.core.usgovcloudapi.net,proxy
+host,management.usgovcloudapi.net,proxy
+host,portal.azure.us,proxy
+host,rest.media.usgovcloudapi.net,proxy

@@ -1,0 +1,5 @@
+IP-CIDR,4.238.30.0/23,no-resolve
+IP-CIDR,20.206.24.0/22,no-resolve
+IP-CIDR,20.206.28.0/23,no-resolve
+IP-CIDR,191.233.9.128/25,no-resolve
+IP-CIDR6,2603:1050:403::380/121,no-resolve

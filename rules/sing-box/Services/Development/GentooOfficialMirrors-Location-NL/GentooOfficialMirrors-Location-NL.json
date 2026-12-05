@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.snt.utwente.nl",
+        "mirror.leaseweb.com",
+        "mirror.lyrahosting.com",
+        "mirror.vulnseeker.org",
+        "mirrors.evoluso.com",
+        "mirrors.hostiserver.com",
+        "nl.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+DOMAIN-WILDCARD,*.sharepoint.cn
+DOMAIN-WILDCARD,*.wns.windows.com
+IP-CIDR,40.73.129.0/24,no-resolve
+IP-CIDR,40.73.161.0/24,no-resolve
+IP-CIDR,42.159.38.0/23,no-resolve
+IP-CIDR6,2406:e500:4600::/39,no-resolve

@@ -1,0 +1,8 @@
+[
+  "regexp:^.+\\.figma\\.app$",
+  "regexp:^.+\\.figma\\.com$",
+  "regexp:^.+\\.figma\\.site$",
+  "regexp:^.+\\.figmaweave\\.com$",
+  "regexp:^.+\\.makeproxy\\-c\\.figma\\.site$",
+  "regexp:^.+\\.makeproxy\\-m\\.figma\\.site$"
+]

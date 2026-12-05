@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dj-jib-as30990-2.anchors.atlas.ripe.net",
+        "dj-jib-as30990.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cert.api.visa.com"
+  - "DOMAIN,sandbox.api.visa.com"

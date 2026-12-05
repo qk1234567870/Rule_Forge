@@ -1,0 +1,6 @@
+host,ftp.kaist.ac.kr,proxy
+host,mirror.krfoss.org,proxy
+host,mirror.wonchan.net,proxy
+host,mirror5.krfoss.org,proxy
+host,mirror6.krfoss.org,proxy
+host,rocky-linux-asia-northeast3.production.gcp.mirrors.ctrliq.cloud,proxy

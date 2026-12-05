@@ -1,0 +1,5 @@
+host,x-1hosts-lite.freedns.controld.com,proxy
+ip-cidr,76.76.2.38/32,proxy
+ip-cidr,76.76.10.38/32,proxy
+ip6-cidr,2606:1a40::38/128,proxy
+ip6-cidr,2606:1a40:1::38/128,proxy

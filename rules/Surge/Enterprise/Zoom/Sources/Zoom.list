@@ -1,0 +1,9 @@
+DOMAIN,zdmapi.zoom.us
+DOMAIN,zoom.us
+DOMAIN-SUFFIX,zoom.com
+DOMAIN-SUFFIX,zoom.com.cn
+DOMAIN-SUFFIX,zoom.us
+DOMAIN-WILDCARD,*.zoom.com
+DOMAIN-WILDCARD,*.zoom.us
+DOMAIN-WILDCARD,*.zoomapp.cloud
+DOMAIN-WILDCARD,*.zoomstatus.com

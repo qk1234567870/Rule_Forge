@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.lysator.liu.se",
+        "mirror.accum.se",
+        "mirror.bahnhof.net",
+        "mirror.zyner.org"
+      ]
+    }
+  ]
+}

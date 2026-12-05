@@ -1,0 +1,10 @@
+[
+  "full:emdl.ws.microsoft.com",
+  "full:tsfe.trafficshaping.dsp.mp.microsoft.com",
+  "regexp:^.+\\.delivery\\.mp\\.microsoft\\.com$",
+  "regexp:^.+\\.dl\\.delivery\\.mp\\.microsoft\\.com$",
+  "regexp:^.+\\.download\\.windowsupdate\\.com$",
+  "regexp:^.+\\.prod\\.do\\.dsp\\.mp\\.microsoft\\.com$",
+  "regexp:^.+\\.update\\.microsoft\\.com$",
+  "regexp:^.+\\.windowsupdate\\.com$"
+]

@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "godaddy",
+        "godaddy.com",
+        "godaddy.net",
+        "starfieldtech.com",
+        "wsimg.com",
+        "x.co"
+      ]
+    }
+  ]
+}

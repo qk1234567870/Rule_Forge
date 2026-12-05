@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "emdl.ws.microsoft.com",
+        "tsfe.trafficshaping.dsp.mp.microsoft.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.delivery\\.mp\\.microsoft\\.com$",
+        "^.+\\.dl\\.delivery\\.mp\\.microsoft\\.com$",
+        "^.+\\.download\\.windowsupdate\\.com$",
+        "^.+\\.prod\\.do\\.dsp\\.mp\\.microsoft\\.com$",
+        "^.+\\.update\\.microsoft\\.com$",
+        "^.+\\.windowsupdate\\.com$"
+      ]
+    }
+  ]
+}

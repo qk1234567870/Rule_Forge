@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ams.nl.mirrors.bjg.at",
+        "arch.mirrors.lavatech.top",
+        "archlinux.mirror.liteserver.nl",
+        "archlinux.mirror.wearetriple.com",
+        "mirror.ams1.nl.leaseweb.net",
+        "mirror.bouwhuis.network",
+        "mirror.cj2.nl",
+        "mirror.iusearchbtw.nl",
+        "mirror.koddos.net",
+        "mirror.lyrahosting.com",
+        "mirror.mijn.host",
+        "mirror.nl.cdn-perfprod.com",
+        "mirror.nyaa.vc",
+        "mirror.serverion.com",
+        "mirrors.xtom.nl",
+        "nl.arch.niranjan.co",
+        "nl.mirror.cx",
+        "nl.mirror.flokinet.net",
+        "nl.mirrors.cicku.me",
+        "nl.mirrors.mk"
+      ]
+    }
+  ]
+}

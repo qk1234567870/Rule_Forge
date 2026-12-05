@@ -1,0 +1,10 @@
+IP-CIDR,4.243.28.48/28,no-resolve
+IP-CIDR,4.243.44.208/29,no-resolve
+IP-CIDR,4.243.127.64/26,no-resolve
+IP-CIDR,4.243.127.128/26,no-resolve
+IP-CIDR,20.200.160.28/30,no-resolve
+IP-CIDR,20.200.160.208/30,no-resolve
+IP-CIDR,20.200.160.236/30,no-resolve
+IP-CIDR,20.200.160.248/30,no-resolve
+IP-CIDR,52.231.237.128/25,no-resolve
+IP-CIDR6,2603:1061:2004:1900::/57,no-resolve

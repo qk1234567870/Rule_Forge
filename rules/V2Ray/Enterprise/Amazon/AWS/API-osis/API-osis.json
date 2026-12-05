@@ -1,0 +1,21 @@
+[
+  "full:osis.ap-northeast-1.amazonaws.com",
+  "full:osis.ap-northeast-2.amazonaws.com",
+  "full:osis.ap-south-1.amazonaws.com",
+  "full:osis.ap-southeast-1.amazonaws.com",
+  "full:osis.ap-southeast-2.amazonaws.com",
+  "full:osis.ca-central-1.amazonaws.com",
+  "full:osis.eu-central-1.amazonaws.com",
+  "full:osis.eu-north-1.amazonaws.com",
+  "full:osis.eu-south-2.amazonaws.com",
+  "full:osis.eu-west-1.amazonaws.com",
+  "full:osis.eu-west-2.amazonaws.com",
+  "full:osis.eu-west-3.amazonaws.com",
+  "full:osis.sa-east-1.amazonaws.com",
+  "full:osis.us-east-1.amazonaws.com",
+  "full:osis.us-east-2.amazonaws.com",
+  "full:osis.us-gov-east-1.amazonaws.com",
+  "full:osis.us-gov-west-1.amazonaws.com",
+  "full:osis.us-west-1.amazonaws.com",
+  "full:osis.us-west-2.amazonaws.com"
+]

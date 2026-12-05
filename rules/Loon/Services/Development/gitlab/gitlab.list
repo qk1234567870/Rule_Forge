@@ -1,0 +1,12 @@
+DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN,gitlab.com
+DOMAIN,registry.gitlab.com
+DOMAIN-SUFFIX,gitlab-static.net
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab.io
+DOMAIN-SUFFIX,gitlab.net
+DOMAIN-WILDCARD,*.cdn.registry.gitlab-static.net
+DOMAIN-WILDCARD,*.gitlab-static.net
+DOMAIN-WILDCARD,*.gitlab.com
+DOMAIN-WILDCARD,*.gitlab.io
+DOMAIN-WILDCARD,*.gitlab.net

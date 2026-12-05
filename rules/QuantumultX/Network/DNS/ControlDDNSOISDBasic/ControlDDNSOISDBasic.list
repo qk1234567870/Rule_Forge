@@ -1,0 +1,5 @@
+host,x-oisd-basic.freedns.controld.com,proxy
+ip-cidr,76.76.2.33/32,proxy
+ip-cidr,76.76.10.33/32,proxy
+ip6-cidr,2606:1a40::33/128,proxy
+ip6-cidr,2606:1a40:1::33/128,proxy

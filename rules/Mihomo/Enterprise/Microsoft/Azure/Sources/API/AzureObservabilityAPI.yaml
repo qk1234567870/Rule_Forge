@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN,api.applicationinsights.azure.cn"
+  - "DOMAIN,api.applicationinsights.io"
+  - "DOMAIN,api.applicationinsights.us"
+  - "DOMAIN,api.loganalytics.azure.cn"
+  - "DOMAIN,api.loganalytics.io"
+  - "DOMAIN,api.loganalytics.us"
+  - "DOMAIN,dc.applicationinsights.azure.cn"
+  - "DOMAIN,dc.applicationinsights.azure.com"
+  - "DOMAIN,dc.applicationinsights.us"

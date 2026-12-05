@@ -1,0 +1,21 @@
+[
+  "full:aws-api.jp.nr-data.net",
+  "full:bam.jp.nr-data.net",
+  "full:cloud-collector.jp.nr-data.net",
+  "full:collector.jp.nr-data.net",
+  "full:csec.jp.nr-data.net",
+  "full:identity-api.jp.nr-data.net",
+  "full:infra-api.jp.nr-data.net",
+  "full:infrastructure-command-api.jp.nr-data.net",
+  "full:insights-collector.jp.nr-data.net",
+  "full:log-api.jp.nr-data.net",
+  "full:metric-api.jp.nr-data.net",
+  "full:mobile-collector.jp.nr-data.net",
+  "full:mobile-crash.jp.nr-data.net",
+  "full:mobile-symbol-upload.jp.nr-data.net",
+  "full:nrql-lookup.service.jp.newrelic.com",
+  "full:opamp.service.jp.newrelic.com",
+  "full:otlp.jp.nr-data.net",
+  "full:system-identity-oauth.service.jp.newrelic.com",
+  "full:trace-api.jp.nr-data.net"
+]

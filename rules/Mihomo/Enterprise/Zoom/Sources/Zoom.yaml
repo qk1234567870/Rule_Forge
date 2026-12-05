@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN,zdmapi.zoom.us"
+  - "DOMAIN,zoom.us"
+  - "DOMAIN-SUFFIX,zoom.com"
+  - "DOMAIN-SUFFIX,zoom.com.cn"
+  - "DOMAIN-SUFFIX,zoom.us"
+  - "DOMAIN-REGEX,^.+\\.zoom\\.com$"
+  - "DOMAIN-REGEX,^.+\\.zoom\\.us$"
+  - "DOMAIN-REGEX,^.+\\.zoomapp\\.cloud$"
+  - "DOMAIN-REGEX,^.+\\.zoomstatus\\.com$"

@@ -1,0 +1,14 @@
+# API（API 端點）
+
+[← 返回上一層](../README.md)
+
+規則數為此平台實際輸出條目；集合數為原始訂閱集合個數（不含衍生總集合），不同集合可能重疊。
+
+TencentCloud：騰訊雲運算與 API。原始規則可能包含第三方依賴。
+
+
+| 訂閱範圍 | 產出規則數 | 訂閱檔 | 說明 |
+|---|---:|---|---|
+| API（API 端點） (domain-array) | 1 | [TencentCloudAPI.json](TencentCloudAPI.json) | 原始來源集合；範圍依來源 |
+| DomainsAPI (domain-array) | 17 | [TencentCloudDomainsAPI.json](TencentCloudDomainsAPI.json) | 原始來源集合；範圍依來源 |
+| OrganizationAPI (domain-array) | 17 | [TencentCloudOrganizationAPI.json](TencentCloudOrganizationAPI.json) | 原始來源集合；範圍依來源 |

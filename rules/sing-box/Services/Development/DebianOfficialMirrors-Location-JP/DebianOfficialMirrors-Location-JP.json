@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.jaist.ac.jp",
+        "ftp.maru.co.jp",
+        "ftp.riken.jp",
+        "ftp.yz.yamagata-u.ac.jp",
+        "mirrors.xtom.jp"
+      ]
+    }
+  ]
+}

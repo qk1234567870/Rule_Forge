@@ -1,0 +1,23 @@
+# K
+
+[← 返回上一層](../README.md)
+
+規則數為此平台實際輸出條目；集合數為原始訂閱集合個數（不含衍生總集合），不同集合可能重疊。
+
+功能範圍：待確認。原始來源集合、區域及例外條件各自保留，不代表全部服務流量。
+
+| 分類 / 入口 | 集合數 |
+|---|---:|
+| [kaspersky](kaspersky/README.md) | 2 |
+| [kechuang（直接訂閱）](kechuang/kechuang.json) | 1 |
+| [keep（直接訂閱）](keep/keep.json) | 1 |
+| [kindle4rss（直接訂閱）](kindle4rss/kindle4rss.json) | 1 |
+| [kingsoft（直接訂閱）](kingsoft/kingsoft.json) | 1 |
+| [kinopub（直接訂閱）](kinopub/kinopub.json) | 1 |
+| [kodi（直接訂閱）](kodi/kodi.json) | 1 |
+| [kodik（直接訂閱）](kodik/kodik.json) | 1 |
+| [ku6（直接訂閱）](ku6/ku6.json) | 1 |
+| [kuaikan（直接訂閱）](kuaikan/kuaikan.json) | 1 |
+| [kuaishou（快手）](kuaishou/README.md) | 3 |
+| [kurogames](kurogames/README.md) | 3 |
+

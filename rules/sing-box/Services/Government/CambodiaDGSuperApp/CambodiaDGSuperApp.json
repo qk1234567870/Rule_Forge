@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dgsuperapp.gov.kh"
+      ]
+    }
+  ]
+}

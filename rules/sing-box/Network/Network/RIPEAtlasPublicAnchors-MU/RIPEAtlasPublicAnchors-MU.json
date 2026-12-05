@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mu-ebn-as327821.anchors.atlas.ripe.net",
+        "mu-qbe-as328699.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

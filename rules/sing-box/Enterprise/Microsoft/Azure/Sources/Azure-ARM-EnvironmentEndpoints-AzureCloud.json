@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "batch.core.windows.net",
+        "datalake.azure.net",
+        "gallery.azure.com",
+        "graph.windows.net",
+        "login.microsoftonline.com",
+        "management.azure.com",
+        "management.core.windows.net",
+        "portal.azure.com",
+        "rest.media.azure.net"
+      ]
+    }
+  ]
+}

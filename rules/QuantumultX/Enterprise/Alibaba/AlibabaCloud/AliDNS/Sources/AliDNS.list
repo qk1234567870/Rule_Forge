@@ -1,0 +1,5 @@
+host,dns.alidns.com,proxy
+ip-cidr,223.5.5.5/32,proxy
+ip-cidr,223.6.6.6/32,proxy
+ip6-cidr,2400:3200::1/128,proxy
+ip6-cidr,2400:3200:baba::1/128,proxy

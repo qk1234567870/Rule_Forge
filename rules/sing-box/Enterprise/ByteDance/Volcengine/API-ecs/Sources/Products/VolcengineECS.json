@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ecs.ap-southeast-1.volcengineapi.com",
+        "ecs.ap-southeast-3.volcengineapi.com",
+        "ecs.cn-beijing.volcengineapi.com",
+        "ecs.cn-guangzhou.volcengineapi.com",
+        "ecs.cn-hongkong.volcengineapi.com",
+        "ecs.cn-shanghai.volcengineapi.com"
+      ]
+    }
+  ]
+}

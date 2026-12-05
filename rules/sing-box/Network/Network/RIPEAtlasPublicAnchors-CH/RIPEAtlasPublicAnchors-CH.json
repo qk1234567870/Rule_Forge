@@ -1,0 +1,37 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ch-bsl-as15600.anchors.atlas.ripe.net",
+        "ch-bsl-as206484.anchors.atlas.ripe.net",
+        "ch-gtg-as20612.anchors.atlas.ripe.net",
+        "ch-gva-as29222.anchors.atlas.ripe.net",
+        "ch-lau-as198385.anchors.atlas.ripe.net",
+        "ch-lau-as2613.anchors.atlas.ripe.net",
+        "ch-lcf-as205747.anchors.atlas.ripe.net",
+        "ch-mut-as206291.anchors.atlas.ripe.net",
+        "ch-qnc-as559.anchors.atlas.ripe.net",
+        "ch-ric-as207143-client.anchors.atlas.ripe.net",
+        "ch-sbo-as202032.anchors.atlas.ripe.net",
+        "ch-sgg-as13030-client.anchors.atlas.ripe.net",
+        "ch-sgg-as8758-client.anchors.atlas.ripe.net",
+        "ch-win-as13030.anchors.atlas.ripe.net",
+        "ch-win-as34927.anchors.atlas.ripe.net",
+        "ch-yvr-as6730-client.anchors.atlas.ripe.net",
+        "ch-zlm-as51907.anchors.atlas.ripe.net",
+        "ch-zrh-as15576.anchors.atlas.ripe.net",
+        "ch-zrh-as198249.anchors.atlas.ripe.net",
+        "ch-zrh-as210036.anchors.atlas.ripe.net",
+        "ch-zrh-as214770.anchors.atlas.ripe.net",
+        "ch-zrh-as25164.anchors.atlas.ripe.net",
+        "ch-zrh-as39040.anchors.atlas.ripe.net",
+        "ch-zrh-as559.anchors.atlas.ripe.net",
+        "ch-zrh-as57777.anchors.atlas.ripe.net",
+        "ch-zrh-as62035.anchors.atlas.ripe.net",
+        "ch-zrh-as62371.anchors.atlas.ripe.net",
+        "ch-zrh-as6730.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

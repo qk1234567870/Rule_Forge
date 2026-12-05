@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.ccns.ncku.edu.tw",
+        "archlinux.cs.nycu.edu.tw",
+        "mirror.archlinux.tw",
+        "mirror.twds.com.tw",
+        "taipei.mirror.pkgbuild.com",
+        "tw.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

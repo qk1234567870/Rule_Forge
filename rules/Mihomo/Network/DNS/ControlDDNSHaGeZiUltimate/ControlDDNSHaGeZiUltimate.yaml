@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN,x-hagezi-ultimate.freedns.controld.com"
+  - "IP-CIDR,76.76.2.45/32,no-resolve"
+  - "IP-CIDR,76.76.10.45/32,no-resolve"
+  - "IP-CIDR6,2606:1a40::45/128,no-resolve"
+  - "IP-CIDR6,2606:1a40:1::45/128,no-resolve"

@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "discovery.ap-northeast-1.amazonaws.com",
+        "discovery.ap-southeast-2.amazonaws.com",
+        "discovery.eu-central-1.amazonaws.com",
+        "discovery.eu-west-1.amazonaws.com",
+        "discovery.eu-west-2.amazonaws.com",
+        "discovery.us-east-1.amazonaws.com",
+        "discovery.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

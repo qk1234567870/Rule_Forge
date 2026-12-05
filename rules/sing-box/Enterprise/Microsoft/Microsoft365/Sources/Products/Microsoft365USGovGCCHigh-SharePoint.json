@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "admin.onedrive.us",
+        "g.live.com",
+        "oneclient.sfx.ms"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.sharepoint\\.us$",
+        "^.+\\.svc\\.ms$",
+        "^.+\\.wns\\.windows\\.com$"
+      ]
+    },
+    {
+      "ip_cidr": [
+        "20.34.8.0/22",
+        "2001:489a:2204:800::/63",
+        "2001:489a:2204:900::/63"
+      ]
+    }
+  ]
+}

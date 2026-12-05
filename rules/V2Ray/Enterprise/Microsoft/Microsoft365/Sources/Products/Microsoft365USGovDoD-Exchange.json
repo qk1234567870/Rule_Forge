@@ -1,0 +1,13 @@
+[
+  "full:attachments-dod.office365-net.us",
+  "full:autodiscover-s-dod.office365.us",
+  "full:outlook-dod.office365.us",
+  "full:webmail.apps.mil",
+  "regexp:^.+\\.protection\\.apps\\.mil$",
+  "regexp:^.+\\.protection\\.office365\\.us$",
+  "regexp:^.+\\.usgovcloud\\-mx\\.microsoft$",
+  "regexp:^autodiscover\\.[^.]+\\.mail\\.onmicrosoft\\.com$",
+  "regexp:^autodiscover\\.[^.]+\\.mail\\.onmicrosoft\\.us$",
+  "regexp:^autodiscover\\.[^.]+\\.onmicrosoft\\.com$",
+  "regexp:^autodiscover\\.[^.]+\\.onmicrosoft\\.us$"
+]

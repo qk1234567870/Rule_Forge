@@ -1,0 +1,7 @@
+[
+  "full:a.trellocdn.com",
+  "regexp:^.+\\.butlerfortrello\\.com$",
+  "regexp:^.+\\.trello\\.com$",
+  "regexp:^.+\\.trello\\.services$",
+  "regexp:^.+\\.trellostatus\\.com$"
+]

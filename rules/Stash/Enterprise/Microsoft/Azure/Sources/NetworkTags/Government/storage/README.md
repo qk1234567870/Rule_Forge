@@ -1,0 +1,17 @@
+# storage（儲存）
+
+[← 返回上一層](../README.md)
+
+規則數為此平台實際輸出條目；集合數為原始訂閱集合個數（不含衍生總集合），不同集合可能重疊。
+
+Azure：Microsoft Azure 雲端運算與服務標籤；網段可能包含第三方租戶。原始規則可能包含第三方依賴。
+
+
+| 訂閱範圍 | 產出規則數 | 訂閱檔 | 說明 |
+|---|---:|---|---|
+| Government-Storage | 37 | [AzureGovernment-Storage.yaml](AzureGovernment-Storage.yaml) | 原始來源集合；範圍依來源 |
+| Government-Storage.USDoDCentral | 9 | [AzureGovernment-Storage.USDoDCentral.yaml](AzureGovernment-Storage.USDoDCentral.yaml) | 原始來源集合；範圍依來源 |
+| Government-Storage.USDoDEast | 10 | [AzureGovernment-Storage.USDoDEast.yaml](AzureGovernment-Storage.USDoDEast.yaml) | 原始來源集合；範圍依來源 |
+| Government-Storage.USGovArizona | 9 | [AzureGovernment-Storage.USGovArizona.yaml](AzureGovernment-Storage.USGovArizona.yaml) | 原始來源集合；範圍依來源 |
+| Government-Storage.USGovTexas | 13 | [AzureGovernment-Storage.USGovTexas.yaml](AzureGovernment-Storage.USGovTexas.yaml) | 原始來源集合；範圍依來源 |
+| Government-Storage.USGovVirginia | 20 | [AzureGovernment-Storage.USGovVirginia.yaml](AzureGovernment-Storage.USGovVirginia.yaml) | 原始來源集合；範圍依來源 |

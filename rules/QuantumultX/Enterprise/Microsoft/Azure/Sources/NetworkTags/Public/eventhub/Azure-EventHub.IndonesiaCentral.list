@@ -1,0 +1,5 @@
+ip-cidr,70.153.157.0/24,proxy
+ip-cidr,70.153.176.128/26,proxy
+ip-cidr,70.153.200.128/26,proxy
+ip-cidr,70.153.216.128/26,proxy
+ip6-cidr,2603:1040:1802::500/120,proxy

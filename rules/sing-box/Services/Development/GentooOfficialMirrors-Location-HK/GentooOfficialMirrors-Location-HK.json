@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "hippocamp.cn.ext.planetunix.net",
+        "hk.mirrors.cicku.me",
+        "mirror.rackspace.com"
+      ]
+    }
+  ]
+}

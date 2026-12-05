@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.ourhome.kiwi",
+        "mirror.2degrees.nz",
+        "mirrors.nz.zappie.host"
+      ]
+    }
+  ]
+}

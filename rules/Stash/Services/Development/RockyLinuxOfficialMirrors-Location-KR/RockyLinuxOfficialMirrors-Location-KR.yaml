@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,ftp.kaist.ac.kr"
+  - "DOMAIN,mirror.krfoss.org"
+  - "DOMAIN,mirror.wonchan.net"
+  - "DOMAIN,mirror5.krfoss.org"
+  - "DOMAIN,mirror6.krfoss.org"
+  - "DOMAIN,rocky-linux-asia-northeast3.production.gcp.mirrors.ctrliq.cloud"

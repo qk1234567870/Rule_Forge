@@ -1,0 +1,10 @@
+host,ftp.psn.ru,proxy
+host,ftp.ru.debian.org,proxy
+host,mirror.docker.ru,proxy
+host,mirror.kpfu.ru,proxy
+host,mirror.mephi.ru,proxy
+host,mirror.neftm.ru,proxy
+host,mirror.truenetwork.ru,proxy
+host,mirror.yandex.ru,proxy
+host,mirrors.powernet.com.ru,proxy
+host,repository.su,proxy

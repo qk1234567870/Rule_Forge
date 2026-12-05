@@ -1,0 +1,3 @@
+host,cdn.shopify.com,proxy
+host,extensions.shopifycdn.com,proxy
+host,pos.api.myshopify.com,proxy

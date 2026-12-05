@@ -1,0 +1,14 @@
+[
+  "full:gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+  "full:gitlab.com",
+  "full:registry.gitlab.com",
+  "domain:gitlab-static.net",
+  "domain:gitlab.com",
+  "domain:gitlab.io",
+  "domain:gitlab.net",
+  "regexp:^.+\\.cdn\\.registry\\.gitlab\\-static\\.net$",
+  "regexp:^.+\\.gitlab\\-static\\.net$",
+  "regexp:^.+\\.gitlab\\.com$",
+  "regexp:^.+\\.gitlab\\.io$",
+  "regexp:^.+\\.gitlab\\.net$"
+]

@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN,api-au.zoom.us"
+  - "DOMAIN,api-ca.zoom.us"
+  - "DOMAIN,api-eu.zoom.us"
+  - "DOMAIN,api-in.zoom.us"
+  - "DOMAIN,api-sa.zoom.us"
+  - "DOMAIN,api-sg.zoom.us"
+  - "DOMAIN,api-uk.zoom.us"
+  - "DOMAIN,api-us.zoom.us"
+  - "DOMAIN,api.zoom.us"

@@ -1,0 +1,4 @@
+[
+  "regexp:^.+\\.sharepoint\\.cn$",
+  "regexp:^.+\\.wns\\.windows\\.com$"
+]

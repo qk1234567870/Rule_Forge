@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kz-abe-as197556.anchors.atlas.ripe.net",
+        "kz-abe-as48503.anchors.atlas.ripe.net",
+        "kz-akt-as21299.anchors.atlas.ripe.net",
+        "kz-ala-as197556.anchors.atlas.ripe.net",
+        "kz-ala-as21299.anchors.atlas.ripe.net",
+        "kz-ala-as39824.anchors.atlas.ripe.net",
+        "kz-ala-as41798.anchors.atlas.ripe.net",
+        "kz-ala-as48503.anchors.atlas.ripe.net",
+        "kz-ala-as9198.anchors.atlas.ripe.net",
+        "kz-ast-as197556.anchors.atlas.ripe.net",
+        "kz-ast-as21299.anchors.atlas.ripe.net",
+        "kz-ast-as48503.anchors.atlas.ripe.net",
+        "kz-ast-as9198.anchors.atlas.ripe.net",
+        "kz-guw-as48503.anchors.atlas.ripe.net",
+        "kz-kgf-as197556.anchors.atlas.ripe.net",
+        "kz-kgf-as21299.anchors.atlas.ripe.net",
+        "kz-kgf-as48503.anchors.atlas.ripe.net",
+        "kz-kzo-as48503.anchors.atlas.ripe.net",
+        "kz-plx-as21282.anchors.atlas.ripe.net",
+        "kz-plx-as48503.anchors.atlas.ripe.net",
+        "kz-pwq-as48503.anchors.atlas.ripe.net",
+        "kz-shy-as197556.anchors.atlas.ripe.net",
+        "kz-shy-as48503.anchors.atlas.ripe.net",
+        "kz-tar-as48503.anchors.atlas.ripe.net",
+        "kz-ukk-as48503.anchors.atlas.ripe.net",
+        "kz-ura-as21299.anchors.atlas.ripe.net",
+        "kz-ura-as48503.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

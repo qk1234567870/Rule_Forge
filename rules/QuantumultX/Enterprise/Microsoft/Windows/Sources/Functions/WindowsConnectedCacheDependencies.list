@@ -1,0 +1,3 @@
+host-wildcard,*.dl.delivery.mp.microsoft.com,proxy
+host-wildcard,*.do.dsp.mp.microsoft.com,proxy
+host-wildcard,*.windowsupdate.com,proxy

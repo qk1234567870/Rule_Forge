@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ka-cs-scratchpad-audio.s3.amazonaws.com"
+      ]
+    }
+  ]
+}

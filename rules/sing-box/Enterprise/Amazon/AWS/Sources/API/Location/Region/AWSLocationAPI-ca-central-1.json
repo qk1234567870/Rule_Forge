@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "geofencing.geo.ca-central-1.amazonaws.com",
+        "maps.geo.ca-central-1.amazonaws.com",
+        "metadata.geo.ca-central-1.amazonaws.com",
+        "places.geo.ca-central-1.amazonaws.com",
+        "routes.geo.ca-central-1.amazonaws.com",
+        "tracking.geo.ca-central-1.amazonaws.com"
+      ]
+    }
+  ]
+}

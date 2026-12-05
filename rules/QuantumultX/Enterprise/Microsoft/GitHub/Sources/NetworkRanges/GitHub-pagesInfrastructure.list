@@ -1,0 +1,10 @@
+ip-cidr,185.199.108.153/32,proxy
+ip-cidr,185.199.109.153/32,proxy
+ip-cidr,185.199.110.153/32,proxy
+ip-cidr,185.199.111.153/32,proxy
+ip-cidr,192.30.252.153/32,proxy
+ip-cidr,192.30.252.154/32,proxy
+ip6-cidr,2606:50c0:8000::153/128,proxy
+ip6-cidr,2606:50c0:8001::153/128,proxy
+ip6-cidr,2606:50c0:8002::153/128,proxy
+ip6-cidr,2606:50c0:8003::153/128,proxy

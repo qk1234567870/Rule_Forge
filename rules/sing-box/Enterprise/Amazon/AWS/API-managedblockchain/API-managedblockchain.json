@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "managedblockchain.ap-northeast-1.amazonaws.com",
+        "managedblockchain.ap-northeast-2.amazonaws.com",
+        "managedblockchain.ap-southeast-1.amazonaws.com",
+        "managedblockchain.eu-west-1.amazonaws.com",
+        "managedblockchain.eu-west-2.amazonaws.com",
+        "managedblockchain.us-east-1.amazonaws.com",
+        "managedblockchain.us-gov-west-1.amazonaws.com"
+      ]
+    }
+  ]
+}

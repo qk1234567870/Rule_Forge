@@ -1,0 +1,40 @@
+# Broadcom（博通）
+
+[← 返回上一層](../README.md)
+
+規則數為此平台實際輸出條目；集合數為原始訂閱集合個數（不含衍生總集合），不同集合可能重疊。
+
+官方名冊驅動：母公司全集為全部已歸屬下屬規則聯集；共享連線依賴不代表獨占所有權。
+
+### 歸屬及產品說明
+
+- Broadcom：Broadcom 已完成收購 VMware。官方來源：https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware
+- VMware：VMware 虛擬化及企業基礎設施。官方來源：https://investors.broadcom.com/news-releases/news-release-details/broadcom-completes-acquisition-vmware
+
+### 整體集合統計
+
+原始集合：4；原始規則出現次數：211；去重候選：105；納入：105；排除：0。
+
+| 規則類型 | 去重納入數 |
+|---|---:|
+| DOMAIN（精確網域） | 1 |
+| DOMAIN-SUFFIX（網域後綴） | 104 |
+| IP-CIDR（IPv4 網段） | 0 |
+| IP-CIDR6（IPv6 網段） | 0 |
+
+| 排除原因（唯一規則） | 數量 |
+|---|---:|
+| 無排除 | 0 |
+
+以企業名稱命名的全集為已歸屬規則的遞迴去重聯集；平台不支援的類型另列 omissions。
+
+
+| 訂閱範圍 | 產出規則數 | 訂閱檔 | 說明 |
+|---|---:|---|---|
+| Broadcom 全集 | 105 | [Broadcom.json](Broadcom.json) | 已審查衍生集合 |
+
+| 分類 / 入口 | 集合數 |
+|---|---:|
+| [Sources（原始來源）](Sources/README.md) | 2 |
+| [VMware](VMware/README.md) | 2 |
+

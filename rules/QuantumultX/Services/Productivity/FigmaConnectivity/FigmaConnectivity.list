@@ -1,0 +1,6 @@
+host-wildcard,*.figma.app,proxy
+host-wildcard,*.figma.com,proxy
+host-wildcard,*.figma.site,proxy
+host-wildcard,*.figmaweave.com,proxy
+host-wildcard,*.makeproxy-c.figma.site,proxy
+host-wildcard,*.makeproxy-m.figma.site,proxy

@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.applicationinsights.azure.cn",
+        "api.applicationinsights.io",
+        "api.applicationinsights.us",
+        "api.loganalytics.azure.cn",
+        "api.loganalytics.io",
+        "api.loganalytics.us",
+        "dc.applicationinsights.azure.cn",
+        "dc.applicationinsights.azure.com",
+        "dc.applicationinsights.us"
+      ]
+    }
+  ]
+}

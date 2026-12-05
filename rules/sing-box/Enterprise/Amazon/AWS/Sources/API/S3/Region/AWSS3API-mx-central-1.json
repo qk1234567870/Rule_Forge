@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "s3.dualstack.mx-central-1.amazonaws.com",
+        "s3.mx-central-1.amazonaws.com"
+      ]
+    }
+  ]
+}

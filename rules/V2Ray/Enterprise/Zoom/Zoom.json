@@ -1,0 +1,20 @@
+[
+  "full:api-au.zoom.us",
+  "full:api-ca.zoom.us",
+  "full:api-eu.zoom.us",
+  "full:api-in.zoom.us",
+  "full:api-sa.zoom.us",
+  "full:api-sg.zoom.us",
+  "full:api-uk.zoom.us",
+  "full:api-us.zoom.us",
+  "full:api.zoom.us",
+  "full:zdmapi.zoom.us",
+  "full:zoom.us",
+  "domain:zoom.com",
+  "domain:zoom.com.cn",
+  "domain:zoom.us",
+  "regexp:^.+\\.zoom\\.com$",
+  "regexp:^.+\\.zoom\\.us$",
+  "regexp:^.+\\.zoomapp\\.cloud$",
+  "regexp:^.+\\.zoomstatus\\.com$"
+]

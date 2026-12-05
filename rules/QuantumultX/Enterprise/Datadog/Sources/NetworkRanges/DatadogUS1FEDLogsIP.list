@@ -1,0 +1,6 @@
+ip-cidr,3.30.62.0/24,proxy
+ip-cidr,3.32.209.0/24,proxy
+ip-cidr,15.205.2.0/25,proxy
+ip6-cidr,2600:1f12:c86:e00::/64,proxy
+ip6-cidr,2600:1f12:c86:e01::/64,proxy
+ip6-cidr,2600:1f12:c86:e02::/64,proxy

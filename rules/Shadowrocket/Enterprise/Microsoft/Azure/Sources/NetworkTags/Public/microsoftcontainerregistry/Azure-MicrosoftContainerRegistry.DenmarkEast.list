@@ -1,0 +1,6 @@
+IP-CIDR,9.205.72.0/29,no-resolve
+IP-CIDR,9.205.96.0/29,no-resolve
+IP-CIDR,9.205.112.0/29,no-resolve
+IP-CIDR6,2603:1020:1602:400::/125,no-resolve
+IP-CIDR6,2603:1020:1602:800::/125,no-resolve
+IP-CIDR6,2603:1020:1602:c00::/125,no-resolve

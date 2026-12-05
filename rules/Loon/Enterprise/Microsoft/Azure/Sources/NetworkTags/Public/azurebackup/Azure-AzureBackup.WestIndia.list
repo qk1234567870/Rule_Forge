@@ -1,0 +1,5 @@
+IP-CIDR,20.192.80.64/26,no-resolve
+IP-CIDR,104.211.147.0/26,no-resolve
+IP-CIDR,104.211.147.64/27,no-resolve
+IP-CIDR6,2603:1040:806:3::280/121,no-resolve
+IP-CIDR6,2603:1040:806:402::200/121,no-resolve

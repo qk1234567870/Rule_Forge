@@ -1,0 +1,5 @@
+host,rdap.afrinic.net,proxy
+host,rdap.apnic.net,proxy
+host,rdap.arin.net,proxy
+host,rdap.db.ripe.net,proxy
+host,rdap.lacnic.net,proxy

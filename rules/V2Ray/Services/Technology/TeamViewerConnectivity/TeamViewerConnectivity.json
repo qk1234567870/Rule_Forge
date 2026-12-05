@@ -1,0 +1,7 @@
+[
+  "full:configdl.teamviewer.com",
+  "full:webapi.teamviewer.com",
+  "regexp:^.+\\.teamviewer\\.com$",
+  "regexp:^master[^.]*\\.teamviewer\\.com$",
+  "regexp:^router[^.]*\\.teamviewer\\.com$"
+]

@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "arch.midov.pl",
+        "arch.sakamoto.pl",
+        "ftp.icm.edu.pl",
+        "ftp.psnc.pl",
+        "mirror.alldaydev.com",
+        "mirror.juniorjpdj.pl",
+        "warsaw.mirror.pkgbuild.com"
+      ]
+    }
+  ]
+}

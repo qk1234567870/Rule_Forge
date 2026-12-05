@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "iotfleetwise.ap-south-1.amazonaws.com",
+        "iotfleetwise.eu-central-1.amazonaws.com",
+        "iotfleetwise.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

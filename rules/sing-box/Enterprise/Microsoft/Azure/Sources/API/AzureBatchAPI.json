@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "batch.chinacloudapi.cn",
+        "batch.core.usgovcloudapi.net",
+        "batch.core.windows.net"
+      ]
+    }
+  ]
+}

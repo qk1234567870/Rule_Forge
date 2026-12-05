@@ -1,0 +1,10 @@
+host,clouddirectory.ap-southeast-1.amazonaws.com,proxy
+host,clouddirectory.ap-southeast-2.amazonaws.com,proxy
+host,clouddirectory.ca-central-1.amazonaws.com,proxy
+host,clouddirectory.eu-central-1.amazonaws.com,proxy
+host,clouddirectory.eu-west-1.amazonaws.com,proxy
+host,clouddirectory.eu-west-2.amazonaws.com,proxy
+host,clouddirectory.us-east-1.amazonaws.com,proxy
+host,clouddirectory.us-east-2.amazonaws.com,proxy
+host,clouddirectory.us-gov-west-1.amazonaws.com,proxy
+host,clouddirectory.us-west-2.amazonaws.com,proxy

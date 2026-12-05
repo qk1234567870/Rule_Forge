@@ -1,0 +1,44 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "rum.af-south-1.amazonaws.com",
+        "rum.ap-east-1.amazonaws.com",
+        "rum.ap-northeast-1.amazonaws.com",
+        "rum.ap-northeast-2.amazonaws.com",
+        "rum.ap-northeast-3.amazonaws.com",
+        "rum.ap-south-1.amazonaws.com",
+        "rum.ap-south-2.amazonaws.com",
+        "rum.ap-southeast-1.amazonaws.com",
+        "rum.ap-southeast-2.amazonaws.com",
+        "rum.ap-southeast-3.amazonaws.com",
+        "rum.ap-southeast-4.amazonaws.com",
+        "rum.ap-southeast-5.amazonaws.com",
+        "rum.ap-southeast-7.amazonaws.com",
+        "rum.ca-central-1.amazonaws.com",
+        "rum.ca-west-1.amazonaws.com",
+        "rum.eu-central-1.amazonaws.com",
+        "rum.eu-central-2.amazonaws.com",
+        "rum.eu-north-1.amazonaws.com",
+        "rum.eu-south-1.amazonaws.com",
+        "rum.eu-south-2.amazonaws.com",
+        "rum.eu-west-1.amazonaws.com",
+        "rum.eu-west-2.amazonaws.com",
+        "rum.eu-west-3.amazonaws.com",
+        "rum.eusc-de-east-1.amazonaws.eu",
+        "rum.il-central-1.amazonaws.com",
+        "rum.me-central-1.amazonaws.com",
+        "rum.me-south-1.amazonaws.com",
+        "rum.mx-central-1.amazonaws.com",
+        "rum.sa-east-1.amazonaws.com",
+        "rum.us-east-1.amazonaws.com",
+        "rum.us-east-2.amazonaws.com",
+        "rum.us-gov-east-1.amazonaws.com",
+        "rum.us-gov-west-1.amazonaws.com",
+        "rum.us-west-1.amazonaws.com",
+        "rum.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+host,arch.mirror.winslow.cloud,proxy
+host,archlinux-mirror.techticity.com,proxy
+host,ca.mirror.cx,proxy
+host,ca.mirrors.cicku.me,proxy
+host,ca.mirrors.mk,proxy
+host,mirror.0xem.ma,proxy
+host,mirror.acadielinux.ca,proxy
+host,mirror.cpsc.ucalgary.ca,proxy
+host,mirror.csclub.uwaterloo.ca,proxy
+host,mirror.franscorack.com,proxy
+host,mirror.quantum5.ca,proxy
+host,mirror.scd31.com,proxy
+host,mirror.xenyth.net,proxy
+host,mirror2.evolution-host.com,proxy
+host,mirrors.pablonara.com,proxy
+host,muug.ca,proxy
+host,upstream-1.pablonara.com,proxy

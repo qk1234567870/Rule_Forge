@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cm-dla-as328913.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

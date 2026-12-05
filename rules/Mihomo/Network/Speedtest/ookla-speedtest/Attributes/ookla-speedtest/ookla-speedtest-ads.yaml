@@ -1,0 +1,2 @@
+payload:
+  - "DOMAIN-REGEX,^speed\\.(coe|open)\\.ad\\.([a-z]{2}([a-z])?([a-z]{2})?([a-z])?)\\.prod\\.hosts\\.ooklaserver\\.net$"

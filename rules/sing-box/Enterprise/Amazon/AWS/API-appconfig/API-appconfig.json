@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "appconfig.af-south-1.amazonaws.com",
+        "appconfig.ap-east-1.amazonaws.com",
+        "appconfig.ap-east-2.amazonaws.com",
+        "appconfig.ap-northeast-1.amazonaws.com",
+        "appconfig.ap-northeast-2.amazonaws.com",
+        "appconfig.ap-northeast-3.amazonaws.com",
+        "appconfig.ap-south-1.amazonaws.com",
+        "appconfig.ap-south-2.amazonaws.com",
+        "appconfig.ap-southeast-1.amazonaws.com",
+        "appconfig.ap-southeast-2.amazonaws.com",
+        "appconfig.ap-southeast-3.amazonaws.com",
+        "appconfig.ap-southeast-4.amazonaws.com",
+        "appconfig.ap-southeast-5.amazonaws.com",
+        "appconfig.ap-southeast-6.amazonaws.com",
+        "appconfig.ap-southeast-7.amazonaws.com",
+        "appconfig.ca-central-1.amazonaws.com",
+        "appconfig.ca-west-1.amazonaws.com",
+        "appconfig.cn-north-1.amazonaws.com.cn",
+        "appconfig.cn-northwest-1.amazonaws.com.cn",
+        "appconfig.eu-central-1.amazonaws.com",
+        "appconfig.eu-central-2.amazonaws.com",
+        "appconfig.eu-north-1.amazonaws.com",
+        "appconfig.eu-south-1.amazonaws.com",
+        "appconfig.eu-south-2.amazonaws.com",
+        "appconfig.eu-west-1.amazonaws.com",
+        "appconfig.eu-west-2.amazonaws.com",
+        "appconfig.eu-west-3.amazonaws.com",
+        "appconfig.eusc-de-east-1.amazonaws.eu",
+        "appconfig.il-central-1.amazonaws.com",
+        "appconfig.me-central-1.amazonaws.com",
+        "appconfig.me-south-1.amazonaws.com",
+        "appconfig.mx-central-1.amazonaws.com",
+        "appconfig.sa-east-1.amazonaws.com",
+        "appconfig.us-east-1.amazonaws.com",
+        "appconfig.us-east-2.amazonaws.com",
+        "appconfig.us-gov-east-1.amazonaws.com",
+        "appconfig.us-gov-west-1.amazonaws.com",
+        "appconfig.us-west-1.amazonaws.com",
+        "appconfig.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

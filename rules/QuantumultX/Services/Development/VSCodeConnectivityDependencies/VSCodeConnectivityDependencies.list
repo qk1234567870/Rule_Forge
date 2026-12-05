@@ -1,0 +1,13 @@
+host,code.visualstudio.com,proxy
+host,default.exp-tas.com,proxy
+host,download.visualstudio.microsoft.com,proxy
+host,go.microsoft.com,proxy
+host,marketplace.visualstudio.com,proxy
+host,raw.githubusercontent.com,proxy
+host,rink.hockeyapp.net,proxy
+host,update.code.visualstudio.com,proxy
+host,vscode-sync-insiders.trafficmanager.net,proxy
+host,vscode-sync.trafficmanager.net,proxy
+host,vscode.dev,proxy
+host,vscode.download.prss.microsoft.com,proxy
+host,vsmarketplacebadges.dev,proxy

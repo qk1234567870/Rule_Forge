@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,waf-fips.amazonaws.com"
+  - "DOMAIN,waf.amazonaws.com"

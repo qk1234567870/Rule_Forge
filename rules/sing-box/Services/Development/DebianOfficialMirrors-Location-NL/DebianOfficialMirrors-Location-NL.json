@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archive.debian.org",
+        "debian.snt.utwente.nl",
+        "ftp.nl.debian.org",
+        "mirror.bgp.rodeo",
+        "mirror.duocast.net",
+        "mirror.nl.cdn-perfprod.com",
+        "mirror.nl.leaseweb.net",
+        "mirror.pixelhosting.nl",
+        "mirror.tngnet.com",
+        "mirror.vpgrp.io",
+        "mirrors.hostiserver.com",
+        "mirrors.xtom.nl"
+      ]
+    }
+  ]
+}

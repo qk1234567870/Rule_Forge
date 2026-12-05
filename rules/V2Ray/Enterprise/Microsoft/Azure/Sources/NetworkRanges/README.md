@@ -1,0 +1,16 @@
+# NetworkRanges（網段與網路範圍）
+
+[← 返回上一層](../README.md)
+
+規則數為此平台實際輸出條目；集合數為原始訂閱集合個數（不含衍生總集合），不同集合可能重疊。
+
+Azure：Microsoft Azure 雲端運算與服務標籤；網段可能包含第三方租戶。原始規則可能包含第三方依賴。
+
+
+| 訂閱範圍 | 產出規則數 | 訂閱檔 | 說明 |
+|---|---:|---|---|
+| China-AzureArcInfrastructure (ip-array) | 43 | [AzureChina-AzureArcInfrastructure.ip.json](AzureChina-AzureArcInfrastructure.ip.json) | 原始來源集合；範圍依來源 |
+| ChinaInfrastructure (ip-array) | 160 | [AzureChinaInfrastructure.ip.json](AzureChinaInfrastructure.ip.json) | 原始來源集合；範圍依來源 |
+| Government-AzureArcInfrastructure (ip-array) | 53 | [AzureGovernment-AzureArcInfrastructure.ip.json](AzureGovernment-AzureArcInfrastructure.ip.json) | 原始來源集合；範圍依來源 |
+| GovernmentInfrastructure (ip-array) | 157 | [AzureGovernmentInfrastructure.ip.json](AzureGovernmentInfrastructure.ip.json) | 原始來源集合；範圍依來源 |
+| Infrastructure（基礎設施） (ip-array) | 8245 | [AzureInfrastructure.ip.json](AzureInfrastructure.ip.json) | 原始來源集合；範圍依來源 |

@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.flo.c-f.ro",
+        "mirror.linux.ro",
+        "mirrors.hosterion.ro",
+        "mirrors.hostico.ro",
+        "mirrors.nav.ro",
+        "mirrors.nxthost.com",
+        "mirrors.pidginhost.com",
+        "ro.mirror.flokinet.net"
+      ]
+    }
+  ]
+}

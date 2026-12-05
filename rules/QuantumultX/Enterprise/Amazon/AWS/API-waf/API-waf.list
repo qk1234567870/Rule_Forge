@@ -1,0 +1,2 @@
+host,waf-fips.amazonaws.com,proxy
+host,waf.amazonaws.com,proxy

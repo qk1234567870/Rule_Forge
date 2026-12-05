@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "lonestarcell.com",
+        "mtn.cm",
+        "mtn.co.rw",
+        "mtn.co.sz",
+        "mtn.co.ug",
+        "mtn.com.gh",
+        "mtn.ng",
+        "mtn.zm",
+        "www.mtn.bj",
+        "www.mtn.cg",
+        "www.mtn.ci",
+        "www.mtn.co.za",
+        "www.mtn.com.ss"
+      ]
+    }
+  ]
+}

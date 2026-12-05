@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.dk.team.blue",
+        "mirror.group.one",
+        "mirror.netsite.dk",
+        "mirrors.c0urier.net",
+        "mirrors.dotsrc.org",
+        "mirrors.fibianet.dk"
+      ]
+    }
+  ]
+}

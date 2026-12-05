@@ -1,0 +1,12 @@
+payload:
+  - "DOMAIN,proton.ap-northeast-1.amazonaws.com"
+  - "DOMAIN,proton.ap-northeast-2.amazonaws.com"
+  - "DOMAIN,proton.ap-southeast-1.amazonaws.com"
+  - "DOMAIN,proton.ap-southeast-2.amazonaws.com"
+  - "DOMAIN,proton.ca-central-1.amazonaws.com"
+  - "DOMAIN,proton.eu-central-1.amazonaws.com"
+  - "DOMAIN,proton.eu-west-1.amazonaws.com"
+  - "DOMAIN,proton.eu-west-2.amazonaws.com"
+  - "DOMAIN,proton.us-east-1.amazonaws.com"
+  - "DOMAIN,proton.us-east-2.amazonaws.com"
+  - "DOMAIN,proton.us-west-2.amazonaws.com"

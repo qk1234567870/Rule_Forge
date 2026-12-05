@@ -1,0 +1,18 @@
+[
+  "full:sfu.voip.signal.org",
+  "full:signal.art",
+  "full:signal.group",
+  "full:signal.link",
+  "full:signal.me",
+  "full:signal.tube",
+  "full:turn3.voip.signal.org",
+  "domain:signal.art",
+  "domain:signal.group",
+  "domain:signal.link",
+  "domain:signal.me",
+  "domain:signal.org",
+  "domain:signal.tube",
+  "domain:signalusers.org",
+  "domain:whispersystems.org",
+  "regexp:^.+\\.signal\\.org$"
+]

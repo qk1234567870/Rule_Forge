@@ -1,0 +1,7 @@
+host,ftp.usa.openbsd.org,proxy
+host,mirrors.gigenet.com,proxy
+host,mirrors.mit.edu,proxy
+host,mirrors.ocf.berkeley.edu,proxy
+host,mirrors.sonic.net,proxy
+host,openbsd.mirror.constant.com,proxy
+host,plug-mirror.rcac.purdue.edu,proxy

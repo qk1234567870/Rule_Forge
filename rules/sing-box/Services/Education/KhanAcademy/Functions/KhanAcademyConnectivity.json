@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "classroom.khanacademy.org",
+        "kasandbox.org",
+        "kastatic.org",
+        "khanacademy.org",
+        "www.khanacademy.org"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.khanacademy\\.org$"
+      ]
+    }
+  ]
+}

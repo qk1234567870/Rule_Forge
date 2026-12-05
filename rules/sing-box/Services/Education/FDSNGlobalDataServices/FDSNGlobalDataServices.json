@@ -1,0 +1,44 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.franceseisme.fr",
+        "api.geoshake.org",
+        "auspass.edu.au",
+        "batsws.earth.sinica.edu.tw",
+        "data.raspberryshake.org",
+        "earthquake.usgs.gov",
+        "earthquakescanada.nrcan.gc.ca",
+        "eida-sc3.infp.ro",
+        "eida.bgr.de",
+        "eida.bgs.ac.uk",
+        "eida.ethz.ch",
+        "eida.gein.noa.gr",
+        "eida.geo.uib.no",
+        "eida.koeri.boun.edu.tr",
+        "erde.geophysik.uni-muenchen.de",
+        "fdsnws.sismologia.ign.es",
+        "geofon.gfz.de",
+        "osdc.obslab.cn",
+        "rsbr.iag.usp.br",
+        "sdis.emsd.ru",
+        "seisdata.epos-france.fr",
+        "seisrequest.iag.usp.br",
+        "service-nrt.geonet.org.nz",
+        "service.earthscope.org",
+        "service.geonet.org.nz",
+        "service.ncedc.org",
+        "service.scedc.caltech.edu",
+        "webservices.ingv.it",
+        "ws.gpi.kit.edu",
+        "ws.icgc.cat",
+        "ws.ipgp.fr",
+        "www.isc.ac.uk",
+        "www.moho.iag.usp.br",
+        "www.orfeus-eu.org",
+        "www.seismicportal.eu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "assetstore.unity.com",
+        "kharma.unity3d.com"
+      ]
+    }
+  ]
+}

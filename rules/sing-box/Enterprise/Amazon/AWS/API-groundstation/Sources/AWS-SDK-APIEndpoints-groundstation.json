@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "groundstation-fips.us-east-1.amazonaws.com",
+        "groundstation-fips.us-east-1.api.aws",
+        "groundstation-fips.us-east-2.amazonaws.com",
+        "groundstation-fips.us-east-2.api.aws",
+        "groundstation-fips.us-west-2.amazonaws.com",
+        "groundstation-fips.us-west-2.api.aws",
+        "groundstation.af-south-1.amazonaws.com",
+        "groundstation.ap-northeast-2.amazonaws.com",
+        "groundstation.ap-southeast-1.amazonaws.com",
+        "groundstation.ap-southeast-2.amazonaws.com",
+        "groundstation.eu-central-1.amazonaws.com",
+        "groundstation.eu-north-1.amazonaws.com",
+        "groundstation.eu-west-1.amazonaws.com",
+        "groundstation.me-south-1.amazonaws.com",
+        "groundstation.sa-east-1.amazonaws.com",
+        "groundstation.us-east-1.amazonaws.com",
+        "groundstation.us-east-2.amazonaws.com",
+        "groundstation.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

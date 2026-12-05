@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "home.lazada.sg",
+        "member.lazada.sg",
+        "pages.lazada.sg",
+        "sellercenter.lazada.sg",
+        "www.lazada.sg"
+      ]
+    }
+  ]
+}

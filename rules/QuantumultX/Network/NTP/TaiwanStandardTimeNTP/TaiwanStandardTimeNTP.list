@@ -1,0 +1,5 @@
+host,clock.stdtime.gov.tw,proxy
+host,tick.stdtime.gov.tw,proxy
+host,time.stdtime.gov.tw,proxy
+host,tock.stdtime.gov.tw,proxy
+host,watch.stdtime.gov.tw,proxy

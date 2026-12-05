@@ -1,0 +1,10 @@
+host,ftp.cn.debian.org,proxy
+host,mirror.lzu.edu.cn,proxy
+host,mirror.nju.edu.cn,proxy
+host,mirror.nyist.edu.cn,proxy
+host,mirrors.bfsu.edu.cn,proxy
+host,mirrors.jlu.edu.cn,proxy
+host,mirrors.qlu.edu.cn,proxy
+host,mirrors.tuna.tsinghua.edu.cn,proxy
+host,mirrors.ustc.edu.cn,proxy
+host,mirrors.zju.edu.cn,proxy

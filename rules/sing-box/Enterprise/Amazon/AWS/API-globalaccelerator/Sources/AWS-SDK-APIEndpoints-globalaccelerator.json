@@ -1,0 +1,44 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "globalaccelerator-fips.us-west-2.amazonaws.com",
+        "globalaccelerator.af-south-1.amazonaws.com",
+        "globalaccelerator.ap-east-1.amazonaws.com",
+        "globalaccelerator.ap-east-2.amazonaws.com",
+        "globalaccelerator.ap-northeast-1.amazonaws.com",
+        "globalaccelerator.ap-northeast-2.amazonaws.com",
+        "globalaccelerator.ap-northeast-3.amazonaws.com",
+        "globalaccelerator.ap-south-1.amazonaws.com",
+        "globalaccelerator.ap-south-2.amazonaws.com",
+        "globalaccelerator.ap-southeast-1.amazonaws.com",
+        "globalaccelerator.ap-southeast-2.amazonaws.com",
+        "globalaccelerator.ap-southeast-3.amazonaws.com",
+        "globalaccelerator.ap-southeast-4.amazonaws.com",
+        "globalaccelerator.ap-southeast-5.amazonaws.com",
+        "globalaccelerator.ap-southeast-6.amazonaws.com",
+        "globalaccelerator.ap-southeast-7.amazonaws.com",
+        "globalaccelerator.ca-central-1.amazonaws.com",
+        "globalaccelerator.ca-west-1.amazonaws.com",
+        "globalaccelerator.eu-central-1.amazonaws.com",
+        "globalaccelerator.eu-central-2.amazonaws.com",
+        "globalaccelerator.eu-north-1.amazonaws.com",
+        "globalaccelerator.eu-south-1.amazonaws.com",
+        "globalaccelerator.eu-south-2.amazonaws.com",
+        "globalaccelerator.eu-west-1.amazonaws.com",
+        "globalaccelerator.eu-west-2.amazonaws.com",
+        "globalaccelerator.eu-west-3.amazonaws.com",
+        "globalaccelerator.il-central-1.amazonaws.com",
+        "globalaccelerator.me-central-1.amazonaws.com",
+        "globalaccelerator.me-south-1.amazonaws.com",
+        "globalaccelerator.mx-central-1.amazonaws.com",
+        "globalaccelerator.sa-east-1.amazonaws.com",
+        "globalaccelerator.us-east-1.amazonaws.com",
+        "globalaccelerator.us-east-2.amazonaws.com",
+        "globalaccelerator.us-west-1.amazonaws.com",
+        "globalaccelerator.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

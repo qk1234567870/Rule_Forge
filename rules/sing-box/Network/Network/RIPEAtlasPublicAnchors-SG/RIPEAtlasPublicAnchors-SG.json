@@ -1,0 +1,35 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sg-bkm-as149020.anchors.atlas.ripe.net",
+        "sg-sin-as12008.anchors.atlas.ripe.net",
+        "sg-sin-as132337.anchors.atlas.ripe.net",
+        "sg-sin-as139225.anchors.atlas.ripe.net",
+        "sg-sin-as140443.anchors.atlas.ripe.net",
+        "sg-sin-as14061.anchors.atlas.ripe.net",
+        "sg-sin-as141235.anchors.atlas.ripe.net",
+        "sg-sin-as14907.anchors.atlas.ripe.net",
+        "sg-sin-as16276.anchors.atlas.ripe.net",
+        "sg-sin-as199610.anchors.atlas.ripe.net",
+        "sg-sin-as202196.anchors.atlas.ripe.net",
+        "sg-sin-as20473.anchors.atlas.ripe.net",
+        "sg-sin-as208722.anchors.atlas.ripe.net",
+        "sg-sin-as216444.anchors.atlas.ripe.net",
+        "sg-sin-as23947.anchors.atlas.ripe.net",
+        "sg-sin-as24482.anchors.atlas.ripe.net",
+        "sg-sin-as3491.anchors.atlas.ripe.net",
+        "sg-sin-as36236.anchors.atlas.ripe.net",
+        "sg-sin-as37989.anchors.atlas.ripe.net",
+        "sg-sin-as38001.anchors.atlas.ripe.net",
+        "sg-sin-as393448.anchors.atlas.ripe.net",
+        "sg-sin-as41095.anchors.atlas.ripe.net",
+        "sg-sin-as45494.anchors.atlas.ripe.net",
+        "sg-sin-as55002.anchors.atlas.ripe.net",
+        "sg-sin-as55569.anchors.atlas.ripe.net",
+        "sg-sin-as63949-client.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

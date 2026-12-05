@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.io.kr",
+        "ftp.lanet.kr",
+        "kr.mirrors.cicku.me",
+        "mirror.distly.kr",
+        "mirror.funami.tech",
+        "mirror.hemino.net",
+        "mirror.keiminem.com",
+        "mirror.krfoss.org",
+        "mirror.pileus.kr",
+        "mirror.siwoo.org",
+        "mirror.techlabs.co.kr",
+        "mirror.wane.kr",
+        "mirror.yuki.net.uk",
+        "mirror2.keiminem.com"
+      ]
+    }
+  ]
+}

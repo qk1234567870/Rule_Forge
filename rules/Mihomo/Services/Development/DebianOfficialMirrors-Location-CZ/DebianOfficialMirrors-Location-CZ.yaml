@@ -1,0 +1,13 @@
+payload:
+  - "DOMAIN,debian-cd.mirror.web4u.cz"
+  - "DOMAIN,debian.mirror.web4u.cz"
+  - "DOMAIN,debian.nic.cz"
+  - "DOMAIN,debian.superhosting.cz"
+  - "DOMAIN,ftp.cvut.cz"
+  - "DOMAIN,ftp.cz.debian.org"
+  - "DOMAIN,ftp.debian.cz"
+  - "DOMAIN,ftp.sh.cvut.cz"
+  - "DOMAIN,ftp.zcu.cz"
+  - "DOMAIN,merlin.fit.vutbr.cz"
+  - "DOMAIN,mirror.dkm.cz"
+  - "DOMAIN,mirror.it4i.cz"

@@ -1,0 +1,3 @@
+host-wildcard,*.figma-gov.com,proxy
+host-wildcard,*.figma-gov.site,proxy
+host-wildcard,*.makeproxy-c.figma-gov.site,proxy

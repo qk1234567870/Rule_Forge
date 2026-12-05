@@ -1,0 +1,3 @@
+host,ftp.swin.edu.au,proxy
+host,rocky-linux-australia-southeast1.production.gcp.mirrors.ctrliq.cloud,proxy
+host,rocky-linux-australia-southeast2.production.gcp.mirrors.ctrliq.cloud,proxy

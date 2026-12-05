@@ -1,0 +1,5 @@
+host,gb.mirrors.cicku.me,proxy
+host,mirror.freethought.uk,proxy
+host,mirrors.melbourne.co.uk,proxy
+host,rocky-linux-europe-west2.production.gcp.mirrors.ctrliq.cloud,proxy
+host,rockylinux.mirrorservice.org,proxy

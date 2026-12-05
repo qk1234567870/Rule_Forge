@@ -1,0 +1,23 @@
+[
+  "full:api.mediatailor.af-south-1.amazonaws.com",
+  "full:api.mediatailor.ap-northeast-1.amazonaws.com",
+  "full:api.mediatailor.ap-northeast-2.amazonaws.com",
+  "full:api.mediatailor.ap-northeast-3.amazonaws.com",
+  "full:api.mediatailor.ap-south-1.amazonaws.com",
+  "full:api.mediatailor.ap-south-2.amazonaws.com",
+  "full:api.mediatailor.ap-southeast-1.amazonaws.com",
+  "full:api.mediatailor.ap-southeast-2.amazonaws.com",
+  "full:api.mediatailor.ap-southeast-4.amazonaws.com",
+  "full:api.mediatailor.ap-southeast-5.amazonaws.com",
+  "full:api.mediatailor.ca-central-1.amazonaws.com",
+  "full:api.mediatailor.eu-central-1.amazonaws.com",
+  "full:api.mediatailor.eu-north-1.amazonaws.com",
+  "full:api.mediatailor.eu-west-1.amazonaws.com",
+  "full:api.mediatailor.eu-west-2.amazonaws.com",
+  "full:api.mediatailor.eu-west-3.amazonaws.com",
+  "full:api.mediatailor.me-central-1.amazonaws.com",
+  "full:api.mediatailor.sa-east-1.amazonaws.com",
+  "full:api.mediatailor.us-east-1.amazonaws.com",
+  "full:api.mediatailor.us-east-2.amazonaws.com",
+  "full:api.mediatailor.us-west-2.amazonaws.com"
+]

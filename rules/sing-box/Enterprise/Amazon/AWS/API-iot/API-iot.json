@@ -1,0 +1,43 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "iot-fips.ca-central-1.amazonaws.com",
+        "iot-fips.us-east-1.amazonaws.com",
+        "iot-fips.us-east-2.amazonaws.com",
+        "iot-fips.us-gov-east-1.amazonaws.com",
+        "iot-fips.us-gov-west-1.amazonaws.com",
+        "iot-fips.us-west-1.amazonaws.com",
+        "iot-fips.us-west-2.amazonaws.com",
+        "iot.ap-east-1.amazonaws.com",
+        "iot.ap-northeast-1.amazonaws.com",
+        "iot.ap-northeast-2.amazonaws.com",
+        "iot.ap-south-1.amazonaws.com",
+        "iot.ap-southeast-1.amazonaws.com",
+        "iot.ap-southeast-2.amazonaws.com",
+        "iot.ap-southeast-5.amazonaws.com",
+        "iot.ca-central-1.amazonaws.com",
+        "iot.cn-north-1.amazonaws.com.cn",
+        "iot.cn-northwest-1.amazonaws.com.cn",
+        "iot.eu-central-1.amazonaws.com",
+        "iot.eu-north-1.amazonaws.com",
+        "iot.eu-south-1.amazonaws.com",
+        "iot.eu-south-2.amazonaws.com",
+        "iot.eu-west-1.amazonaws.com",
+        "iot.eu-west-2.amazonaws.com",
+        "iot.eu-west-3.amazonaws.com",
+        "iot.il-central-1.amazonaws.com",
+        "iot.me-central-1.amazonaws.com",
+        "iot.me-south-1.amazonaws.com",
+        "iot.sa-east-1.amazonaws.com",
+        "iot.us-east-1.amazonaws.com",
+        "iot.us-east-2.amazonaws.com",
+        "iot.us-gov-east-1.amazonaws.com",
+        "iot.us-gov-west-1.amazonaws.com",
+        "iot.us-west-1.amazonaws.com",
+        "iot.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

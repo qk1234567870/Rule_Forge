@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "lidsol.fi-b.unam.mx",
+        "qro.aws.repo.almalinux.org"
+      ]
+    }
+  ]
+}

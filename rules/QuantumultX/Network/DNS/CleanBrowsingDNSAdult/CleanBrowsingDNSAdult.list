@@ -1,0 +1,5 @@
+host,adult-filter-dns.cleanbrowsing.org,proxy
+ip-cidr,185.228.168.10/32,proxy
+ip-cidr,185.228.169.11/32,proxy
+ip6-cidr,2a0d:2a00:1::1/128,proxy
+ip6-cidr,2a0d:2a00:2::1/128,proxy

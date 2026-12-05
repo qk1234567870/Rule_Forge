@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.csiro.au",
+        "cran.ms.unimelb.edu.au",
+        "mirror.aarnet.edu.au"
+      ]
+    }
+  ]
+}

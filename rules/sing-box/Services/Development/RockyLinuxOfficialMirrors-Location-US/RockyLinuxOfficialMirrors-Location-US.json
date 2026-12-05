@@ -1,0 +1,37 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "distro.ibiblio.org",
+        "dl.rockylinux.org",
+        "iad.mirror.rackspace.com",
+        "mirror.chpc.utah.edu",
+        "mirror.cogentco.com",
+        "mirror.radwebhosting.com",
+        "mirror.rnet.missouri.edu",
+        "mirror.shomepower.com",
+        "mirror.spicernetworks.net",
+        "mirror.tzulo.com",
+        "mirrors.gigenet.com",
+        "mirrors.iu13.net",
+        "mirrors.rit.edu",
+        "mirrors.vcea.wsu.edu",
+        "pit.mirror.jurassicinnovations.com",
+        "rocky-linux-us-central1.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-us-east1.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-us-east4.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-us-east5.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-us-south1.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-us-west1.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-us-west2.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-us-west3.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-us-west4.production.gcp.mirrors.ctrliq.cloud",
+        "rocky.deadbatteries.work",
+        "rocky.mirror.lunovpn.com",
+        "rocky.mirror.shastacoe.net",
+        "us.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

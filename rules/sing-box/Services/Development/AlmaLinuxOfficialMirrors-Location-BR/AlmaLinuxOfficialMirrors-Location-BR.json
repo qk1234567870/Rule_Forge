@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux-mirror.unifique.cloud",
+        "for.aws.repo.almalinux.org",
+        "mirror.uepg.br",
+        "mirrors.rda.poa.br"
+      ]
+    }
+  ]
+}

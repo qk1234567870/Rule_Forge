@@ -1,0 +1,5 @@
+DOMAIN,x-1hosts-pro.freedns.controld.com
+IP-CIDR,76.76.2.39/32,no-resolve
+IP-CIDR,76.76.10.39/32,no-resolve
+IP-CIDR6,2606:1a40::39/128,no-resolve
+IP-CIDR6,2606:1a40:1::39/128,no-resolve

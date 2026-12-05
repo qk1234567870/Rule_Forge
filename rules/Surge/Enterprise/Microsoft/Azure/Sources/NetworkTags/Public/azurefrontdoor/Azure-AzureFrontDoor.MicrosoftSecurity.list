@@ -1,0 +1,7 @@
+IP-CIDR,13.107.219.0/24,no-resolve
+IP-CIDR,13.107.227.0/24,no-resolve
+IP-CIDR,13.107.228.0/23,no-resolve
+IP-CIDR,150.171.97.0/24,no-resolve
+IP-CIDR6,2620:1ec:40::/48,no-resolve
+IP-CIDR6,2620:1ec:49::/48,no-resolve
+IP-CIDR6,2620:1ec:4a::/47,no-resolve

@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "wisdom.af-south-1.amazonaws.com",
+        "wisdom.ap-northeast-1.amazonaws.com",
+        "wisdom.ap-northeast-2.amazonaws.com",
+        "wisdom.ap-southeast-1.amazonaws.com",
+        "wisdom.ap-southeast-2.amazonaws.com",
+        "wisdom.ca-central-1.amazonaws.com",
+        "wisdom.eu-central-1.amazonaws.com",
+        "wisdom.eu-west-2.amazonaws.com",
+        "wisdom.us-east-1.amazonaws.com",
+        "wisdom.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

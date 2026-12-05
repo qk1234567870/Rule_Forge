@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN,thinclient.ap-south-1.amazonaws.com"
+  - "DOMAIN,thinclient.ca-central-1.amazonaws.com"
+  - "DOMAIN,thinclient.eu-central-1.amazonaws.com"
+  - "DOMAIN,thinclient.eu-west-1.amazonaws.com"
+  - "DOMAIN,thinclient.eu-west-2.amazonaws.com"
+  - "DOMAIN,thinclient.us-east-1.amazonaws.com"
+  - "DOMAIN,thinclient.us-west-2.amazonaws.com"

@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "workdocs-fips.us-east-1.amazonaws.com",
+        "workdocs-fips.us-west-2.amazonaws.com",
+        "workdocs.ap-northeast-1.amazonaws.com",
+        "workdocs.ap-southeast-1.amazonaws.com",
+        "workdocs.ap-southeast-2.amazonaws.com",
+        "workdocs.eu-west-1.amazonaws.com",
+        "workdocs.us-east-1.amazonaws.com",
+        "workdocs.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.docker.ru",
+        "mirror.truenetwork.ru",
+        "mirror.yandex.ru"
+      ]
+    }
+  ]
+}

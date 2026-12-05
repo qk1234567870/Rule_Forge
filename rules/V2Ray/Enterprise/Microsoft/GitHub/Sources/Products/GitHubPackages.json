@@ -1,0 +1,21 @@
+[
+  "full:containers.pkg.github.com",
+  "full:docker-proxy.pkg.github.com",
+  "full:docker.pkg.github.com",
+  "full:maven.pkg.github.com",
+  "full:mavenregistryv2prod.blob.core.windows.net",
+  "full:npm-beta-proxy.pkg.github.com",
+  "full:npm-beta.pkg.github.com",
+  "full:npm-proxy.pkg.github.com",
+  "full:npm.pkg.github.com",
+  "full:npmregistryv2prod.blob.core.windows.net",
+  "full:nuget.pkg.github.com",
+  "full:nugetregistryv2prod.blob.core.windows.net",
+  "full:rubygems.pkg.github.com",
+  "full:rubygemsregistryv2prod.blob.core.windows.net",
+  "regexp:^.+\\.ghcr\\.io$",
+  "regexp:^.+\\.github\\.com$",
+  "regexp:^.+\\.githubassets\\.com$",
+  "regexp:^.+\\.githubusercontent\\.com$",
+  "regexp:^.+\\.pkg\\.github\\.com$"
+]

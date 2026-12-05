@@ -1,0 +1,11 @@
+IP-CIDR,129.38.64.0/18,no-resolve
+IP-CIDR,149.130.160.0/19,no-resolve
+IP-CIDR,157.137.192.0/19,no-resolve
+IP-CIDR,157.137.224.0/20,no-resolve
+IP-CIDR,157.137.254.0/24,no-resolve
+IP-CIDR,158.247.96.0/22,no-resolve
+IP-CIDR,158.247.100.0/25,no-resolve
+IP-CIDR,158.247.104.0/22,no-resolve
+IP-CIDR,158.247.112.0/23,no-resolve
+IP-CIDR,158.247.114.128/25,no-resolve
+IP-CIDR,158.247.120.0/21,no-resolve

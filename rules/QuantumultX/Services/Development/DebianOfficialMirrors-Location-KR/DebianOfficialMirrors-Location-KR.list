@@ -1,0 +1,5 @@
+host,ftp.kaist.ac.kr,proxy
+host,ftp.kr.debian.org,proxy
+host,ftp.lanet.kr,proxy
+host,mirror.siwoo.org,proxy
+host,mirror.yuki.net.uk,proxy

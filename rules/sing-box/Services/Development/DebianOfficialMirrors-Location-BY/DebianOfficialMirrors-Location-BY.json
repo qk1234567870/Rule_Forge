@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.by.debian.org",
+        "ftp.byfly.by",
+        "mirror.datacenter.by"
+      ]
+    }
+  ]
+}

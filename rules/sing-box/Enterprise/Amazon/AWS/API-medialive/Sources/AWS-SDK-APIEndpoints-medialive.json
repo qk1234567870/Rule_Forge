@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "medialive-fips.us-east-1.amazonaws.com",
+        "medialive-fips.us-east-2.amazonaws.com",
+        "medialive-fips.us-west-2.amazonaws.com",
+        "medialive.ap-northeast-1.amazonaws.com",
+        "medialive.ap-northeast-2.amazonaws.com",
+        "medialive.ap-northeast-3.amazonaws.com",
+        "medialive.ap-south-1.amazonaws.com",
+        "medialive.ap-south-2.amazonaws.com",
+        "medialive.ap-southeast-1.amazonaws.com",
+        "medialive.ap-southeast-2.amazonaws.com",
+        "medialive.ap-southeast-4.amazonaws.com",
+        "medialive.ap-southeast-5.amazonaws.com",
+        "medialive.ca-central-1.amazonaws.com",
+        "medialive.eu-central-1.amazonaws.com",
+        "medialive.eu-north-1.amazonaws.com",
+        "medialive.eu-west-1.amazonaws.com",
+        "medialive.eu-west-2.amazonaws.com",
+        "medialive.eu-west-3.amazonaws.com",
+        "medialive.me-central-1.amazonaws.com",
+        "medialive.sa-east-1.amazonaws.com",
+        "medialive.us-east-1.amazonaws.com",
+        "medialive.us-east-2.amazonaws.com",
+        "medialive.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+host,s3-fips.ca-central-1.amazonaws.com,proxy
+host,s3-fips.ca-west-1.amazonaws.com,proxy
+host,s3-fips.dualstack.ca-central-1.amazonaws.com,proxy
+host,s3-fips.dualstack.ca-west-1.amazonaws.com,proxy
+host,s3-fips.dualstack.us-east-1.amazonaws.com,proxy
+host,s3-fips.dualstack.us-east-2.amazonaws.com,proxy
+host,s3-fips.dualstack.us-gov-east-1.amazonaws.com,proxy
+host,s3-fips.dualstack.us-gov-west-1.amazonaws.com,proxy
+host,s3-fips.dualstack.us-west-1.amazonaws.com,proxy
+host,s3-fips.dualstack.us-west-2.amazonaws.com,proxy
+host,s3-fips.us-east-1.amazonaws.com,proxy
+host,s3-fips.us-east-2.amazonaws.com,proxy
+host,s3-fips.us-gov-east-1.amazonaws.com,proxy
+host,s3-fips.us-gov-west-1.amazonaws.com,proxy
+host,s3-fips.us-west-1.amazonaws.com,proxy
+host,s3-fips.us-west-2.amazonaws.com,proxy

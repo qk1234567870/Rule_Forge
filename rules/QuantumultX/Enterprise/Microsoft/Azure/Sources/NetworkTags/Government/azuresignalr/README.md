@@ -1,0 +1,15 @@
+# azuresignalr
+
+[← 返回上一層](../README.md)
+
+規則數為此平台實際輸出條目；集合數為原始訂閱集合個數（不含衍生總集合），不同集合可能重疊。
+
+Azure：Microsoft Azure 雲端運算與服務標籤；網段可能包含第三方租戶。原始規則可能包含第三方依賴。
+
+
+| 訂閱範圍 | 產出規則數 | 訂閱檔 | 說明 |
+|---|---:|---|---|
+| Government-AzureSignalR | 14 | [AzureGovernment-AzureSignalR.list](AzureGovernment-AzureSignalR.list) | 原始來源集合；範圍依來源 |
+| Government-AzureSignalR.USDoDEast | 1 | [AzureGovernment-AzureSignalR.USDoDEast.list](AzureGovernment-AzureSignalR.USDoDEast.list) | 原始來源集合；範圍依來源 |
+| Government-AzureSignalR.USGovArizona | 6 | [AzureGovernment-AzureSignalR.USGovArizona.list](AzureGovernment-AzureSignalR.USGovArizona.list) | 原始來源集合；範圍依來源 |
+| Government-AzureSignalR.USGovVirginia | 6 | [AzureGovernment-AzureSignalR.USGovVirginia.list](AzureGovernment-AzureSignalR.USGovVirginia.list) | 原始來源集合；範圍依來源 |

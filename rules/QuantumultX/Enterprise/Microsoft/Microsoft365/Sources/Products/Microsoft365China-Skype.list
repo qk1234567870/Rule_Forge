@@ -1,0 +1,11 @@
+host,teams.microsoftonline.cn,proxy
+host-wildcard,*.teams.microsoftonline.cn,proxy
+ip-cidr,40.72.124.128/28,proxy
+ip-cidr,42.159.34.32/27,proxy
+ip-cidr,42.159.34.64/27,proxy
+ip-cidr,42.159.34.96/28,proxy
+ip-cidr,42.159.162.32/27,proxy
+ip-cidr,42.159.162.64/27,proxy
+ip-cidr,42.159.162.96/28,proxy
+ip-cidr,159.27.160.0/21,proxy
+ip6-cidr,2406:e500:4a00::/39,proxy

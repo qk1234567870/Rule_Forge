@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "copilot-proxy.githubusercontent.com",
+        "copilot-telemetry.githubusercontent.com",
+        "default.exp-tas.com",
+        "production-copilot-host-austriaeast.webpubsub.azure.com",
+        "production-copilot-host-centralus-02.webpubsub.azure.com",
+        "production-copilot-host-centralus.webpubsub.azure.com",
+        "production-copilot-host-eastasia.webpubsub.azure.com",
+        "production-copilot-host-westus.webpubsub.azure.com",
+        "production-copilot-host-westus3.webpubsub.azure.com",
+        "production-copilot-host.webpubsub.azure.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.github\\.com$",
+        "^.+\\.githubcopilot\\.com$",
+        "^.+\\.githubusercontent\\.com$",
+        "^.+\\.wps\\.githubcopilot\\.com$"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "monitoring-fips.us-east-1.amazonaws.com",
+        "monitoring-fips.us-east-2.amazonaws.com",
+        "monitoring-fips.us-west-1.amazonaws.com",
+        "monitoring-fips.us-west-2.amazonaws.com",
+        "monitoring.af-south-1.amazonaws.com",
+        "monitoring.ap-east-1.amazonaws.com",
+        "monitoring.ap-east-2.amazonaws.com",
+        "monitoring.ap-northeast-1.amazonaws.com",
+        "monitoring.ap-northeast-2.amazonaws.com",
+        "monitoring.ap-northeast-3.amazonaws.com",
+        "monitoring.ap-south-1.amazonaws.com",
+        "monitoring.ap-south-2.amazonaws.com",
+        "monitoring.ap-southeast-1.amazonaws.com",
+        "monitoring.ap-southeast-2.amazonaws.com",
+        "monitoring.ap-southeast-3.amazonaws.com",
+        "monitoring.ap-southeast-4.amazonaws.com",
+        "monitoring.ap-southeast-5.amazonaws.com",
+        "monitoring.ap-southeast-6.amazonaws.com",
+        "monitoring.ap-southeast-7.amazonaws.com",
+        "monitoring.ca-central-1.amazonaws.com",
+        "monitoring.ca-west-1.amazonaws.com",
+        "monitoring.cn-north-1.amazonaws.com.cn",
+        "monitoring.cn-northwest-1.amazonaws.com.cn",
+        "monitoring.eu-central-1.amazonaws.com",
+        "monitoring.eu-central-2.amazonaws.com",
+        "monitoring.eu-north-1.amazonaws.com",
+        "monitoring.eu-south-1.amazonaws.com",
+        "monitoring.eu-south-2.amazonaws.com",
+        "monitoring.eu-west-1.amazonaws.com",
+        "monitoring.eu-west-2.amazonaws.com",
+        "monitoring.eu-west-3.amazonaws.com",
+        "monitoring.eusc-de-east-1.amazonaws.eu",
+        "monitoring.il-central-1.amazonaws.com",
+        "monitoring.me-central-1.amazonaws.com",
+        "monitoring.me-south-1.amazonaws.com",
+        "monitoring.mx-central-1.amazonaws.com",
+        "monitoring.sa-east-1.amazonaws.com",
+        "monitoring.us-east-1.amazonaws.com",
+        "monitoring.us-east-2.amazonaws.com",
+        "monitoring.us-gov-east-1.amazonaws.com",
+        "monitoring.us-gov-west-1.amazonaws.com",
+        "monitoring.us-west-1.amazonaws.com",
+        "monitoring.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

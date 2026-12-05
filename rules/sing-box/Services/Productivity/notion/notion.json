@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.notion.com",
+        "app.notion.com",
+        "audioprocessor.app.notion.com",
+        "desktop-release.notion-static.com",
+        "img.notionusercontent.com",
+        "notion-custom.com",
+        "notion.com",
+        "notion.site",
+        "notion.so",
+        "notionusercontent.com",
+        "secure.notion-static.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "notion-static.com",
+        "notion-status.com",
+        "notion.com",
+        "notion.new",
+        "notion.site",
+        "notion.so",
+        "notionusercontent.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.notion\\.com$"
+      ]
+    }
+  ]
+}

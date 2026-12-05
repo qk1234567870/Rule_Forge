@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cr-fil-as273147.anchors.atlas.ripe.net",
+        "cr-scz-as263762.anchors.atlas.ripe.net",
+        "cr-sjo-as263779.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

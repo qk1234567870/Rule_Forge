@@ -1,0 +1,8 @@
+[
+  "full:classroom.khanacademy.org",
+  "full:kasandbox.org",
+  "full:kastatic.org",
+  "full:khanacademy.org",
+  "full:www.khanacademy.org",
+  "regexp:^.+\\.khanacademy\\.org$"
+]

@@ -1,0 +1,6 @@
+AdAway default blocklist; contributors Kicelo, Dominik Schuermann and subsequent contributors in commit history.
+Source: https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt
+History: https://github.com/AdAway/adaway.github.io/commits/master/hosts.txt
+License: CC Attribution 3.0 https://creativecommons.org/licenses/by/3.0/
+Adaptation: converted sinkhole hosts mappings to exact hostname rules, omitted localhost, deduplicated and sorted. No endorsement implied.
+Source SHA256: 8c925c37a5eaa5e1c582c76e12301797861addee5ad0fa0e6e46c9dd0136fe55

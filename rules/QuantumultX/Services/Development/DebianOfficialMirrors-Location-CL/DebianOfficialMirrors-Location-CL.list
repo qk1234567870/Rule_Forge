@@ -1,0 +1,4 @@
+host,debian-mirror.puq.apoapsis.cl,proxy
+host,ftp.cl.debian.org,proxy
+host,mirror.hnd.cl,proxy
+host,mirror.insacom.cl,proxy

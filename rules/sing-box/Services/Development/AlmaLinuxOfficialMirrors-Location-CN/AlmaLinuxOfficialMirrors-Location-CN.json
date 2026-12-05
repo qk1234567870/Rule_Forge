@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.sjtu.edu.cn",
+        "mirrors.aliyun.com",
+        "mirrors.qlu.edu.cn",
+        "mirrors.tencent.com",
+        "mirrors.zju.edu.cn"
+      ]
+    }
+  ]
+}

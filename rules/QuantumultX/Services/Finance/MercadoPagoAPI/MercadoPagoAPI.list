@@ -1,0 +1,4 @@
+host,api.mercadopago.com,proxy
+host,mobile.mercadopago.com,proxy
+host,www.mercadopago.cl,proxy
+host,www.mercadopago.com.cr,proxy

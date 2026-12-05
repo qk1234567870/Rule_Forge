@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.hub-proxy.unity3d.com",
+        "config.hub-proxy.unity3d.com",
+        "core.hub-proxy.unity3d.com",
+        "download.unity3d.com",
+        "live-platform-api.prd.ld.unity3d.com",
+        "public-cdn.cloud.unity3d.com"
+      ]
+    }
+  ]
+}

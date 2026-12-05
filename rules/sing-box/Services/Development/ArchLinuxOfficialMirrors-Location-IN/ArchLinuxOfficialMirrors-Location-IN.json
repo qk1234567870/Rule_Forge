@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.kushwanthreddy.com",
+        "in-mirror.garudalinux.org",
+        "in.arch.niranjan.co",
+        "in.mirrors.cicku.me",
+        "mirror.4v1.in",
+        "mirror.bom.kat.cx",
+        "mirror.dawn.org.in",
+        "mirror.del2.albony.in",
+        "mirror.maa.albony.in",
+        "mirror.sahil.world",
+        "mirrors.abhy.me",
+        "mirrors.nxtgen.com",
+        "mirrors.saswata.cc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "alma.acidman.thelefty.org",
+        "ftp.iij.ad.jp",
+        "ftp.riken.jp",
+        "ftp.udx.icscoe.jp",
+        "ftp.yz.yamagata-u.ac.jp",
+        "mirror.hashy0917.net",
+        "mirror.nogame-no.life",
+        "mirrors.xtom.jp"
+      ]
+    }
+  ]
+}

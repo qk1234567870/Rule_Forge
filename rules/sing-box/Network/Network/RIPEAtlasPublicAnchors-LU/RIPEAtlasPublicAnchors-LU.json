@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "lu-bet-as200129-client.anchors.atlas.ripe.net",
+        "lu-bet-as200129.anchors.atlas.ripe.net",
+        "lu-bet-as49624.anchors.atlas.ripe.net",
+        "lu-bet-as49703.anchors.atlas.ripe.net",
+        "lu-bet-as51405.anchors.atlas.ripe.net",
+        "lu-ctn-as9008.anchors.atlas.ripe.net",
+        "lu-ett-as41273.anchors.atlas.ripe.net",
+        "lu-ezt-as2602.anchors.atlas.ripe.net",
+        "lu-lux-as199524.anchors.atlas.ripe.net",
+        "lu-lux-as25273.anchors.atlas.ripe.net",
+        "lu-lux-as57965.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

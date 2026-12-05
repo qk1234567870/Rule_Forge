@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "connect-fips.ca-central-1.amazonaws.com",
+        "connect-fips.us-east-1.amazonaws.com",
+        "connect-fips.us-west-2.amazonaws.com",
+        "connect.af-south-1.amazonaws.com",
+        "connect.ap-northeast-1.amazonaws.com",
+        "connect.ap-northeast-2.amazonaws.com",
+        "connect.ap-southeast-1.amazonaws.com",
+        "connect.ap-southeast-2.amazonaws.com",
+        "connect.ca-central-1.amazonaws.com",
+        "connect.eu-central-1.amazonaws.com",
+        "connect.eu-west-2.amazonaws.com",
+        "connect.us-east-1.amazonaws.com",
+        "connect.us-gov-west-1.amazonaws.com",
+        "connect.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

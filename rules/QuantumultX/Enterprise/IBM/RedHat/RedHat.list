@@ -1,0 +1,6 @@
+host,api.access.redhat.com,proxy
+host,cert-api.access.redhat.com,proxy
+host,quay.io,proxy
+host,registry.redhat.io,proxy
+host-suffix,redhat.com,proxy
+host-suffix,redhat.org,proxy

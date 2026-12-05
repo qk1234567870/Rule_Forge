@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mv-mle-as7642.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

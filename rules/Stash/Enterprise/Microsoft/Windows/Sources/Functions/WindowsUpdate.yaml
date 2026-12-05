@@ -1,0 +1,9 @@
+payload:
+  - "DOMAIN,emdl.ws.microsoft.com"
+  - "DOMAIN,tsfe.trafficshaping.dsp.mp.microsoft.com"
+  - "DOMAIN-REGEX,^.+\\.delivery\\.mp\\.microsoft\\.com$"
+  - "DOMAIN-REGEX,^.+\\.dl\\.delivery\\.mp\\.microsoft\\.com$"
+  - "DOMAIN-REGEX,^.+\\.download\\.windowsupdate\\.com$"
+  - "DOMAIN-REGEX,^.+\\.prod\\.do\\.dsp\\.mp\\.microsoft\\.com$"
+  - "DOMAIN-REGEX,^.+\\.update\\.microsoft\\.com$"
+  - "DOMAIN-REGEX,^.+\\.windowsupdate\\.com$"

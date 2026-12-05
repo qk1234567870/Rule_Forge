@@ -1,0 +1,5 @@
+host,x-hagezi-ultimate.freedns.controld.com,proxy
+ip-cidr,76.76.2.45/32,proxy
+ip-cidr,76.76.10.45/32,proxy
+ip6-cidr,2606:1a40::45/128,proxy
+ip6-cidr,2606:1a40:1::45/128,proxy

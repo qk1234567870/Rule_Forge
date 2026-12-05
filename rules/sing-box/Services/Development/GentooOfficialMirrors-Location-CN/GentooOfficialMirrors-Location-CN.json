@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.lzu.edu.cn",
+        "mirrors.163.com",
+        "mirrors.aliyun.com",
+        "mirrors.nju.edu.cn",
+        "mirrors.tuna.tsinghua.edu.cn",
+        "mirrors.ustc.edu.cn",
+        "mirrors.zju.edu.cn"
+      ]
+    }
+  ]
+}

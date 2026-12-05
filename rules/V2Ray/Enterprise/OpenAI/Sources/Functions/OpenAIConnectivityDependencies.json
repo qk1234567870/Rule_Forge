@@ -1,0 +1,18 @@
+[
+  "full:cdn.workos.com",
+  "full:challenges.cloudflare.com",
+  "full:forwarder.workos.com",
+  "full:frontend-apps-multi-region.workos.com",
+  "full:humb.apple.com",
+  "full:images.workoscdn.com",
+  "full:js.intercomcdn.com",
+  "full:js.stripe.com",
+  "full:o207216.ingest.sentry.io",
+  "full:o33249.ingest.sentry.io",
+  "full:rum.browser-intake-datadoghq.com",
+  "full:setup.workos.com",
+  "full:workos.imgix.net",
+  "regexp:^.+\\.ct\\.sendgrid\\.net$",
+  "regexp:^.+\\.intercom\\.io$",
+  "regexp:^.+\\.intercomcdn\\.com$"
+]

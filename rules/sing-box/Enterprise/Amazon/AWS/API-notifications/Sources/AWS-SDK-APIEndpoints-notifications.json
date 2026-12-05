@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "notifications.af-south-1.api.aws",
+        "notifications.ap-east-1.api.aws",
+        "notifications.ap-east-2.amazonaws.com",
+        "notifications.ap-northeast-1.api.aws",
+        "notifications.ap-northeast-2.api.aws",
+        "notifications.ap-northeast-3.api.aws",
+        "notifications.ap-south-1.api.aws",
+        "notifications.ap-south-2.api.aws",
+        "notifications.ap-southeast-1.api.aws",
+        "notifications.ap-southeast-2.api.aws",
+        "notifications.ap-southeast-3.api.aws",
+        "notifications.ap-southeast-4.api.aws",
+        "notifications.ap-southeast-5.api.aws",
+        "notifications.ap-southeast-6.amazonaws.com",
+        "notifications.ap-southeast-7.api.aws",
+        "notifications.ca-central-1.api.aws",
+        "notifications.ca-west-1.api.aws",
+        "notifications.cn-north-1.api.amazonwebservices.com.cn",
+        "notifications.cn-northwest-1.api.amazonwebservices.com.cn",
+        "notifications.eu-central-1.api.aws",
+        "notifications.eu-central-2.api.aws",
+        "notifications.eu-north-1.api.aws",
+        "notifications.eu-south-1.api.aws",
+        "notifications.eu-south-2.api.aws",
+        "notifications.eu-west-1.api.aws",
+        "notifications.eu-west-2.api.aws",
+        "notifications.eu-west-3.api.aws",
+        "notifications.eusc-de-east-1.amazonaws.eu",
+        "notifications.il-central-1.api.aws",
+        "notifications.me-central-1.api.aws",
+        "notifications.me-south-1.api.aws",
+        "notifications.mx-central-1.api.aws",
+        "notifications.sa-east-1.api.aws",
+        "notifications.us-east-1.api.aws",
+        "notifications.us-east-2.api.aws",
+        "notifications.us-gov-east-1.api.aws",
+        "notifications.us-gov-west-1.api.aws",
+        "notifications.us-west-1.api.aws",
+        "notifications.us-west-2.api.aws"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+host,iotfleetwise.ap-south-1.amazonaws.com,proxy
+host,iotfleetwise.eu-central-1.amazonaws.com,proxy
+host,iotfleetwise.us-east-1.amazonaws.com,proxy

@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.ap1.datadoghq.com",
+        "api.ap2.datadoghq.com",
+        "api.datadoghq.com",
+        "api.datadoghq.eu",
+        "api.ddog-gov.com",
+        "api.uk1.datadoghq.com",
+        "api.us2.ddog-gov.com",
+        "api.us3.datadoghq.com",
+        "api.us5.datadoghq.com"
+      ]
+    }
+  ]
+}

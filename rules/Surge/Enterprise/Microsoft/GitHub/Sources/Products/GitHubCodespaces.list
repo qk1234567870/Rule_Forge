@@ -1,0 +1,9 @@
+DOMAIN-WILDCARD,*.api.github.com
+DOMAIN-WILDCARD,*.azureedge.net
+DOMAIN-WILDCARD,*.github.com
+DOMAIN-WILDCARD,*.github.dev
+DOMAIN-WILDCARD,*.microsoft.com
+DOMAIN-WILDCARD,*.msecnd.net
+DOMAIN-WILDCARD,*.visualstudio.com
+DOMAIN-WILDCARD,*.vscode-webview.net
+DOMAIN-WILDCARD,*.windows.net

@@ -1,0 +1,8 @@
+host,cgit.freebsd.org,proxy
+host,docs.freebsd.org,proxy
+host,download.freebsd.org,proxy
+host,git.freebsd.org,proxy
+host,pkg.freebsd.org,proxy
+host,vuxml.freebsd.org,proxy
+host,www.freebsd.org,proxy
+host,www.vuxml.org,proxy

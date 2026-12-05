@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.telepoint.bg",
+        "mirrors.uni-plovdiv.net"
+      ]
+    }
+  ]
+}

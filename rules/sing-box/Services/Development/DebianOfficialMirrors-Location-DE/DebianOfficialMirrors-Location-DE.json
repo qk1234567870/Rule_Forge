@@ -1,0 +1,44 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "de.mirrors.clouvider.net",
+        "debian-cd.repulsive.eu",
+        "debian.charite.de",
+        "debian.inf.tu-dresden.de",
+        "debian.mirror.iphh.net",
+        "debian.mirror.lrz.de",
+        "debian.netcologne.de",
+        "debian.tu-bs.de",
+        "debian.uni-due.de",
+        "ftp-stud.hs-esslingen.de",
+        "ftp.de.debian.org",
+        "ftp.fau.de",
+        "ftp.gwdg.de",
+        "ftp.halifax.rwth-aachen.de",
+        "ftp.hosteurope.de",
+        "ftp.stw-bonn.de",
+        "ftp.tu-chemnitz.de",
+        "ftp.uni-hannover.de",
+        "ftp.uni-kl.de",
+        "ftp.uni-mainz.de",
+        "ftp.uni-stuttgart.de",
+        "ftp2.de.debian.org",
+        "mirror.23m.com",
+        "mirror.checkdomain.de",
+        "mirror.creoline.net",
+        "mirror.de.leaseweb.net",
+        "mirror.dogado.de",
+        "mirror.eu.oneandone.net",
+        "mirror.informatik.tu-freiberg.de",
+        "mirror.mk.de",
+        "mirror.plusline.net",
+        "mirror.united-gameserver.de",
+        "mirror.wtnet.de",
+        "mirrors.xtom.de",
+        "pubmirror.plutex.de"
+      ]
+    }
+  ]
+}

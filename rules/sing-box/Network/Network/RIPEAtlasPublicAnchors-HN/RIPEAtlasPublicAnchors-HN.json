@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "hn-sap-as64150.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

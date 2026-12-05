@@ -1,0 +1,6 @@
+host,www.canva.com,proxy
+host-wildcard,*.canva-apps.com,proxy
+host-wildcard,*.canva.ai,proxy
+host-wildcard,*.canva.com,proxy
+host-wildcard,*.canva.link,proxy
+host-wildcard,*.canvacode.com,proxy

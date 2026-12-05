@@ -1,0 +1,17 @@
+host,organization.ap-bangkok.tencentcloudapi.com,proxy
+host,organization.ap-beijing.tencentcloudapi.com,proxy
+host,organization.ap-chengdu.tencentcloudapi.com,proxy
+host,organization.ap-chongqing.tencentcloudapi.com,proxy
+host,organization.ap-guangzhou.tencentcloudapi.com,proxy
+host,organization.ap-hongkong.tencentcloudapi.com,proxy
+host,organization.ap-jakarta.tencentcloudapi.com,proxy
+host,organization.ap-nanjing.tencentcloudapi.com,proxy
+host,organization.ap-seoul.tencentcloudapi.com,proxy
+host,organization.ap-shanghai.tencentcloudapi.com,proxy
+host,organization.ap-singapore.tencentcloudapi.com,proxy
+host,organization.ap-tokyo.tencentcloudapi.com,proxy
+host,organization.eu-frankfurt.tencentcloudapi.com,proxy
+host,organization.intl.tencentcloudapi.com,proxy
+host,organization.na-ashburn.tencentcloudapi.com,proxy
+host,organization.na-siliconvalley.tencentcloudapi.com,proxy
+host,organization.sa-saopaulo.tencentcloudapi.com,proxy

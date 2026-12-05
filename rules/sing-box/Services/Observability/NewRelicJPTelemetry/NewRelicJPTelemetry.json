@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "aws-api.jp.nr-data.net",
+        "bam.jp.nr-data.net",
+        "cloud-collector.jp.nr-data.net",
+        "collector.jp.nr-data.net",
+        "csec.jp.nr-data.net",
+        "identity-api.jp.nr-data.net",
+        "infra-api.jp.nr-data.net",
+        "infrastructure-command-api.jp.nr-data.net",
+        "insights-collector.jp.nr-data.net",
+        "log-api.jp.nr-data.net",
+        "metric-api.jp.nr-data.net",
+        "mobile-collector.jp.nr-data.net",
+        "mobile-crash.jp.nr-data.net",
+        "mobile-symbol-upload.jp.nr-data.net",
+        "nrql-lookup.service.jp.newrelic.com",
+        "opamp.service.jp.newrelic.com",
+        "otlp.jp.nr-data.net",
+        "system-identity-oauth.service.jp.newrelic.com",
+        "trace-api.jp.nr-data.net"
+      ]
+    }
+  ]
+}

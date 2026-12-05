@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_regex": [
+        "^.+\\.dl\\.delivery\\.mp\\.microsoft\\.com$",
+        "^.+\\.do\\.dsp\\.mp\\.microsoft\\.com$",
+        "^.+\\.windowsupdate\\.com$"
+      ]
+    }
+  ]
+}

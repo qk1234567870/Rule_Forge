@@ -1,0 +1,6 @@
+IP-CIDR,34.160.40.115/32,no-resolve
+IP-CIDR,35.244.255.175/32,no-resolve
+IP-CIDR6,2600:1901:0:3af5::/128,no-resolve
+IP-CIDR6,2600:1901:0:d3e7::/128,no-resolve
+IP-CIDR6,2600:1901:0:df08::/128,no-resolve
+IP-CIDR6,2600:1901:0:ffbc::/128,no-resolve

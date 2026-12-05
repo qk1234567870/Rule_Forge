@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ca.mirrors.cicku.me",
+        "elara.ca.ext.planetunix.net",
+        "gentoo.iro.umontreal.ca",
+        "gentoo.mirrors.ovh.net",
+        "mirror.csclub.uwaterloo.ca",
+        "mirror.reenigne.net"
+      ]
+    }
+  ]
+}

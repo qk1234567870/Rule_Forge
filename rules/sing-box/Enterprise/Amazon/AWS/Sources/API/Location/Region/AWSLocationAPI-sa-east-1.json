@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "geofencing.geo.sa-east-1.amazonaws.com",
+        "maps.geo.sa-east-1.amazonaws.com",
+        "metadata.geo.sa-east-1.amazonaws.com",
+        "places.geo.sa-east-1.amazonaws.com",
+        "routes.geo.sa-east-1.amazonaws.com",
+        "tracking.geo.sa-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

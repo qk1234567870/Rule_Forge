@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.diagnostics.office.com",
+        "apibasic.diagnostics.office.com",
+        "autodiscover-s.outlook.com",
+        "autodiscover.outlook.com",
+        "officecdn.microsoft.com"
+      ]
+    }
+  ]
+}

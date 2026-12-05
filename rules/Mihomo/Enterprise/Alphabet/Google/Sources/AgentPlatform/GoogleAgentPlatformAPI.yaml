@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,aiplatform.googleapis.com"
+  - "DOMAIN,europe-west4-aiplatform.googleapis.com"
+  - "DOMAIN,us-central1-aiplatform.googleapis.com"

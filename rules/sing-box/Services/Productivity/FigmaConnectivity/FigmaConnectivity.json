@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_regex": [
+        "^.+\\.figma\\.app$",
+        "^.+\\.figma\\.com$",
+        "^.+\\.figma\\.site$",
+        "^.+\\.figmaweave\\.com$",
+        "^.+\\.makeproxy\\-c\\.figma\\.site$",
+        "^.+\\.makeproxy\\-m\\.figma\\.site$"
+      ]
+    }
+  ]
+}

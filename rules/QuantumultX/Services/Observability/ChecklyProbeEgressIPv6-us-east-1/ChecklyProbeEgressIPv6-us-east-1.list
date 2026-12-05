@@ -1,0 +1,4 @@
+ip6-cidr,2600:1f18:12ca:3000::/56,proxy
+ip6-cidr,2607:f5b7:1:135:5::/112,proxy
+ip6-cidr,2607:f5b7:3:e:1::/112,proxy
+ip6-cidr,2607:f5b7:3:e:2::/112,proxy

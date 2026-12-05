@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "arch.jsc.mx",
+        "lidsol.fi-b.unam.mx"
+      ]
+    }
+  ]
+}

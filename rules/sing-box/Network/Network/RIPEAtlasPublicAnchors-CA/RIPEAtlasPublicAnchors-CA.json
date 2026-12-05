@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ca-bha-as16276.anchors.atlas.ripe.net",
+        "ca-lon-as1403.anchors.atlas.ripe.net",
+        "ca-mis-as32018.anchors.atlas.ripe.net",
+        "ca-mtr-as40470.anchors.atlas.ripe.net",
+        "ca-mtr-as60900.anchors.atlas.ripe.net",
+        "ca-mtr-as852.anchors.atlas.ripe.net",
+        "ca-sak-as399580.anchors.atlas.ripe.net",
+        "ca-str-as401167.anchors.atlas.ripe.net",
+        "ca-tor-as11358.anchors.atlas.ripe.net",
+        "ca-tor-as14061.anchors.atlas.ripe.net",
+        "ca-tor-as20473.anchors.atlas.ripe.net",
+        "ca-tor-as239.anchors.atlas.ripe.net",
+        "ca-tor-as53356.anchors.atlas.ripe.net",
+        "ca-tor-as62513.anchors.atlas.ripe.net",
+        "ca-van-as394256.anchors.atlas.ripe.net",
+        "ca-van-as396993.anchors.atlas.ripe.net",
+        "ca-van-as852.anchors.atlas.ripe.net",
+        "ca-wnp-as4004420.anchors.atlas.ripe.net",
+        "ca-wtl-as4508.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

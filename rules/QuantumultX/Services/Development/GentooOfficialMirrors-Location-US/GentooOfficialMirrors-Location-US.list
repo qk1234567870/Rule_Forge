@@ -1,0 +1,12 @@
+host,gentoo.osuosl.org,proxy
+host,mirror.clarkson.edu,proxy
+host,mirror.cs.odu.edu,proxy
+host,mirror.leaseweb.com,proxy
+host,mirror.planetunix.net,proxy
+host,mirror.rackspace.com,proxy
+host,mirror.servaxnet.com,proxy
+host,mirror.umd.edu,proxy
+host,mirrors.kernel.org,proxy
+host,mirrors.mit.edu,proxy
+host,mirrors.rit.edu,proxy
+host,us.mirrors.cicku.me,proxy

@@ -1,0 +1,11 @@
+payload:
+  - "DOMAIN,cdimage.debian.org"
+  - "DOMAIN,debian.lth.se"
+  - "DOMAIN,debian.mirror.su.se"
+  - "DOMAIN,ftp.acc.umu.se"
+  - "DOMAIN,ftp.se.debian.org"
+  - "DOMAIN,ftpmirror1.infania.net"
+  - "DOMAIN,mirror.braindrainlan.nu"
+  - "DOMAIN,mirror.retropc.se"
+  - "DOMAIN,mirror.zyner.org"
+  - "DOMAIN,mirrors.glesys.net"

@@ -1,0 +1,16 @@
+host,cdn.workos.com,proxy
+host,challenges.cloudflare.com,proxy
+host,forwarder.workos.com,proxy
+host,frontend-apps-multi-region.workos.com,proxy
+host,humb.apple.com,proxy
+host,images.workoscdn.com,proxy
+host,js.intercomcdn.com,proxy
+host,js.stripe.com,proxy
+host,o207216.ingest.sentry.io,proxy
+host,o33249.ingest.sentry.io,proxy
+host,rum.browser-intake-datadoghq.com,proxy
+host,setup.workos.com,proxy
+host,workos.imgix.net,proxy
+host-wildcard,*.ct.sendgrid.net,proxy
+host-wildcard,*.intercom.io,proxy
+host-wildcard,*.intercomcdn.com,proxy
