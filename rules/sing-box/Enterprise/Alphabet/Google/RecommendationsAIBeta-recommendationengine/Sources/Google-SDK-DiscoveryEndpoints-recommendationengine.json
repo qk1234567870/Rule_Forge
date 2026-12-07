@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "recommendationengine.googleapis.com",
+        "recommendationengine.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

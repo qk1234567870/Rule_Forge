@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "a.allegroimg.com",
+        "allegro.pl"
+      ]
+    }
+  ]
+}

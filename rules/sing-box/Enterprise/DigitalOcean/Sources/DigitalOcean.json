@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ams3.digitaloceanspaces.com",
+        "api.digitalocean.com",
+        "atl1.digitaloceanspaces.com",
+        "blr1.digitaloceanspaces.com",
+        "fra1.digitaloceanspaces.com",
+        "lon1.digitaloceanspaces.com",
+        "mkc1.digitaloceanspaces.com",
+        "nyc3.digitaloceanspaces.com",
+        "ric1.digitaloceanspaces.com",
+        "sfo2.digitaloceanspaces.com",
+        "sfo3.digitaloceanspaces.com",
+        "sgp1.digitaloceanspaces.com",
+        "syd1.digitaloceanspaces.com",
+        "tor1.digitaloceanspaces.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "digitalocean-ui.com",
+        "digitalocean.com",
+        "digitaloceanspaces.com",
+        "do.co",
+        "nginxconfig.io",
+        "ondigitalocean.com"
+      ]
+    }
+  ]
+}

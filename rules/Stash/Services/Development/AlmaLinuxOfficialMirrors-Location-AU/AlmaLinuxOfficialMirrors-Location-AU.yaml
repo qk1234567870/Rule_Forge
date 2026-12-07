@@ -1,0 +1,12 @@
+payload:
+  - "DOMAIN,alma.mirror.serversaustralia.com.au"
+  - "DOMAIN,almalinux.mirror.digitalpacific.com.au"
+  - "DOMAIN,bne.aws.repo.almalinux.org"
+  - "DOMAIN,ftp.swin.edu.au"
+  - "DOMAIN,gsl-syd.mm.fcix.net"
+  - "DOMAIN,mirror.aarnet.edu.au"
+  - "DOMAIN,mirror.internet.asn.au"
+  - "DOMAIN,mirror.lchs.network"
+  - "DOMAIN,mirrors.xtom.au"
+  - "DOMAIN,per.aws.repo.almalinux.org"
+  - "DOMAIN,syd.mirror.rackspace.com"

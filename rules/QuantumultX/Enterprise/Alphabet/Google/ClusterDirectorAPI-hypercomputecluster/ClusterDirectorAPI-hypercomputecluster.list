@@ -1,0 +1,11 @@
+host,hypercomputecluster.googleapis.com,proxy
+host,hypercomputecluster.mtls.googleapis.com,proxy
+host,hypercomputecluster.us-central1.rep.googleapis.com,proxy
+host,hypercomputecluster.us-east1.rep.googleapis.com,proxy
+host,hypercomputecluster.us-east4.rep.googleapis.com,proxy
+host,hypercomputecluster.us-east5.rep.googleapis.com,proxy
+host,hypercomputecluster.us-south1.rep.googleapis.com,proxy
+host,hypercomputecluster.us-west1.rep.googleapis.com,proxy
+host,hypercomputecluster.us-west2.rep.googleapis.com,proxy
+host,hypercomputecluster.us-west3.rep.googleapis.com,proxy
+host,hypercomputecluster.us-west4.rep.googleapis.com,proxy

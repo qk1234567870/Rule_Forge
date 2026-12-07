@@ -1,0 +1,9 @@
+host,debian.grn.cat,proxy
+host,debian.redimadrid.es,proxy
+host,debian.redparra.com,proxy
+host,ftp.caliu.cat,proxy
+host,ftp.cica.es,proxy
+host,ftp.udc.es,proxy
+host,mirror.raiolanetworks.com,proxy
+host,repo.ifca.es,proxy
+host,softlibre.unizar.es,proxy

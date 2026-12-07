@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "container.googleapis.com",
+        "container.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

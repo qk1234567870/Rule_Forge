@@ -1,0 +1,37 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cleanrooms-fips.us-east-1.amazonaws.com",
+        "cleanrooms-fips.us-east-1.api.aws",
+        "cleanrooms-fips.us-east-2.amazonaws.com",
+        "cleanrooms-fips.us-east-2.api.aws",
+        "cleanrooms-fips.us-west-2.amazonaws.com",
+        "cleanrooms-fips.us-west-2.api.aws",
+        "cleanrooms.ap-northeast-1.amazonaws.com",
+        "cleanrooms.ap-northeast-1.api.aws",
+        "cleanrooms.ap-northeast-2.amazonaws.com",
+        "cleanrooms.ap-northeast-2.api.aws",
+        "cleanrooms.ap-southeast-1.amazonaws.com",
+        "cleanrooms.ap-southeast-1.api.aws",
+        "cleanrooms.ap-southeast-2.amazonaws.com",
+        "cleanrooms.ap-southeast-2.api.aws",
+        "cleanrooms.eu-central-1.amazonaws.com",
+        "cleanrooms.eu-central-1.api.aws",
+        "cleanrooms.eu-north-1.amazonaws.com",
+        "cleanrooms.eu-north-1.api.aws",
+        "cleanrooms.eu-west-1.amazonaws.com",
+        "cleanrooms.eu-west-1.api.aws",
+        "cleanrooms.eu-west-2.amazonaws.com",
+        "cleanrooms.eu-west-2.api.aws",
+        "cleanrooms.us-east-1.amazonaws.com",
+        "cleanrooms.us-east-1.api.aws",
+        "cleanrooms.us-east-2.amazonaws.com",
+        "cleanrooms.us-east-2.api.aws",
+        "cleanrooms.us-west-2.amazonaws.com",
+        "cleanrooms.us-west-2.api.aws"
+      ]
+    }
+  ]
+}

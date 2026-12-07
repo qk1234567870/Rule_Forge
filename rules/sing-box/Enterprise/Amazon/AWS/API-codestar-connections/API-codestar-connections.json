@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "codestar-connections.ap-northeast-1.amazonaws.com",
+        "codestar-connections.ap-northeast-2.amazonaws.com",
+        "codestar-connections.ap-south-1.amazonaws.com",
+        "codestar-connections.ap-southeast-1.amazonaws.com",
+        "codestar-connections.ap-southeast-2.amazonaws.com",
+        "codestar-connections.ca-central-1.amazonaws.com",
+        "codestar-connections.eu-central-1.amazonaws.com",
+        "codestar-connections.eu-north-1.amazonaws.com",
+        "codestar-connections.eu-south-1.amazonaws.com",
+        "codestar-connections.eu-west-1.amazonaws.com",
+        "codestar-connections.eu-west-2.amazonaws.com",
+        "codestar-connections.eu-west-3.amazonaws.com",
+        "codestar-connections.sa-east-1.amazonaws.com",
+        "codestar-connections.us-east-1.amazonaws.com",
+        "codestar-connections.us-east-2.amazonaws.com",
+        "codestar-connections.us-gov-east-1.amazonaws.com",
+        "codestar-connections.us-gov-west-1.amazonaws.com",
+        "codestar-connections.us-west-1.amazonaws.com",
+        "codestar-connections.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

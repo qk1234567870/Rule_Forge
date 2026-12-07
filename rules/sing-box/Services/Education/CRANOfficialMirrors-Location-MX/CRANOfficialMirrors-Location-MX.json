@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.itam.mx",
+        "est.colpos.mx"
+      ]
+    }
+  ]
+}

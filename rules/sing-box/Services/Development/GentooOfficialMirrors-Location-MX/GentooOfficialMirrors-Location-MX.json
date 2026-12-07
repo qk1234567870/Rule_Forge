@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "triton.mx.ext.planetunix.net"
+      ]
+    }
+  ]
+}

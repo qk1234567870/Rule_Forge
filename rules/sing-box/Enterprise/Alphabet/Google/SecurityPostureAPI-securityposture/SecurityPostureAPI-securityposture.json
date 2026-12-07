@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "securityposture.googleapis.com",
+        "securityposture.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+host,lookoutequipment.ap-northeast-2.amazonaws.com,proxy
+host,lookoutequipment.eu-west-1.amazonaws.com,proxy
+host,lookoutequipment.us-east-1.amazonaws.com,proxy

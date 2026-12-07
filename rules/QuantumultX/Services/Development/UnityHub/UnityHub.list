@@ -1,0 +1,6 @@
+host,api.hub-proxy.unity3d.com,proxy
+host,config.hub-proxy.unity3d.com,proxy
+host,core.hub-proxy.unity3d.com,proxy
+host,download.unity3d.com,proxy
+host,live-platform-api.prd.ld.unity3d.com,proxy
+host,public-cdn.cloud.unity3d.com,proxy

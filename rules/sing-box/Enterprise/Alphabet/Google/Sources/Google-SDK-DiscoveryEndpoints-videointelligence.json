@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "videointelligence.googleapis.com",
+        "videointelligence.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "nuscollege.nus.edu.sg",
+        "www.nus.edu.sg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+host,auditmanager.asia-south1.rep.googleapis.com,proxy
+host,auditmanager.europe-west1.rep.googleapis.com,proxy
+host,auditmanager.googleapis.com,proxy
+host,auditmanager.me-central2.rep.googleapis.com,proxy
+host,auditmanager.mtls.googleapis.com,proxy
+host,auditmanager.us-central1.rep.googleapis.com,proxy

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "vmwareengine.googleapis.com",
+        "vmwareengine.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

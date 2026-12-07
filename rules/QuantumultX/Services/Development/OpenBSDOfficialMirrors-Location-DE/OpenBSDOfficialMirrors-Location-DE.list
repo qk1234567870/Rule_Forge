@@ -1,0 +1,5 @@
+host,ftp.fau.de,proxy
+host,ftp.halifax.rwth-aachen.de,proxy
+host,ftp.hostserver.de,proxy
+host,ftp.spline.de,proxy
+host,mirror.junda.nl,proxy

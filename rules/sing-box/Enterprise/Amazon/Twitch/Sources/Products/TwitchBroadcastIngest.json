@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "apn10.contribute.live-video.net",
+        "apn20.contribute.live-video.net",
+        "aps10.contribute.live-video.net",
+        "aps20.contribute.live-video.net",
+        "aps30.contribute.live-video.net",
+        "euc10.contribute.live-video.net",
+        "eun10.contribute.live-video.net",
+        "euw10.contribute.live-video.net",
+        "euw30.contribute.live-video.net",
+        "ingest.global-contribute.live-video.net",
+        "sae10.contribute.live-video.net",
+        "use10.contribute.live-video.net",
+        "use20.contribute.live-video.net",
+        "usw20.contribute.live-video.net"
+      ]
+    }
+  ]
+}

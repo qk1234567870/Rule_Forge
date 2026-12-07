@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,fcmdata.googleapis.com"
+  - "DOMAIN,fcmdata.mtls.googleapis.com"

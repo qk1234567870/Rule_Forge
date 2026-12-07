@@ -1,0 +1,5 @@
+IP-CIDR,52.182.93.40/32,no-resolve
+IP-CIDR,52.245.153.160/28,no-resolve
+IP-CIDR6,2001:489a:3203:1::660/123,no-resolve
+IP-CIDR6,2001:489a:3203:4::/122,no-resolve
+IP-CIDR6,2001:489a:3203:402::100/122,no-resolve

@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ph-ceb-as135132.anchors.atlas.ripe.net",
+        "ph-ceb-as141013.anchors.atlas.ripe.net",
+        "ph-dvo-as141013.anchors.atlas.ripe.net",
+        "ph-ges-as154267.anchors.atlas.ripe.net",
+        "ph-mkc-as3491.anchors.atlas.ripe.net",
+        "ph-mnl-as141013.anchors.atlas.ripe.net",
+        "ph-pis-as147178.anchors.atlas.ripe.net",
+        "ph-pis-as150000.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

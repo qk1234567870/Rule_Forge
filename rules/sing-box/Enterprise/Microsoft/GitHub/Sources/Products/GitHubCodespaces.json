@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_regex": [
+        "^.+\\.api\\.github\\.com$",
+        "^.+\\.azureedge\\.net$",
+        "^.+\\.github\\.com$",
+        "^.+\\.github\\.dev$",
+        "^.+\\.microsoft\\.com$",
+        "^.+\\.msecnd\\.net$",
+        "^.+\\.visualstudio\\.com$",
+        "^.+\\.vscode\\-webview\\.net$",
+        "^.+\\.windows\\.net$"
+      ]
+    }
+  ]
+}

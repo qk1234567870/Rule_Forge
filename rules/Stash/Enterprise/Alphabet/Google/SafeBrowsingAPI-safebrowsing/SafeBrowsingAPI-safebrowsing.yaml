@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,safebrowsing.googleapis.com"
+  - "DOMAIN,safebrowsing.mtls.googleapis.com"

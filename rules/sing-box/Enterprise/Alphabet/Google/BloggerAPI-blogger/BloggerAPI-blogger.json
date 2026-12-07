@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "blogger.googleapis.com",
+        "blogger.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,identitytoolkit.googleapis.com"
+  - "DOMAIN,identitytoolkit.mtls.googleapis.com"

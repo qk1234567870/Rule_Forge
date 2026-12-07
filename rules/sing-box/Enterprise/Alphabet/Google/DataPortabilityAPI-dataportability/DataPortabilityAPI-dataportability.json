@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dataportability.googleapis.com",
+        "dataportability.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "tagging.af-south-1.amazonaws.com",
+        "tagging.ap-east-1.amazonaws.com",
+        "tagging.ap-east-2.amazonaws.com",
+        "tagging.ap-northeast-1.amazonaws.com",
+        "tagging.ap-northeast-2.amazonaws.com",
+        "tagging.ap-northeast-3.amazonaws.com",
+        "tagging.ap-south-1.amazonaws.com",
+        "tagging.ap-south-2.amazonaws.com",
+        "tagging.ap-southeast-1.amazonaws.com",
+        "tagging.ap-southeast-2.amazonaws.com",
+        "tagging.ap-southeast-3.amazonaws.com",
+        "tagging.ap-southeast-4.amazonaws.com",
+        "tagging.ap-southeast-5.amazonaws.com",
+        "tagging.ap-southeast-6.amazonaws.com",
+        "tagging.ap-southeast-7.amazonaws.com",
+        "tagging.ca-central-1.amazonaws.com",
+        "tagging.ca-west-1.amazonaws.com",
+        "tagging.cn-north-1.amazonaws.com.cn",
+        "tagging.cn-northwest-1.amazonaws.com.cn",
+        "tagging.eu-central-1.amazonaws.com",
+        "tagging.eu-central-2.amazonaws.com",
+        "tagging.eu-north-1.amazonaws.com",
+        "tagging.eu-south-1.amazonaws.com",
+        "tagging.eu-south-2.amazonaws.com",
+        "tagging.eu-west-1.amazonaws.com",
+        "tagging.eu-west-2.amazonaws.com",
+        "tagging.eu-west-3.amazonaws.com",
+        "tagging.eusc-de-east-1.amazonaws.eu",
+        "tagging.il-central-1.amazonaws.com",
+        "tagging.me-central-1.amazonaws.com",
+        "tagging.me-south-1.amazonaws.com",
+        "tagging.mx-central-1.amazonaws.com",
+        "tagging.sa-east-1.amazonaws.com",
+        "tagging.us-east-1.amazonaws.com",
+        "tagging.us-east-2.amazonaws.com",
+        "tagging.us-gov-east-1.amazonaws.com",
+        "tagging.us-gov-west-1.amazonaws.com",
+        "tagging.us-west-1.amazonaws.com",
+        "tagging.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

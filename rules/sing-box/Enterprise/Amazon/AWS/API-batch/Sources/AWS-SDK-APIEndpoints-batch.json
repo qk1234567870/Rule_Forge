@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "batch.af-south-1.amazonaws.com",
+        "batch.ap-east-1.amazonaws.com",
+        "batch.ap-east-2.amazonaws.com",
+        "batch.ap-northeast-1.amazonaws.com",
+        "batch.ap-northeast-2.amazonaws.com",
+        "batch.ap-northeast-3.amazonaws.com",
+        "batch.ap-south-1.amazonaws.com",
+        "batch.ap-south-2.amazonaws.com",
+        "batch.ap-southeast-1.amazonaws.com",
+        "batch.ap-southeast-2.amazonaws.com",
+        "batch.ap-southeast-3.amazonaws.com",
+        "batch.ap-southeast-4.amazonaws.com",
+        "batch.ap-southeast-5.amazonaws.com",
+        "batch.ap-southeast-6.amazonaws.com",
+        "batch.ap-southeast-7.amazonaws.com",
+        "batch.ca-central-1.amazonaws.com",
+        "batch.ca-west-1.amazonaws.com",
+        "batch.cn-north-1.amazonaws.com.cn",
+        "batch.cn-northwest-1.amazonaws.com.cn",
+        "batch.eu-central-1.amazonaws.com",
+        "batch.eu-central-2.amazonaws.com",
+        "batch.eu-north-1.amazonaws.com",
+        "batch.eu-south-1.amazonaws.com",
+        "batch.eu-south-2.amazonaws.com",
+        "batch.eu-west-1.amazonaws.com",
+        "batch.eu-west-2.amazonaws.com",
+        "batch.eu-west-3.amazonaws.com",
+        "batch.eusc-de-east-1.amazonaws.eu",
+        "batch.il-central-1.amazonaws.com",
+        "batch.me-central-1.amazonaws.com",
+        "batch.me-south-1.amazonaws.com",
+        "batch.mx-central-1.amazonaws.com",
+        "batch.sa-east-1.amazonaws.com",
+        "batch.us-east-1.amazonaws.com",
+        "batch.us-east-2.amazonaws.com",
+        "batch.us-gov-east-1.amazonaws.com",
+        "batch.us-gov-west-1.amazonaws.com",
+        "batch.us-west-1.amazonaws.com",
+        "batch.us-west-2.amazonaws.com",
+        "fips.batch.us-east-1.amazonaws.com",
+        "fips.batch.us-east-2.amazonaws.com",
+        "fips.batch.us-west-1.amazonaws.com",
+        "fips.batch.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

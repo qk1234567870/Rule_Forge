@@ -1,0 +1,12 @@
+payload:
+  - "DOMAIN,hypercomputecluster.googleapis.com"
+  - "DOMAIN,hypercomputecluster.mtls.googleapis.com"
+  - "DOMAIN,hypercomputecluster.us-central1.rep.googleapis.com"
+  - "DOMAIN,hypercomputecluster.us-east1.rep.googleapis.com"
+  - "DOMAIN,hypercomputecluster.us-east4.rep.googleapis.com"
+  - "DOMAIN,hypercomputecluster.us-east5.rep.googleapis.com"
+  - "DOMAIN,hypercomputecluster.us-south1.rep.googleapis.com"
+  - "DOMAIN,hypercomputecluster.us-west1.rep.googleapis.com"
+  - "DOMAIN,hypercomputecluster.us-west2.rep.googleapis.com"
+  - "DOMAIN,hypercomputecluster.us-west3.rep.googleapis.com"
+  - "DOMAIN,hypercomputecluster.us-west4.rep.googleapis.com"

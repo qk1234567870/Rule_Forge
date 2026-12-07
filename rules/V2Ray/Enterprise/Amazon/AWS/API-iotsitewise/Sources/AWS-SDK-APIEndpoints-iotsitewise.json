@@ -1,0 +1,20 @@
+[
+  "full:iotsitewise-fips.ca-central-1.amazonaws.com",
+  "full:iotsitewise-fips.us-east-1.amazonaws.com",
+  "full:iotsitewise-fips.us-east-2.amazonaws.com",
+  "full:iotsitewise-fips.us-gov-west-1.amazonaws.com",
+  "full:iotsitewise-fips.us-west-2.amazonaws.com",
+  "full:iotsitewise.ap-northeast-1.amazonaws.com",
+  "full:iotsitewise.ap-northeast-2.amazonaws.com",
+  "full:iotsitewise.ap-south-1.amazonaws.com",
+  "full:iotsitewise.ap-southeast-1.amazonaws.com",
+  "full:iotsitewise.ap-southeast-2.amazonaws.com",
+  "full:iotsitewise.ca-central-1.amazonaws.com",
+  "full:iotsitewise.cn-north-1.amazonaws.com.cn",
+  "full:iotsitewise.eu-central-1.amazonaws.com",
+  "full:iotsitewise.eu-west-1.amazonaws.com",
+  "full:iotsitewise.us-east-1.amazonaws.com",
+  "full:iotsitewise.us-east-2.amazonaws.com",
+  "full:iotsitewise.us-gov-west-1.amazonaws.com",
+  "full:iotsitewise.us-west-2.amazonaws.com"
+]

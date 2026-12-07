@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "accounts.unity3d.com",
+        "activation.unity3d.com",
+        "api.unity.com",
+        "id.unity.com",
+        "license.unity3d.com"
+      ]
+    }
+  ]
+}

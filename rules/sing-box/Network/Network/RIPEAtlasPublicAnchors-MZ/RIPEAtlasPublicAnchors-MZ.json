@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mz-mpm-as3491.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

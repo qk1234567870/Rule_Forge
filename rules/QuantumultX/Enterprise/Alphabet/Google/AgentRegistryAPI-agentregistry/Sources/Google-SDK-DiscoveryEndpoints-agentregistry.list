@@ -1,0 +1,2 @@
+host,agentregistry.googleapis.com,proxy
+host,agentregistry.mtls.googleapis.com,proxy

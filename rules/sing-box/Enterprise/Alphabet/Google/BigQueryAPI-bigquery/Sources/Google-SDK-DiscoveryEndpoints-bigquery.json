@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "bigquery.asia-south1.rep.googleapis.com",
+        "bigquery.asia-south2.rep.googleapis.com",
+        "bigquery.europe-west1.rep.googleapis.com",
+        "bigquery.europe-west10.rep.googleapis.com",
+        "bigquery.europe-west2.rep.googleapis.com",
+        "bigquery.europe-west3.rep.googleapis.com",
+        "bigquery.europe-west4.rep.googleapis.com",
+        "bigquery.europe-west6.rep.googleapis.com",
+        "bigquery.europe-west8.rep.googleapis.com",
+        "bigquery.europe-west9.rep.googleapis.com",
+        "bigquery.googleapis.com",
+        "bigquery.me-central2.rep.googleapis.com",
+        "bigquery.mtls.googleapis.com",
+        "bigquery.northamerica-northeast1.rep.googleapis.com",
+        "bigquery.northamerica-northeast2.rep.googleapis.com",
+        "bigquery.us-central1.rep.googleapis.com",
+        "bigquery.us-central2.rep.googleapis.com",
+        "bigquery.us-east1.rep.googleapis.com",
+        "bigquery.us-east4.rep.googleapis.com",
+        "bigquery.us-east5.rep.googleapis.com",
+        "bigquery.us-east7.rep.googleapis.com",
+        "bigquery.us-south1.rep.googleapis.com",
+        "bigquery.us-west1.rep.googleapis.com",
+        "bigquery.us-west2.rep.googleapis.com",
+        "bigquery.us-west3.rep.googleapis.com",
+        "bigquery.us-west4.rep.googleapis.com",
+        "bigquery.us-west8.rep.googleapis.com"
+      ]
+    }
+  ]
+}

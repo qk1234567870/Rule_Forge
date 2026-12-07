@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ua-dnk-as3326.anchors.atlas.ripe.net",
+        "ua-dok-as12773.anchors.atlas.ripe.net",
+        "ua-iev-as13032.anchors.atlas.ripe.net",
+        "ua-iev-as3326.anchors.atlas.ripe.net",
+        "ua-iev-as6768.anchors.atlas.ripe.net",
+        "ua-iha-as210490.anchors.atlas.ripe.net",
+        "ua-kiv-as62206.anchors.atlas.ripe.net",
+        "ua-kre-as41009.anchors.atlas.ripe.net",
+        "ua-nlv-as41018.anchors.atlas.ripe.net",
+        "ua-ods-as42905.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

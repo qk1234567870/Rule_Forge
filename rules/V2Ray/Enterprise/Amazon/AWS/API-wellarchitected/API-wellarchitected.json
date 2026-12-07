@@ -1,0 +1,22 @@
+[
+  "full:wellarchitected.ap-east-1.amazonaws.com",
+  "full:wellarchitected.ap-northeast-1.amazonaws.com",
+  "full:wellarchitected.ap-northeast-2.amazonaws.com",
+  "full:wellarchitected.ap-south-1.amazonaws.com",
+  "full:wellarchitected.ap-southeast-1.amazonaws.com",
+  "full:wellarchitected.ap-southeast-2.amazonaws.com",
+  "full:wellarchitected.ca-central-1.amazonaws.com",
+  "full:wellarchitected.eu-central-1.amazonaws.com",
+  "full:wellarchitected.eu-north-1.amazonaws.com",
+  "full:wellarchitected.eu-west-1.amazonaws.com",
+  "full:wellarchitected.eu-west-2.amazonaws.com",
+  "full:wellarchitected.eu-west-3.amazonaws.com",
+  "full:wellarchitected.me-south-1.amazonaws.com",
+  "full:wellarchitected.sa-east-1.amazonaws.com",
+  "full:wellarchitected.us-east-1.amazonaws.com",
+  "full:wellarchitected.us-east-2.amazonaws.com",
+  "full:wellarchitected.us-gov-east-1.amazonaws.com",
+  "full:wellarchitected.us-gov-west-1.amazonaws.com",
+  "full:wellarchitected.us-west-1.amazonaws.com",
+  "full:wellarchitected.us-west-2.amazonaws.com"
+]

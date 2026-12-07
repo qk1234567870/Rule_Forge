@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "searchconsole.googleapis.com",
+        "searchconsole.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

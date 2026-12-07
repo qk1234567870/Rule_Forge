@@ -1,0 +1,13 @@
+ip-cidr,134.70.184.0/22,proxy
+ip-cidr,140.84.160.0/19,proxy
+ip-cidr,140.91.82.0/23,proxy
+ip-cidr,140.204.120.128/25,proxy
+ip-cidr,147.15.176.0/23,proxy
+ip-cidr,155.248.144.0/22,proxy
+ip-cidr,155.248.148.0/25,proxy
+ip-cidr,159.54.128.0/19,proxy
+ip-cidr,159.112.166.0/24,proxy
+ip-cidr,160.34.208.0/20,proxy
+ip-cidr,163.192.128.0/19,proxy
+ip-cidr,168.129.247.0/24,proxy
+ip-cidr,220.158.64.0/20,proxy

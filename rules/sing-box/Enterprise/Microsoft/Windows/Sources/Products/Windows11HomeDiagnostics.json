@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "v10.events.data.microsoft.com",
+        "watson.telemetry.microsoft.com"
+      ]
+    }
+  ]
+}

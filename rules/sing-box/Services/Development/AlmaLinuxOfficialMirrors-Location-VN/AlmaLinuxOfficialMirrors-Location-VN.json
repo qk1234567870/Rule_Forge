@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.vpsttt.com",
+        "mirror.azvps.vn",
+        "mirrors.gofiber.vn",
+        "mirrors.nhanhoa.com",
+        "mirrors.tino.org"
+      ]
+    }
+  ]
+}

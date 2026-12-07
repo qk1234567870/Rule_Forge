@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "transcoder.googleapis.com",
+        "transcoder.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+host,ftp.agdsn.de,proxy
+host,ftp.fau.de,proxy
+host,ftp.gwdg.de,proxy
+host,mirror.level66.services,proxy

@@ -1,0 +1,12 @@
+payload:
+  - "DOMAIN,archive.linux.duke.edu"
+  - "DOMAIN,cloud.r-project.org"
+  - "DOMAIN,cran.case.edu"
+  - "DOMAIN,cran.mirrors.hoobly.com"
+  - "DOMAIN,cran.wustl.edu"
+  - "DOMAIN,ftp.osuosl.org"
+  - "DOMAIN,lib.stat.cmu.edu"
+  - "DOMAIN,mirror.chpc.utah.edu"
+  - "DOMAIN,mirror.its.umich.edu"
+  - "DOMAIN,mirrors.cicku.me"
+  - "DOMAIN,mirrors.nics.utk.edu"

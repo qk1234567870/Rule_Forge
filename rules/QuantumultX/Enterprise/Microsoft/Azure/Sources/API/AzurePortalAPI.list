@@ -1,0 +1,6 @@
+host,gallery.azure.com,proxy
+host,gallery.chinacloudapi.cn,proxy
+host,gallery.usgovcloudapi.net,proxy
+host,portal.azure.cn,proxy
+host,portal.azure.com,proxy
+host,portal.azure.us,proxy

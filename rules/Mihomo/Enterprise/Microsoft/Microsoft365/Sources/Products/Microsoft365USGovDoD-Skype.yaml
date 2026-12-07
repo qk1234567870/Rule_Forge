@@ -1,0 +1,11 @@
+payload:
+  - "DOMAIN,dod.teams.microsoft.us"
+  - "DOMAIN,msteamsstatics.blob.core.usgovcloudapi.net"
+  - "DOMAIN,statics.teams.microsoft.com"
+  - "DOMAIN-REGEX,^.+\\.dod\\.teams\\.microsoft\\.us$"
+  - "IP-CIDR,13.72.128.0/20,no-resolve"
+  - "IP-CIDR,52.127.64.0/21,no-resolve"
+  - "IP-CIDR,57.16.128.0/17,no-resolve"
+  - "IP-CIDR,104.212.32.0/22,no-resolve"
+  - "IP-CIDR,195.134.240.0/22,no-resolve"
+  - "IP-CIDR6,2001:489a:2250::/44,no-resolve"

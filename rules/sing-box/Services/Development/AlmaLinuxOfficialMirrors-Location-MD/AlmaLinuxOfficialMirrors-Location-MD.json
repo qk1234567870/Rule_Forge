@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.ihost.md",
+        "mirror.iphost.md"
+      ]
+    }
+  ]
+}

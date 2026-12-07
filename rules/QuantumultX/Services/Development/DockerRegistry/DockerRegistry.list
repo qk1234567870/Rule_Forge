@@ -1,0 +1,2 @@
+host,auth.docker.io,proxy
+host,registry-1.docker.io,proxy

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "airquality.googleapis.com",
+        "airquality.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

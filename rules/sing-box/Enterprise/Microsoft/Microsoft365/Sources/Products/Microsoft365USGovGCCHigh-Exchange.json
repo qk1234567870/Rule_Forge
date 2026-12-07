@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "attachments.office365-net.us",
+        "autodiscover-s.office365.us",
+        "manage.office365.us",
+        "outlook.office365.us",
+        "scc.office365.us"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.manage\\.office365\\.us$",
+        "^.+\\.protection\\.office365\\.us$",
+        "^.+\\.scc\\.office365\\.us$",
+        "^.+\\.usgovcloud\\-mx\\.microsoft$",
+        "^autodiscover\\.[^.]+\\.mail\\.onmicrosoft\\.com$",
+        "^autodiscover\\.[^.]+\\.mail\\.onmicrosoft\\.us$",
+        "^autodiscover\\.[^.]+\\.onmicrosoft\\.com$",
+        "^autodiscover\\.[^.]+\\.onmicrosoft\\.us$"
+      ]
+    },
+    {
+      "ip_cidr": [
+        "20.35.208.0/20",
+        "20.35.240.0/21",
+        "23.103.191.0/24",
+        "23.103.199.128/25",
+        "23.103.208.0/22",
+        "40.66.16.0/21",
+        "52.227.182.149/32",
+        "52.238.74.212/32",
+        "52.244.65.13/32",
+        "62.10.128.0/20",
+        "2001:489a:2200:100::/56",
+        "2001:489a:2200:400::/56",
+        "2001:489a:2200:600::/56",
+        "2001:489a:2200:8000::/50",
+        "2001:489a:2202:4::/62",
+        "2001:489a:2202:c::/62",
+        "2001:489a:2202:2000::/63",
+        "2001:489a:2202:8000::/50"
+      ]
+    }
+  ]
+}

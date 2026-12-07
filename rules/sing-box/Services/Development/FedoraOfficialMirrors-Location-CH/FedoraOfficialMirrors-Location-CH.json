@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "linuxsoft.cern.ch",
+        "mirror.init7.net"
+      ]
+    }
+  ]
+}

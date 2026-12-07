@@ -1,0 +1,6 @@
+[
+  "full:admin-remotebuildexecution.googleapis.com",
+  "full:admin-remotebuildexecution.mtls.googleapis.com",
+  "full:remotebuildexecution.googleapis.com",
+  "full:remotebuildexecution.mtls.googleapis.com"
+]

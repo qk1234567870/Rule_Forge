@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.psn.ru",
+        "ftp.ru.debian.org",
+        "mirror.docker.ru",
+        "mirror.kpfu.ru",
+        "mirror.mephi.ru",
+        "mirror.neftm.ru",
+        "mirror.truenetwork.ru",
+        "mirror.yandex.ru",
+        "mirrors.powernet.com.ru",
+        "repository.su"
+      ]
+    }
+  ]
+}

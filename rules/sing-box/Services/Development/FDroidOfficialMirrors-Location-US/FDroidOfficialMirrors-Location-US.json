@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.fcix.net",
+        "opencolo.mm.fcix.net",
+        "plug-mirror.rcac.purdue.edu"
+      ]
+    }
+  ]
+}

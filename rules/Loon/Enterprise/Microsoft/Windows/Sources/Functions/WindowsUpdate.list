@@ -1,0 +1,8 @@
+DOMAIN,emdl.ws.microsoft.com
+DOMAIN,tsfe.trafficshaping.dsp.mp.microsoft.com
+DOMAIN-WILDCARD,*.delivery.mp.microsoft.com
+DOMAIN-WILDCARD,*.dl.delivery.mp.microsoft.com
+DOMAIN-WILDCARD,*.download.windowsupdate.com
+DOMAIN-WILDCARD,*.prod.do.dsp.mp.microsoft.com
+DOMAIN-WILDCARD,*.update.microsoft.com
+DOMAIN-WILDCARD,*.windowsupdate.com

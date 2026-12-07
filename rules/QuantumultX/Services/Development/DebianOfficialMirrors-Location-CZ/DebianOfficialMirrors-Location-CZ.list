@@ -1,0 +1,12 @@
+host,debian-cd.mirror.web4u.cz,proxy
+host,debian.mirror.web4u.cz,proxy
+host,debian.nic.cz,proxy
+host,debian.superhosting.cz,proxy
+host,ftp.cvut.cz,proxy
+host,ftp.cz.debian.org,proxy
+host,ftp.debian.cz,proxy
+host,ftp.sh.cvut.cz,proxy
+host,ftp.zcu.cz,proxy
+host,merlin.fit.vutbr.cz,proxy
+host,mirror.dkm.cz,proxy
+host,mirror.it4i.cz,proxy

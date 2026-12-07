@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "appsmarket.googleapis.com",
+        "appsmarket.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

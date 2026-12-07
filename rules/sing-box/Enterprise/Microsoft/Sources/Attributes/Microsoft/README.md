@@ -1,0 +1,13 @@
+# Microsoft（微軟）
+
+[← 返回上一層](../README.md)
+
+規則數為此平台實際輸出條目；集合數為原始訂閱集合個數（不含衍生總集合），不同集合可能重疊。
+
+
+
+| 訂閱範圍 | 產出規則數 | 訂閱檔 | 說明 |
+|---|---:|---|---|
+| 中國大陸 | 189 | [microsoft--attr-cn.json](microsoft--attr-cn.json) | 上游屬性子集；繼承母集合分類，非獨立所有權證據 |
+| 廣告 | 7 | [microsoft--attr-ads.json](microsoft--attr-ads.json) | 上游屬性子集；繼承母集合分類，非獨立所有權證據 |
+| 遙測 | 17 | [microsoft--attr-telemetry.json](microsoft--attr-telemetry.json) | 上游屬性子集；繼承母集合分類，非獨立所有權證據 |

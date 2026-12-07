@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mg-tnr-as328411.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

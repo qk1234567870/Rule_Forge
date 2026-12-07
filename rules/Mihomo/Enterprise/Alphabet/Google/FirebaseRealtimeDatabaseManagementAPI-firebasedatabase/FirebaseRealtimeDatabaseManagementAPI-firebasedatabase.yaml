@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,firebasedatabase.googleapis.com"
+  - "DOMAIN,firebasedatabase.mtls.googleapis.com"

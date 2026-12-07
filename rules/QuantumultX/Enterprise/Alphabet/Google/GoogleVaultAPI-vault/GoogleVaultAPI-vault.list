@@ -1,0 +1,2 @@
+host,vault.googleapis.com,proxy
+host,vault.mtls.googleapis.com,proxy

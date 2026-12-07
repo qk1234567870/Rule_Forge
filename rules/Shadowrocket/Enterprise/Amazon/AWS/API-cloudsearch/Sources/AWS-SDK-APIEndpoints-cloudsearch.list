@@ -1,0 +1,10 @@
+DOMAIN,cloudsearch.ap-northeast-1.amazonaws.com
+DOMAIN,cloudsearch.ap-northeast-2.amazonaws.com
+DOMAIN,cloudsearch.ap-southeast-1.amazonaws.com
+DOMAIN,cloudsearch.ap-southeast-2.amazonaws.com
+DOMAIN,cloudsearch.eu-central-1.amazonaws.com
+DOMAIN,cloudsearch.eu-west-1.amazonaws.com
+DOMAIN,cloudsearch.sa-east-1.amazonaws.com
+DOMAIN,cloudsearch.us-east-1.amazonaws.com
+DOMAIN,cloudsearch.us-west-1.amazonaws.com
+DOMAIN,cloudsearch.us-west-2.amazonaws.com

@@ -1,0 +1,19 @@
+[
+  "full:spanner.europe-southwest1.rep.googleapis.com",
+  "full:spanner.europe-west8.rep.googleapis.com",
+  "full:spanner.googleapis.com",
+  "full:spanner.me-central2.rep.googleapis.com",
+  "full:spanner.mtls.googleapis.com",
+  "full:spanner.us-central1.rep.googleapis.com",
+  "full:spanner.us-central2.rep.googleapis.com",
+  "full:spanner.us-east1.rep.googleapis.com",
+  "full:spanner.us-east4.rep.googleapis.com",
+  "full:spanner.us-east5.rep.googleapis.com",
+  "full:spanner.us-south1.rep.googleapis.com",
+  "full:spanner.us-west1.rep.googleapis.com",
+  "full:spanner.us-west2.rep.googleapis.com",
+  "full:spanner.us-west3.rep.googleapis.com",
+  "full:spanner.us-west4.rep.googleapis.com",
+  "full:spanner.us-west8.rep.googleapis.com",
+  "full:spanner.us.rep.googleapis.com"
+]

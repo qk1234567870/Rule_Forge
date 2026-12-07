@@ -1,0 +1,3 @@
+host,aiplatform.googleapis.com,proxy
+host,europe-west4-aiplatform.googleapis.com,proxy
+host,us-central1-aiplatform.googleapis.com,proxy

@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "comprehendmedical-fips.ca-central-1.amazonaws.com",
+        "comprehendmedical-fips.us-east-1.amazonaws.com",
+        "comprehendmedical-fips.us-east-2.amazonaws.com",
+        "comprehendmedical-fips.us-gov-west-1.amazonaws.com",
+        "comprehendmedical-fips.us-west-2.amazonaws.com",
+        "comprehendmedical.ap-southeast-2.amazonaws.com",
+        "comprehendmedical.ca-central-1.amazonaws.com",
+        "comprehendmedical.eu-west-1.amazonaws.com",
+        "comprehendmedical.eu-west-2.amazonaws.com",
+        "comprehendmedical.us-east-1.amazonaws.com",
+        "comprehendmedical.us-east-2.amazonaws.com",
+        "comprehendmedical.us-gov-west-1.amazonaws.com",
+        "comprehendmedical.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

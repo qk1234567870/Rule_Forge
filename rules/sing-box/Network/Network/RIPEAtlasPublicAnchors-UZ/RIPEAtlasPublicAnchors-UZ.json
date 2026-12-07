@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "uz-kok-as202660-client.anchors.atlas.ripe.net",
+        "uz-tas-as8193.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

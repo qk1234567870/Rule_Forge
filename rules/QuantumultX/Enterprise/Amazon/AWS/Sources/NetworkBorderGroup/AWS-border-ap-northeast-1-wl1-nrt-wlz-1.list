@@ -1,0 +1,3 @@
+ip6-cidr,2406:da13::/36,proxy
+ip6-cidr,2406:da23::/36,proxy
+ip6-cidr,2406:da6a:3000::/46,proxy

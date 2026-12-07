@@ -1,0 +1,3 @@
+host,altssh.bitbucket.org,proxy
+host,api.bitbucket.org,proxy
+host,bitbucket.org,proxy

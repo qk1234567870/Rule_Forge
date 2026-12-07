@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux-mirror.freehost.com.ua",
+        "almalinux.ip-connect.vn.ua",
+        "almalinux.mirror.ukraine.com.ua",
+        "almalinux.netforce.hosting",
+        "distrohub.kyiv.ua",
+        "mirror.hostiko.network"
+      ]
+    }
+  ]
+}

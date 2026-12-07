@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudbilling.googleapis.com",
+        "cloudbilling.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

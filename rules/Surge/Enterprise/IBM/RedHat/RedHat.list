@@ -1,0 +1,6 @@
+DOMAIN,api.access.redhat.com
+DOMAIN,cert-api.access.redhat.com
+DOMAIN,quay.io
+DOMAIN,registry.redhat.io
+DOMAIN-SUFFIX,redhat.com
+DOMAIN-SUFFIX,redhat.org

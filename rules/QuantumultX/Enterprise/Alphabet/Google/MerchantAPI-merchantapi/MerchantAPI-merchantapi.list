@@ -1,0 +1,2 @@
+host,merchantapi.googleapis.com,proxy
+host,merchantapi.mtls.googleapis.com,proxy

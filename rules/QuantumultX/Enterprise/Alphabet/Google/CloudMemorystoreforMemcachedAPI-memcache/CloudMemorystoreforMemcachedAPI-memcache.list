@@ -1,0 +1,2 @@
+host,memcache.googleapis.com,proxy
+host,memcache.mtls.googleapis.com,proxy

@@ -1,0 +1,2 @@
+host,deploymentmanager.googleapis.com,proxy
+host,deploymentmanager.mtls.googleapis.com,proxy

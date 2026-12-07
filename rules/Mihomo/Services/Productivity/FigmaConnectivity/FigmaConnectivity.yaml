@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN-REGEX,^.+\\.figma\\.app$"
+  - "DOMAIN-REGEX,^.+\\.figma\\.com$"
+  - "DOMAIN-REGEX,^.+\\.figma\\.site$"
+  - "DOMAIN-REGEX,^.+\\.figmaweave\\.com$"
+  - "DOMAIN-REGEX,^.+\\.makeproxy\\-c\\.figma\\.site$"
+  - "DOMAIN-REGEX,^.+\\.makeproxy\\-m\\.figma\\.site$"

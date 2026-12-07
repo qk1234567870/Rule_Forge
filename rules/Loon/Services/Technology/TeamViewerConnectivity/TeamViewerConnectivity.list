@@ -1,0 +1,3 @@
+DOMAIN,configdl.teamviewer.com
+DOMAIN,webapi.teamviewer.com
+DOMAIN-WILDCARD,*.teamviewer.com

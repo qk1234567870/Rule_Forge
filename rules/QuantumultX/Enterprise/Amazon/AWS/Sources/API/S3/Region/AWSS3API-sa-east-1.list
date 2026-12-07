@@ -1,0 +1,2 @@
+host,s3.dualstack.sa-east-1.amazonaws.com,proxy
+host,s3.sa-east-1.amazonaws.com,proxy

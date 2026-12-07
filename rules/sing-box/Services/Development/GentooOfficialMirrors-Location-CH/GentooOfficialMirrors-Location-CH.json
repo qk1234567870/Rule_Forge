@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ch.mirrors.cicku.me",
+        "mirror.init7.net",
+        "pkg.adfinis-on-exoscale.ch"
+      ]
+    }
+  ]
+}

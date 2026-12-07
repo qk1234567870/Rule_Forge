@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,vault.googleapis.com"
+  - "DOMAIN,vault.mtls.googleapis.com"

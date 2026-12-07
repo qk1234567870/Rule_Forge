@@ -1,0 +1,2 @@
+host,s3.af-south-1.amazonaws.com,proxy
+host,s3.dualstack.af-south-1.amazonaws.com,proxy

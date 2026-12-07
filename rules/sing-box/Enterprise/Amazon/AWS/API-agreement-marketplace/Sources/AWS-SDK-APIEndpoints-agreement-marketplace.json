@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "agreement-marketplace.eusc-de-east-1.amazonaws.eu",
+        "agreement-marketplace.us-east-1.amazonaws.com",
+        "agreement-marketplace.us-east-1.api.aws"
+      ]
+    }
+  ]
+}

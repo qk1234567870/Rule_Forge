@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "rdap.afrinic.net",
+        "rdap.apnic.net",
+        "rdap.arin.net",
+        "rdap.db.ripe.net",
+        "rdap.lacnic.net"
+      ]
+    }
+  ]
+}

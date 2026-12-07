@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,index.golang.org"
+  - "DOMAIN,proxy.golang.org"
+  - "DOMAIN,sum.golang.org"

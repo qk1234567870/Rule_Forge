@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,vke.ap-southeast-1.volcengineapi.com"
+  - "DOMAIN,vke.ap-southeast-3.volcengineapi.com"
+  - "DOMAIN,vke.cn-beijing.volcengineapi.com"
+  - "DOMAIN,vke.cn-guangzhou.volcengineapi.com"
+  - "DOMAIN,vke.cn-hongkong.volcengineapi.com"
+  - "DOMAIN,vke.cn-shanghai.volcengineapi.com"

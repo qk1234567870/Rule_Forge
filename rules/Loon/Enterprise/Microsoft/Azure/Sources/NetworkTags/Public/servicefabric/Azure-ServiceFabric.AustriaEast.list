@@ -1,0 +1,6 @@
+IP-CIDR,68.210.152.12/30,no-resolve
+IP-CIDR,68.210.192.8/30,no-resolve
+IP-CIDR,68.210.208.8/30,no-resolve
+IP-CIDR6,2603:1020:104:403::10/125,no-resolve
+IP-CIDR6,2603:1020:104:800::18/125,no-resolve
+IP-CIDR6,2603:1020:104:c00::10/125,no-resolve

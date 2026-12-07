@@ -1,0 +1,5 @@
+host,assuredworkloads.ca.rep.googleapis.com,proxy
+host,assuredworkloads.eu.rep.googleapis.com,proxy
+host,assuredworkloads.googleapis.com,proxy
+host,assuredworkloads.mtls.googleapis.com,proxy
+host,assuredworkloads.us.rep.googleapis.com,proxy

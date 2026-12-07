@@ -1,0 +1,6 @@
+IP-CIDR,20.49.120.0/27,no-resolve
+IP-CIDR,20.49.120.36/30,no-resolve
+IP-CIDR,20.49.126.156/30,no-resolve
+IP-CIDR,20.49.127.224/28,no-resolve
+IP-CIDR,40.82.253.224/27,no-resolve
+IP-CIDR6,2603:1030:a07::700/121,no-resolve

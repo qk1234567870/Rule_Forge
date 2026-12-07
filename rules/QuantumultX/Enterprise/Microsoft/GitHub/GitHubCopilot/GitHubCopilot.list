@@ -1,0 +1,14 @@
+host,copilot-proxy.githubusercontent.com,proxy
+host,copilot-telemetry.githubusercontent.com,proxy
+host,default.exp-tas.com,proxy
+host,production-copilot-host-austriaeast.webpubsub.azure.com,proxy
+host,production-copilot-host-centralus-02.webpubsub.azure.com,proxy
+host,production-copilot-host-centralus.webpubsub.azure.com,proxy
+host,production-copilot-host-eastasia.webpubsub.azure.com,proxy
+host,production-copilot-host-westus.webpubsub.azure.com,proxy
+host,production-copilot-host-westus3.webpubsub.azure.com,proxy
+host,production-copilot-host.webpubsub.azure.com,proxy
+host-wildcard,*.github.com,proxy
+host-wildcard,*.githubcopilot.com,proxy
+host-wildcard,*.githubusercontent.com,proxy
+host-wildcard,*.wps.githubcopilot.com,proxy

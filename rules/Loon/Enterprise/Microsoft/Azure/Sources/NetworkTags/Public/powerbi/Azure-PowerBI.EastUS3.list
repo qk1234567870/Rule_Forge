@@ -1,0 +1,5 @@
+IP-CIDR,134.138.76.126/31,no-resolve
+IP-CIDR,134.138.79.84/30,no-resolve
+IP-CIDR,134.138.82.0/29,no-resolve
+IP-CIDR6,2603:1030:1402:2::3e0/123,no-resolve
+IP-CIDR6,2603:1030:1402:2::440/122,no-resolve

@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mirror.katapult.io",
+        "almalinux.mirrorservice.org",
+        "lon.mirror.rackspace.com",
+        "mirror.arc.kcl.ac.uk",
+        "mirror.cov.ukservers.com",
+        "mirror.freethought.uk",
+        "mirror.server.net",
+        "mirrors.gethosted.online",
+        "mirrors.melbourne.co.uk",
+        "mirrors.ukfast.co.uk"
+      ]
+    }
+  ]
+}

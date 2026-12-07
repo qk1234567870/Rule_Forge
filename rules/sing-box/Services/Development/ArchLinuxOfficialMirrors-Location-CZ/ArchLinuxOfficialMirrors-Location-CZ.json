@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.nic.cz",
+        "ftp.sh.cvut.cz",
+        "gluttony.sin.cvut.cz",
+        "mirror.it4i.cz"
+      ]
+    }
+  ]
+}

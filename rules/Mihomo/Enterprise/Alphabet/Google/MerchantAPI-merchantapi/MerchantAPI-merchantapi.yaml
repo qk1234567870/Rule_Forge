@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,merchantapi.googleapis.com"
+  - "DOMAIN,merchantapi.mtls.googleapis.com"

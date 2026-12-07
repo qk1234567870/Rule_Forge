@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "akamaividz2.zee5.com",
+        "www.zee5.com"
+      ]
+    }
+  ]
+}

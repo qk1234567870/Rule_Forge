@@ -1,0 +1,1084 @@
+# ASN Core — Unclassified — 國別歸屬未確認 ASN（排除已確認中國大陸）
+# 平台中立；ASN 註冊國別不是 IP 實際地理位置。
+# 原生 ASN 必須先匹配 DNS；CIDR 已按已知 DNS 排除政策處理。
+# 網段狀態：available
+
+# ===== 國別未確認 =====
+# 營運組織：中文名稱待核實（原名："Drive Click Bank" Limited Liability Company）
+IP-ASN,199314
+# 營運組織：中文名稱待核實（原名："Trans-Missia" LLC）
+IP-ASN,202795
+# 營運組織：中文名稱待核實（原名：-Reserved AS-）
+IP-ASN,940
+IP-ASN,1636
+IP-ASN,4879
+IP-ASN,6485
+IP-ASN,7363
+IP-ASN,10425
+IP-ASN,11011
+IP-ASN,11044
+IP-ASN,11091
+IP-ASN,11223
+IP-ASN,11490
+IP-ASN,11610
+IP-ASN,11636
+IP-ASN,11969
+IP-ASN,12240
+IP-ASN,13339
+IP-ASN,13342
+IP-ASN,13492
+IP-ASN,13980
+IP-ASN,14350
+IP-ASN,14461
+IP-ASN,15178
+IP-ASN,15200
+IP-ASN,15220
+IP-ASN,16615
+IP-ASN,16666
+IP-ASN,18805
+IP-ASN,19081
+IP-ASN,19176
+IP-ASN,19507
+IP-ASN,19533
+IP-ASN,19708
+IP-ASN,19926
+IP-ASN,20227
+IP-ASN,21695
+IP-ASN,21861
+IP-ASN,22272
+IP-ASN,22484
+IP-ASN,22774
+IP-ASN,22830
+IP-ASN,23021
+IP-ASN,23288
+IP-ASN,23357
+IP-ASN,23411
+IP-ASN,23448
+IP-ASN,25641
+IP-ASN,25647
+IP-ASN,25800
+IP-ASN,26016
+IP-ASN,26295
+IP-ASN,26345
+IP-ASN,26712
+IP-ASN,26799
+IP-ASN,27247
+IP-ASN,29763
+IP-ASN,30004
+IP-ASN,30550
+IP-ASN,31781
+IP-ASN,32187
+IP-ASN,32534
+IP-ASN,32596
+IP-ASN,33051
+IP-ASN,33417
+IP-ASN,33484
+IP-ASN,33684
+IP-ASN,36465
+IP-ASN,36679
+IP-ASN,40186
+IP-ASN,40687
+IP-ASN,40751
+IP-ASN,40920
+IP-ASN,46086
+IP-ASN,46123
+IP-ASN,46228
+IP-ASN,46472
+IP-ASN,46673
+IP-ASN,46772
+IP-ASN,46815
+IP-ASN,47044
+IP-ASN,53367
+IP-ASN,53657
+IP-ASN,53771
+IP-ASN,53929
+IP-ASN,53947
+IP-ASN,54231
+IP-ASN,63387
+IP-ASN,393266
+IP-ASN,394293
+IP-ASN,394402
+IP-ASN,394936
+IP-ASN,394939
+IP-ASN,396330
+# 營運組織：中文名稱待核實（原名：432 INTERNET, LLC）
+IP-ASN,25779
+# 營運組織：中文名稱待核實（原名：6R Consulting）
+IP-ASN,400295
+# 營運組織：中文名稱待核實（原名：8-Bit Informatica e Provedor LTDA）
+IP-ASN,262957
+# 營運組織：中文名稱待核實（原名：ABB Motors and Mechanical Inc.）
+IP-ASN,4593
+# 營運組織：中文名稱待核實（原名：Academy Health）
+IP-ASN,395495
+# 營運組織：中文名稱待核實（原名：Academy of Internet Research Limited Liability Company）
+IP-ASN,400161
+# 營運組織：中文名稱待核實（原名：ACONET）
+IP-ASN,1120
+# 營運組織：中文名稱待核實（原名：ACTIV Financial Systems, Inc.）
+IP-ASN,14902
+# 營運組織：中文名稱待核實（原名：AFRICA DATA CENTER SA）
+IP-ASN,328920
+# 營運組織：中文名稱待核實（原名：AGCO CORPORATION）
+IP-ASN,400246
+# 營運組織：中文名稱待核實（原名：Ai Host, LLC）
+IP-ASN,18604
+# 營運組織：中文名稱待核實（原名：Albright College）
+IP-ASN,16404
+# 營運組織：中文名稱待核實（原名：ALL KEYS COMERCIO DE EQUIPAMENTOS DE INFORMATICA L）
+IP-ASN,267391
+# 營運組織：中文名稱待核實（原名：Alliance Imaging）
+IP-ASN,46730
+# 營運組織：中文名稱待核實（原名：Alliant Managed Services）
+IP-ASN,4883
+# 營運組織：中文名稱待核實（原名：Altron Botswana Proprietary Limited）
+IP-ASN,37537
+# 營運組織：中文名稱待核實（原名：ANTANET SA）
+IP-ASN,267773
+# 營運組織：中文名稱待核實（原名：Ariel Capital Management, Inc.）
+IP-ASN,27361
+# 營運組織：中文名稱待核實（原名：AS of The Way Out Internet Solutions）
+IP-ASN,15804
+# 營運組織：中文名稱待核實（原名：AS23985）
+IP-ASN,23985
+# 營運組織：中文名稱待核實（原名：AS250.net Foundation）
+IP-ASN,250
+# 營運組織：中文名稱待核實（原名：AS264493）
+IP-ASN,264493
+# 營運組織：中文名稱待核實（原名：AS265039）
+IP-ASN,265039
+# 營運組織：中文名稱待核實（原名：AS268918）
+IP-ASN,268918
+# 營運組織：中文名稱待核實（原名：AS327869）
+IP-ASN,327869
+# 營運組織：中文名稱待核實（原名：AS327933）
+IP-ASN,327933
+# 營運組織：中文名稱待核實（原名：AS328007）
+IP-ASN,328007
+# 營運組織：中文名稱待核實（原名：AS328226）
+IP-ASN,328226
+# 營運組織：中文名稱待核實（原名：AS36900）
+IP-ASN,36900
+# 營運組織：中文名稱待核實（原名：AS36928）
+IP-ASN,36928
+# 營運組織：中文名稱待核實（原名：AS37320）
+IP-ASN,37320
+# 營運組織：中文名稱待核實（原名：AS37434）
+IP-ASN,37434
+# 營運組織：中文名稱待核實（原名：AS37442）
+IP-ASN,37442
+# 營運組織：中文名稱待核實（原名：AS37476）
+IP-ASN,37476
+# 營運組織：中文名稱待核實（原名：AS37703）
+IP-ASN,37703
+# 營運組織：中文名稱待核實（原名：AS38055）
+IP-ASN,38055
+# 營運組織：中文名稱待核實（原名：AS64011）
+IP-ASN,64011
+# 營運組織：中文名稱待核實（原名：AS64339）
+IP-ASN,64339
+# 營運組織：中文名稱待核實（原名：AUDIOVOX CORPORATION）
+IP-ASN,46104
+# 營運組織：中文名稱待核實（原名：Aurora Public Schools）
+IP-ASN,396344
+# 營運組織：中文名稱待核實（原名：Autoridad de Acueductos y Alcantarillados）
+IP-ASN,395557
+# 營運組織：中文名稱待核實（原名：AZ Communications Network, Inc.）
+IP-ASN,38463
+# 營運組織：中文名稱待核實（原名：AZZA TELECOM SERVIÇOS EM TELECOMUNICAÇÕES LTDA）
+IP-ASN,268323
+# 營運組織：中文名稱待核實（原名：Backbone Data Vault Inc）
+IP-ASN,19202
+# 營運組織：中文名稱待核實（原名：Baseline Data Services LLC）
+IP-ASN,25920
+# 營運組織：中文名稱待核實（原名：Benefitfocus.com, Inc.）
+IP-ASN,30413
+# 營運組織：中文名稱待核實（原名：Best Buy Canada Ltd.）
+IP-ASN,14190
+# 營運組織：中文名稱待核實（原名：BGC Partners）
+IP-ASN,19178
+# 營運組織：中文名稱待核實（原名：BIVF Management Services, LLC）
+IP-ASN,399271
+# 營運組織：中文名稱待核實（原名：BIZNESFON LLC）
+IP-ASN,56928
+# 營運組織：中文名稱待核實（原名：Blackboard）
+IP-ASN,398169
+# 營運組織：中文名稱待核實（原名：bluebirdbio, Inc.）
+IP-ASN,395697
+IP-ASN,398213
+# 營運組織：中文名稱待核實（原名：BRASIL TECNOLOGIA E PARTICIPACOES S/A）
+IP-ASN,53208
+# 營運組織：中文名稱待核實（原名：BRASIL TECPAR | AMIGO | AVATO）
+IP-ASN,265303
+# 營運組織：中文名稱待核實（原名：CABOSAT INTERNET EIRELI）
+IP-ASN,268273
+# 營運組織：中文名稱待核實（原名：CalTech Software Systems Inc.）
+IP-ASN,36328
+# 營運組織：中文名稱待核實（原名：CAMC Health System, Inc.）
+IP-ASN,54713
+# 營運組織：中文名稱待核實（原名：Camelot Partner Ltd）
+IP-ASN,50356
+# 營運組織：中文名稱待核實（原名：Cape Regional Medical Center, Inc.）
+IP-ASN,394096
+# 營運組織：中文名稱待核實（原名：Cardif do Brasil Vida e Previdencia S/A）
+IP-ASN,273693
+# 營運組織：中文名稱待核實（原名：CEA-Saclay）
+IP-ASN,777
+# 營運組織：中文名稱待核實（原名：CERIDIAN）
+IP-ASN,21787
+# 營運組織：中文名稱待核實（原名：CHAMPLAIN VALLEY PHYSICIANS HOSPITAL MEDICAL CENTER）
+IP-ASN,46901
+# 營運組織：中文名稱待核實（原名：Cherokee Communications LLC）
+IP-ASN,398032
+# 營運組織：中文名稱待核實（原名：ChildNet Inc.）
+IP-ASN,395195
+# 營運組織：中文名稱待核實（原名：CIBC Bank USA）
+IP-ASN,32302
+# 營運組織：中文名稱待核實（原名：Cigniti Technologies Limited）
+IP-ASN,135397
+# 營運組織：中文名稱待核實（原名：Circle K Corporation）
+IP-ASN,36249
+# 營運組織：中文名稱待核實（原名：City of College Station）
+IP-ASN,398474
+# 營運組織：中文名稱待核實（原名：City of Lufkin Texas）
+IP-ASN,14808
+# 營運組織：中文名稱待核實（原名：CityCenter Land, LLC）
+IP-ASN,394505
+# 營運組織：中文名稱待核實（原名：Columbus Data Services, LLC）
+IP-ASN,54215
+# 營運組織：中文名稱待核實（原名：Community West Bank, N.A.）
+IP-ASN,12210
+# 營運組織：中文名稱待核實（原名：Compliant Gaming LLC）
+IP-ASN,398294
+# 營運組織：中文名稱待核實（原名：CONEXAO - TELECOM. E INTERNET LTDA）
+IP-ASN,262509
+# 營運組織：中文名稱待核實（原名：CONEXAO SERVICOS DE COMUNICACAO MULTIMIDIA LTDA-ME）
+IP-ASN,262992
+# 營運組織：中文名稱待核實（原名：CONSULTING RADIOLOGIST, LTD）
+IP-ASN,19629
+# 營運組織：中文名稱待核實（原名：Consumer Internet Cooperative PG-19）
+IP-ASN,211282
+# 營運組織：中文名稱待核實（原名：Contidis, LDA）
+IP-ASN,328248
+# 營運組織：中文名稱待核實（原名：Continental Casualty Co. (CNA)）
+IP-ASN,23084
+# 營運組織：中文名稱待核實（原名：Convergence Communications）
+IP-ASN,396243
+# 營運組織：中文名稱待核實（原名：Countryside Broadband LLC）
+IP-ASN,400945
+# 營運組織：中文名稱待核實（原名：County of Gloucester）
+IP-ASN,46807
+# 營運組織：中文名稱待核實（原名：CSPT）
+IP-ASN,33223
+# 營運組織：中文名稱待核實（原名：Cubic Transportation Systems, Inc.）
+IP-ASN,396894
+# 營運組織：中文名稱待核實（原名：CyberForest LLC.）
+IP-ASN,136209
+# 營運組織：中文名稱待核實（原名：CyberOne Data LLC）
+IP-ASN,396426
+# 營運組織：中文名稱待核實（原名：DATA PROCESSING INC）
+IP-ASN,394187
+# 營運組織：中文名稱待核實（原名：Data-Prompt, Inc.）
+IP-ASN,2703
+# 營運組織：中文名稱待核實（原名：DCS Pacific Star, LLC）
+IP-ASN,23338
+# 營運組織：中文名稱待核實（原名：Dedicated Freight Corridor Corporation of India Limited）
+IP-ASN,153056
+# 營運組織：中文名稱待核實（原名：Deep To One Inc）
+IP-ASN,401371
+# 營運組織：中文名稱待核實（原名：Demos, Moscow, Russia）
+IP-ASN,2578
+# 營運組織：中文名稱待核實（原名：Destiny Management Company, LLC）
+IP-ASN,46503
+# 營運組織：中文名稱待核實（原名：Deutsche Telekom Technik GmbH / T-CNF）
+IP-ASN,1271
+# 營運組織：中文名稱待核實（原名：Diamond Resorts Centralized Services Company）
+IP-ASN,396314
+# 營運組織：中文名稱待核實（原名：Dignity Health, Yavapai Regional Medical Center）
+IP-ASN,395933
+# 營運組織：中文名稱待核實（原名：DLI）
+IP-ASN,394500
+# 營運組織：中文名稱待核實（原名：DNS-OARC）
+IP-ASN,112
+# 營運組織：中文名稱待核實（原名：Dogear/Packet Partners）
+IP-ASN,20271
+# 營運組織：中文名稱待核實（原名：Dura Automotive Systems LLC）
+IP-ASN,397461
+# 營運組織：中文名稱待核實（原名：Edge Technology Group, LLC）
+IP-ASN,40513
+# 營運組織：中文名稱待核實（原名：EFLY NETWORK LIMITED）
+IP-ASN,135373
+# 營運組織：中文名稱待核實（原名：ELANY）
+IP-ASN,21742
+# 營運組織：中文名稱待核實（原名：Electricite de France SA）
+IP-ASN,1301
+# 營運組織：中文名稱待核實（原名：Emirates Airline）
+IP-ASN,6168
+# 營運組織：中文名稱待核實（原名：Estate Connexions）
+IP-ASN,327878
+# 營運組織：中文名稱待核實（原名：European Network）
+IP-ASN,249
+# 營運組織：中文名稱待核實（原名：Evolution Markets）
+IP-ASN,14699
+# 營運組織：中文名稱待核實（原名：Exactech Incorporated）
+IP-ASN,33640
+# 營運組織：中文名稱待核實（原名：Fairfax Cable Access Corporation）
+IP-ASN,33262
+# 營運組織：中文名稱待核實（原名：Falcon (America) LLC）
+IP-ASN,401502
+# 營運組織：中文名稱待核實（原名：Federal State Budgetary Institution "Institute of High Energy Physics named aft）
+IP-ASN,2643
+# 營運組織：中文名稱待核實（原名：FeiYa Network LTD.）
+IP-ASN,199465
+# 營運組織：中文名稱待核實（原名：FLSmidth Private Limited）
+IP-ASN,56283
+# 營運組織：中文名稱待核實（原名：Fonelight Telecomunicações S/A）
+IP-ASN,263424
+# 營運組織：中文名稱待核實（原名：Fontainebleau Miami Beach）
+IP-ASN,396260
+# 營運組織：中文名稱待核實（原名：Food Lion, LLC）
+IP-ASN,32510
+# 營運組織：中文名稱待核實（原名：Forskningsnettet - Danish network for Research and Education）
+IP-ASN,1835
+# 營運組織：中文名稱待核實（原名：Fortum）
+IP-ASN,1234
+# 營運組織：中文名稱待核實（原名：Fremont Insurance Company）
+IP-ASN,20090
+# 營運組織：中文名稱待核實（原名：Fujitsu Invia Finland IP-network）
+IP-ASN,1342
+# 營運組織：中文名稱待核實（原名：Fulfillment America）
+IP-ASN,395406
+# 營運組織：中文名稱待核實（原名：G.F. SERVICOS DE COMUNICACAO LTDA）
+IP-ASN,270857
+# 營運組織：中文名稱待核實（原名：GALAXE.SOLUTIONS INC）
+IP-ASN,397274
+# 營運組織：中文名稱待核實（原名：Get & Go Telecom Sas）
+IP-ASN,210182
+# 營運組織：中文名稱待核實（原名：Global Cloud Solution LLC）
+IP-ASN,399618
+# 營運組織：中文名稱待核實（原名：Gonsoa, Unipessoal, Lda.）
+IP-ASN,153183
+# 營運組織：中文名稱待核實（原名：GREEN MOUNTAIN COFFEE ROASTERS, INC.）
+IP-ASN,32662
+# 營運組織：中文名稱待核實（原名：GREEN TELECOMUNICACOES）
+IP-ASN,53054
+# 營運組織：中文名稱待核實（原名：H Pop Technology Limited）
+IP-ASN,18054
+# 營運組織：中文名稱待核實（原名：Haemonetics）
+IP-ASN,32856
+# 營運組織：中文名稱待核實（原名：Hangzhou Silicon-based Agile Technology Limited）
+IP-ASN,198078
+# 營運組織：中文名稱待核實（原名：Haynes Furniture Company Inc.）
+IP-ASN,19396
+# 營運組織：中文名稱待核實（原名：HCI, LLC）
+IP-ASN,396169
+# 營運組織：中文名稱待核實（原名：Hollywood Park Casino）
+IP-ASN,395377
+# 營運組織：中文名稱待核實（原名：Horizons Telecomunicações e Tecnologia S.A.）
+IP-ASN,262318
+# 營運組織：中文名稱待核實（原名：Hormann Northwest Door, LLC）
+IP-ASN,395531
+# 營運組織：中文名稱待核實（原名：Huntington Place）
+IP-ASN,53505
+# 營運組織：中文名稱待核實（原名：iConnectMontana）
+IP-ASN,6081
+# 營運組織：中文名稱待核實（原名：Idemia America Corp.）
+IP-ASN,32206
+# 營運組織：中文名稱待核實（原名：IFTNET Telecomunicacoes Ltda）
+IP-ASN,28330
+# 營運組織：中文名稱待核實（原名：IMANAGE LLC）
+IP-ASN,399112
+# 營運組織：中文名稱待核實（原名：INFRA SERVICOS TERCEIRIZADOS & TECNOLOGIA LTDA）
+IP-ASN,211087
+# 營運組織：中文名稱待核實（原名：InnerWorkings, Inc.）
+IP-ASN,19753
+# 營運組織：中文名稱待核實（原名：Intezio Worldwide Limited）
+IP-ASN,207567
+# 營運組織：中文名稱待核實（原名：IPOINTEAST INC.）
+IP-ASN,136260
+# 營運組織：中文名稱待核實（原名：IPX INTERNATIONAL SYSTEMS GABON）
+IP-ASN,328485
+# 營運組織：中文名稱待核實（原名：Ishrak Rahman）
+IP-ASN,203915
+# 營運組織：中文名稱待核實（原名：ISI）
+IP-ASN,1961
+# 營運組織：中文名稱待核實（原名：Janome Australia Pty Ltd）
+IP-ASN,138372
+# 營運組織：中文名稱待核實（原名：Johnson Engineering, Inc.）
+IP-ASN,31928
+# 營運組織：中文名稱待核實（原名：Jones College）
+IP-ASN,398829
+# 營運組織：中文名稱待核實（原名：Jupiter Medical Center）
+IP-ASN,11575
+# 營運組織：中文名稱待核實（原名：Kewaunee Scientific Corporation）
+IP-ASN,396324
+# 營運組織：中文名稱待核實（原名：Kicktech, LLC）
+IP-ASN,397157
+# 營運組織：中文名稱待核實（原名：Kodiak Computer Services, Inc.）
+IP-ASN,40085
+# 營運組織：中文名稱待核實（原名：Langley Federal Credit Union）
+IP-ASN,40077
+# 營運組織：中文名稱待核實（原名：Levin & Levy, LLP）
+IP-ASN,40228
+# 營運組織：中文名稱待核實（原名：LLP Aitu - Payment solutions）
+IP-ASN,208295
+# 營運組織：中文名稱待核實（原名：LORENSAT TELECOM LTDA）
+IP-ASN,271619
+# 營運組織：中文名稱待核實（原名：LumenOne Communications LLC）
+IP-ASN,397492
+# 營運組織：中文名稱待核實（原名：MAAX Bath Inc.）
+IP-ASN,14908
+# 營運組織：中文名稱待核實（原名：MacPractice, Inc）
+IP-ASN,393614
+# 營運組織：中文名稱待核實（原名：Maintenance Supply Headquarters）
+IP-ASN,398282
+# 營運組織：中文名稱待核實（原名：Manitoba Public Insurance）
+IP-ASN,62770
+# 營運組織：中文名稱待核實（原名：Meemic Insurance Company）
+IP-ASN,30457
+# 營運組織：中文名稱待核實（原名：Memphis Networx）
+IP-ASN,32068
+# 營運組織：中文名稱待核實（原名：MGFF SERVIÇOS DE ACESSO A INTERNET LTDA）
+IP-ASN,272715
+# 營運組織：中文名稱待核實（原名：Miele Inc.）
+IP-ASN,395930
+# 營運組織：中文名稱待核實（原名：Mikrokonsultit Oy）
+IP-ASN,1732
+# 營運組織：中文名稱待核實（原名：MilkCat Networks LLC）
+IP-ASN,46850
+# 營運組織：中文名稱待核實（原名：Mount Auburn Hospital）
+IP-ASN,394754
+# 營運組織：中文名稱待核實（原名：Multi-Ad Services, Inc.）
+IP-ASN,14167
+# 營運組織：中文名稱待核實（原名：Multifiber Inc）
+IP-ASN,399382
+# 營運組織：中文名稱待核實（原名：Mystic Unlimited, Inc.）
+IP-ASN,1017
+# 營運組織：中文名稱待核實（原名：N2N Technologies, Inc.）
+IP-ASN,40604
+# 營運組織：中文名稱待核實（原名：Nanticoke Memorial Hospital INC）
+IP-ASN,393432
+# 營運組織：中文名稱待核實（原名：National Cable Communications LLC）
+IP-ASN,29891
+# 營運組織：中文名稱待核實（原名：NB NETWORKS GROUP LLC）
+IP-ASN,54339
+# 營運組織：中文名稱待核實（原名：Ndiza Information Systems）
+IP-ASN,329334
+# 營運組織：中文名稱待核實（原名：NEW AGE NETWORKS, LLC）
+IP-ASN,398345
+# 營運組織：中文名稱待核實（原名：Next Route Company Limited）
+IP-ASN,139014
+# 營運組織：中文名稱待核實（原名：Northern Engraving Corporation）
+IP-ASN,30426
+# 營運組織：中文名稱待核實（原名：NOVA FIBRA TELECOM S.A.）
+IP-ASN,11835
+IP-ASN,52760
+# 營運組織：中文名稱待核實（原名：NRT Inc.）
+IP-ASN,22012
+# 營運組織：中文名稱待核實（原名：Ology Newswire, Inc.）
+IP-ASN,400050
+# 營運組織：中文名稱待核實（原名：ON SEMICONDUCTOR）
+IP-ASN,21942
+# 營運組織：中文名稱待核實（原名：ONATEL）
+IP-ASN,37586
+# 營運組織：中文名稱待核實（原名：OP DOS SANTOS & CIA LTDA）
+IP-ASN,269567
+# 營運組織：中文名稱待核實（原名：Option Telecom Serviços de Telecomunicações Ltda.）
+IP-ASN,262745
+# 營運組織：中文名稱待核實（原名：Oriensoft Technologies Pvt Ltd）
+IP-ASN,132005
+# 營運組織：中文名稱待核實（原名：ORORA NORTH AMERICA）
+IP-ASN,394928
+# 營運組織：中文名稱待核實（原名：Osie）
+IP-ASN,401541
+# 營運組織：中文名稱待核實（原名：OZBAY BILISIM INTERNET HIZMETLERI LIMITED SIRKETI）
+IP-ASN,203511
+# 營運組織：中文名稱待核實（原名：Pacific Technologies and Network Philippines Incorporation）
+IP-ASN,141730
+# 營運組織：中文名稱待核實（原名：Paribas Communications Limited）
+IP-ASN,329008
+# 營運組織：中文名稱待核實（原名：Parkview Medical Center Inc.）
+IP-ASN,16546
+# 營運組織：中文名稱待核實（原名：paya.com）
+IP-ASN,398644
+# 營運組織：中文名稱待核實（原名：PDM Net）
+IP-ASN,13641
+# 營運組織：中文名稱待核實（原名：PDP Group, Inc.）
+IP-ASN,25696
+# 營運組織：中文名稱待核實（原名：PENN NATIONAL GAMING）
+IP-ASN,14119
+# 營運組織：中文名稱待核實（原名：People N Tech Limited）
+IP-ASN,140524
+# 營運組織：中文名稱待核實（原名：PFG Customized Distribution）
+IP-ASN,19013
+# 營運組織：中文名稱待核實（原名：Ponto Net Telecom）
+IP-ASN,264207
+# 營運組織：中文名稱待核實（原名：Pragma Security SASU）
+IP-ASN,201910
+# 營運組織：中文名稱待核實（原名：Prison Fellowship Ministries）
+IP-ASN,18476
+# 營運組織：中文名稱待核實（原名：ProPath Services, LLC）
+IP-ASN,396861
+# 營運組織：中文名稱待核實（原名：QIAGEN SHARED SERVICES, LLC）
+IP-ASN,1782
+IP-ASN,26443
+# 營運組織：中文名稱待核實（原名：Quantel-USA, Inc.）
+IP-ASN,396079
+# 營運組織：中文名稱待核實（原名：QUANTUM COLOR GRAPHICS, LLC）
+IP-ASN,396831
+# 營運組織：中文名稱待核實（原名：QWINS LTD）
+IP-ASN,213702
+# 營運組織：中文名稱待核實（原名：R.J. O'Brien and Associates, Inc.）
+IP-ASN,19993
+# 營運組織：中文名稱待核實（原名：R2net LLC）
+IP-ASN,393515
+# 營運組織：中文名稱待核實（原名：Radiant Global Logistics Inc.）
+IP-ASN,39965
+# 營運組織：中文名稱待核實（原名：Rambus）
+IP-ASN,19099
+# 營運組織：中文名稱待核實（原名：RAPIDO ACESSO COMUNICACOES LTDA - ME）
+IP-ASN,263502
+# 營運組織：中文名稱待核實（原名：Red Lily Internet Incorporated）
+IP-ASN,57439
+# 營運組織：中文名稱待核實（原名：Renaissance Systems, Inc.）
+IP-ASN,16897
+# 營運組織：中文名稱待核實（原名：Renater）
+IP-ASN,775
+IP-ASN,776
+IP-ASN,781
+IP-ASN,789
+IP-ASN,1303
+IP-ASN,1307
+IP-ASN,1935
+IP-ASN,1938
+IP-ASN,1945
+IP-ASN,2060
+IP-ASN,2072
+IP-ASN,2088
+IP-ASN,2089
+IP-ASN,2094
+IP-ASN,2103
+IP-ASN,2187
+IP-ASN,2198
+IP-ASN,2199
+IP-ASN,2202
+IP-ASN,2259
+IP-ASN,2263
+IP-ASN,2269
+IP-ASN,2426
+IP-ASN,2439
+IP-ASN,2445
+IP-ASN,2450
+IP-ASN,2457
+IP-ASN,2462
+IP-ASN,2470
+IP-ASN,2471
+IP-ASN,2472
+# 營運組織：中文名稱待核實（原名：Resolute Health）
+IP-ASN,21884
+# 營運組織：中文名稱待核實（原名：Ringstad Consulting ENK）
+IP-ASN,1770
+# 營運組織：中文名稱待核實（原名：RR conect）
+IP-ASN,28361
+# 營運組織：中文名稱待核實（原名：S4 Communications LLC）
+IP-ASN,395476
+# 營運組織：中文名稱待核實（原名：SAGAMORE HEALTH NETWORK, INC.）
+IP-ASN,395729
+# 營運組織：中文名稱待核實（原名：Sansum Santa Barbara Medical Foundation Clinic）
+IP-ASN,55092
+# 營運組織：中文名稱待核實（原名：SCE Federal Credit Union）
+IP-ASN,394145
+# 營運組織：中文名稱待核實（原名：SDI Media Group, Inc.）
+IP-ASN,40891
+# 營運組織：中文名稱待核實（原名：SH TURBO INTERNET TEC. E EMPREENDIMENTOS）
+IP-ASN,265441
+# 營運組織：中文名稱待核實（原名：Shang Hai Mu Ji Shang Wu Zi Xun You Xian Gong Si）
+IP-ASN,136955
+# 營運組織：中文名稱待核實（原名：Shangrila Informatics Private Limited）
+IP-ASN,142606
+# 營運組織：中文名稱待核實（原名：Sharon Networks, LLC）
+IP-ASN,396856
+# 營運組織：中文名稱待核實（原名：Shaw University）
+IP-ASN,399565
+# 營運組織：中文名稱待核實（原名：Shell Information Technology International B.V.）
+IP-ASN,3917
+IP-ASN,3918
+# 營運組織：中文名稱待核實（原名：SHIFT DATA SERVICES INC）
+IP-ASN,140549
+# 營運組織：中文名稱待核實（原名：Shorts Travel Management）
+IP-ASN,32153
+# 營運組織：中文名稱待核實（原名：Sierra Management Corporation）
+IP-ASN,395376
+# 營運組織：中文名稱待核實（原名：SKYDIO, INC.）
+IP-ASN,400373
+# 營運組織：中文名稱待核實（原名：SkyFiNet）
+IP-ASN,395862
+# 營運組織：中文名稱待核實（原名：SLAYER GROUP LIMITED）
+IP-ASN,213441
+# 營運組織：中文名稱待核實（原名：Southeast Health）
+IP-ASN,46676
+# 營運組織：中文名稱待核實（原名：Spanish Peaks Regional Health Center）
+IP-ASN,397075
+# 營運組織：中文名稱待核實（原名：Special Operations Command）
+IP-ASN,55131
+# 營運組織：中文名稱待核實（原名：Specialized Bicycle Components）
+IP-ASN,36264
+# 營運組織：中文名稱待核實（原名：Spectra+）
+IP-ASN,27593
+# 營運組織：中文名稱待核實（原名：SRAM Corp.）
+IP-ASN,36528
+# 營運組織：中文名稱待核實（原名：St. Joseph's Hospital Health Center）
+IP-ASN,26122
+# 營運組織：中文名稱待核實（原名：StarWeb Telecomunicacoes Ltda）
+IP-ASN,271724
+# 營運組織：中文名稱待核實（原名：STE BUSINESS SOLUTIONS EXPERTS SARL - BUSOLE SARL）
+IP-ASN,328771
+# 營運組織：中文名稱待核實（原名：Suike Information Technology SiChuan Co., Ltd）
+IP-ASN,152711
+# 營運組織：中文名稱待核實（原名：SUMMIT ELECTRIC SUPPLY CO., INC.）
+IP-ASN,62621
+# 營運組織：中文名稱待核實（原名：Superior Air Ground Ambulance Service, Inc）
+IP-ASN,62569
+# 營運組織：中文名稱待核實（原名：Synapse Product Development, LLC）
+IP-ASN,55069
+# 營運組織：中文名稱待核實（原名：Tacoma Public Schools）
+IP-ASN,401367
+# 營運組織：中文名稱待核實（原名：Tascom Global Network）
+IP-ASN,40356
+# 營運組織：中文名稱待核實（原名：Tata Power Solar Systems Limited）
+IP-ASN,23658
+# 營運組織：中文名稱待核實（原名：TECNET PROVEDOR DE ACESSO AS REDES DE COM. LTDA）
+IP-ASN,263665
+# 營運組織：中文名稱待核實（原名：Tele2 Sverige AB）
+IP-ASN,1257
+# 營運組織：中文名稱待核實（原名：Telia Finland Oyj）
+IP-ASN,764
+# 營運組織：中文名稱待核實（原名：Temenos Cloud Americas, LLC）
+IP-ASN,12114
+# 營運組織：中文名稱待核實（原名：The American Institute of Architects）
+IP-ASN,26483
+# 營運組織：中文名稱待核實（原名：The Cosmopolitan of Las Vegas）
+IP-ASN,22282
+# 營運組織：中文名稱待核實（原名：The Episcopal Academy）
+IP-ASN,46224
+# 營運組織：中文名稱待核實（原名：The Inter-American Development Bank）
+IP-ASN,26582
+# 營運組織：中文名稱待核實（原名：THE MARMON GROUP, LLC）
+IP-ASN,40726
+# 營運組織：中文名稱待核實（原名：The Neiman Marcus Group LLC）
+IP-ASN,14881
+# 營運組織：中文名稱待核實（原名：The North Atlantic Treaty Organization）
+IP-ASN,1837
+# 營運組織：中文名稱待核實（原名：The Polyclinic, A Professional Corporation）
+IP-ASN,62801
+# 營運組織：中文名稱待核實（原名：The Press Association Limited）
+IP-ASN,2147
+# 營運組織：中文名稱待核實（原名：Thomas Dubois）
+IP-ASN,206831
+# 營運組織：中文名稱待核實（原名：Tiger Global Management, LLC）
+IP-ASN,62820
+# 營運組織：中文名稱待核實（原名：Trail Blazers, Inc.）
+IP-ASN,23408
+# 營運組織：中文名稱待核實（原名：Tripwire, Inc.）
+IP-ASN,32916
+# 營運組織：中文名稱待核實（原名：TST Network）
+IP-ASN,132387
+# 營運組織：中文名稱待核實（原名：TT&T Co., Ltd.）
+IP-ASN,24326
+# 營運組織：中文名稱待核實（原名：U FAI CHAN）
+IP-ASN,201763
+# 營運組織：中文名稱待核實（原名：Universidad del Sagrado Corazon）
+IP-ASN,32189
+# 營運組織：中文名稱待核實（原名：Universitaet fur Bodenkultur, Wien）
+IP-ASN,1117
+# 營運組織：中文名稱待核實（原名：Universiteit van Amsterdam）
+IP-ASN,1124
+# 營運組織：中文名稱待核實（原名：University of Texas）
+IP-ASN,26971
+# 營運組織：中文名稱待核實（原名：Urban One, Inc.）
+IP-ASN,54560
+# 營運組織：中文名稱待核實（原名：USA PERFORMANCE PRODUCTS, INC.）
+IP-ASN,401390
+# 營運組織：中文名稱待核實（原名：UUNET Germany）
+IP-ASN,1270
+# 營運組織：中文名稱待核實（原名：Vail Health）
+IP-ASN,395293
+# 營運組織：中文名稱待核實（原名：Vancis Advanced ICT Services）
+IP-ASN,1126
+# 營運組織：中文名稱待核實（原名：Venafi, Inc.）
+IP-ASN,54909
+# 營運組織：中文名稱待核實（原名：Vertex Aerospace LLC）
+IP-ASN,393476
+# 營運組織：中文名稱待核實（原名：Vetenskapsradet / SUNET）
+IP-ASN,1653
+# 營運組織：中文名稱待核實（原名：Videomar Rede Nordeste S/A）
+IP-ASN,28270
+# 營運組織：中文名稱待核實（原名：VIETV Houston, LLC）
+IP-ASN,21649
+# 營運組織：中文名稱待核實（原名：VIPP NET LTDA）
+IP-ASN,271571
+# 營運組織：中文名稱待核實（原名：Virginia State University）
+IP-ASN,395527
+# 營運組織：中文名稱待核實（原名：VirgoCube Limited）
+IP-ASN,205648
+# 營運組織：中文名稱待核實（原名：Virtuasol Inc.）
+IP-ASN,26961
+# 營運組織：中文名稱待核實（原名：VIRTUASYS America, Inc.）
+IP-ASN,21641
+# 營運組織：中文名稱待核實（原名：Vision Blue Communication）
+IP-ASN,141740
+# 營運組織：中文名稱待核實（原名：VNET Systems s. r. o.）
+IP-ASN,211672
+# 營運組織：中文名稱待核實（原名：Vodafone Group PLC）
+IP-ASN,1273
+# 營運組織：中文名稱待核實（原名：vXchnge Operating, LLC）
+IP-ASN,394634
+# 營運組織：中文名稱待核實（原名：Wahl Clipper）
+IP-ASN,395269
+# 營運組織：中文名稱待核實（原名：Warner Bros. Records）
+IP-ASN,46913
+IP-ASN,55203
+# 營運組織：中文名稱待核實（原名：Weatherford International, LLC）
+IP-ASN,62964
+# 營運組織：中文名稱待核實（原名：Webby Tecnologia Ltda）
+IP-ASN,262493
+# 營運組織：中文名稱待核實（原名：Webroot Inc.）
+IP-ASN,26250
+# 營運組織：中文名稱待核實（原名：WhyFly）
+IP-ASN,46855
+# 營運組織：中文名稱待核實（原名：Windstream Limited）
+IP-ASN,329324
+# 營運組織：中文名稱待核實（原名：WISE ISP, LLC）
+IP-ASN,396194
+# 營運組織：中文名稱待核實（原名：Xavier University）
+IP-ASN,36831
+# 營運組織：中文名稱待核實（原名：XPO Supply Chain, Inc.）
+IP-ASN,21678
+# 營運組織：中文名稱待核實（原名：Yampa Valley Medical Center）
+IP-ASN,22123
+# 營運組織：中文名稱待核實（原名：Zenlayer）
+IP-ASN,38854
+# 營運組織：中文名稱待核實（原名：Zrix Inc.）
+IP-ASN,399546
+# 營運組織：營運組織未確認
+IP-ASN,248
+IP-ASN,251
+IP-ASN,261
+IP-ASN,528
+IP-ASN,529
+IP-ASN,544
+IP-ASN,590
+IP-ASN,593
+IP-ASN,669
+IP-ASN,697
+IP-ASN,709
+IP-ASN,710
+IP-ASN,712
+IP-ASN,761
+IP-ASN,774
+IP-ASN,778
+IP-ASN,779
+IP-ASN,780
+IP-ASN,782
+IP-ASN,783
+IP-ASN,1118
+IP-ASN,1119
+IP-ASN,1121
+IP-ASN,1122
+IP-ASN,1123
+IP-ASN,1135
+IP-ASN,1137
+IP-ASN,1203
+IP-ASN,1235
+IP-ASN,1253
+IP-ASN,1272
+IP-ASN,1274
+IP-ASN,1275
+IP-ASN,1279
+IP-ASN,1290
+IP-ASN,1300
+IP-ASN,1302
+IP-ASN,1304
+IP-ASN,1305
+IP-ASN,1306
+IP-ASN,1308
+IP-ASN,1309
+IP-ASN,1318
+IP-ASN,1352
+IP-ASN,1353
+IP-ASN,1654
+IP-ASN,1663
+IP-ASN,1739
+IP-ASN,1748
+IP-ASN,1752
+IP-ASN,1771
+IP-ASN,1774
+IP-ASN,1849
+IP-ASN,1854
+IP-ASN,1889
+IP-ASN,1903
+IP-ASN,1923
+IP-ASN,1936
+IP-ASN,1937
+IP-ASN,1939
+IP-ASN,1940
+IP-ASN,1941
+IP-ASN,1943
+IP-ASN,1944
+IP-ASN,1946
+IP-ASN,1947
+IP-ASN,1948
+IP-ASN,1949
+IP-ASN,1950
+IP-ASN,1951
+IP-ASN,1952
+IP-ASN,1953
+IP-ASN,1954
+IP-ASN,1960
+IP-ASN,1962
+IP-ASN,2016
+IP-ASN,2028
+IP-ASN,2029
+IP-ASN,2045
+IP-ASN,2057
+IP-ASN,2058
+IP-ASN,2059
+IP-ASN,2061
+IP-ASN,2062
+IP-ASN,2063
+IP-ASN,2064
+IP-ASN,2065
+IP-ASN,2066
+IP-ASN,2067
+IP-ASN,2068
+IP-ASN,2069
+IP-ASN,2070
+IP-ASN,2071
+IP-ASN,2073
+IP-ASN,2074
+IP-ASN,2075
+IP-ASN,2076
+IP-ASN,2077
+IP-ASN,2078
+IP-ASN,2079
+IP-ASN,2080
+IP-ASN,2081
+IP-ASN,2082
+IP-ASN,2083
+IP-ASN,2084
+IP-ASN,2085
+IP-ASN,2086
+IP-ASN,2087
+IP-ASN,2090
+IP-ASN,2091
+IP-ASN,2092
+IP-ASN,2093
+IP-ASN,2095
+IP-ASN,2096
+IP-ASN,2097
+IP-ASN,2098
+IP-ASN,2099
+IP-ASN,2100
+IP-ASN,2101
+IP-ASN,2102
+IP-ASN,2104
+IP-ASN,2105
+IP-ASN,2106
+IP-ASN,2174
+IP-ASN,2175
+IP-ASN,2176
+IP-ASN,2177
+IP-ASN,2178
+IP-ASN,2179
+IP-ASN,2180
+IP-ASN,2181
+IP-ASN,2182
+IP-ASN,2183
+IP-ASN,2184
+IP-ASN,2185
+IP-ASN,2186
+IP-ASN,2188
+IP-ASN,2189
+IP-ASN,2190
+IP-ASN,2191
+IP-ASN,2192
+IP-ASN,2193
+IP-ASN,2194
+IP-ASN,2195
+IP-ASN,2196
+IP-ASN,2197
+IP-ASN,2201
+IP-ASN,2203
+IP-ASN,2204
+IP-ASN,2205
+IP-ASN,2206
+IP-ASN,2207
+IP-ASN,2208
+IP-ASN,2209
+IP-ASN,2210
+IP-ASN,2211
+IP-ASN,2212
+IP-ASN,2213
+IP-ASN,2214
+IP-ASN,2215
+IP-ASN,2216
+IP-ASN,2217
+IP-ASN,2218
+IP-ASN,2219
+IP-ASN,2220
+IP-ASN,2221
+IP-ASN,2222
+IP-ASN,2223
+IP-ASN,2224
+IP-ASN,2225
+IP-ASN,2226
+IP-ASN,2227
+IP-ASN,2228
+IP-ASN,2229
+IP-ASN,2230
+IP-ASN,2231
+IP-ASN,2232
+IP-ASN,2233
+IP-ASN,2234
+IP-ASN,2235
+IP-ASN,2236
+IP-ASN,2237
+IP-ASN,2238
+IP-ASN,2239
+IP-ASN,2240
+IP-ASN,2241
+IP-ASN,2242
+IP-ASN,2243
+IP-ASN,2244
+IP-ASN,2245
+IP-ASN,2246
+IP-ASN,2247
+IP-ASN,2248
+IP-ASN,2249
+IP-ASN,2250
+IP-ASN,2251
+IP-ASN,2252
+IP-ASN,2253
+IP-ASN,2254
+IP-ASN,2255
+IP-ASN,2256
+IP-ASN,2257
+IP-ASN,2258
+IP-ASN,2260
+IP-ASN,2261
+IP-ASN,2262
+IP-ASN,2264
+IP-ASN,2265
+IP-ASN,2266
+IP-ASN,2267
+IP-ASN,2268
+IP-ASN,2270
+IP-ASN,2271
+IP-ASN,2272
+IP-ASN,2273
+IP-ASN,2387
+IP-ASN,2388
+IP-ASN,2389
+IP-ASN,2390
+IP-ASN,2391
+IP-ASN,2392
+IP-ASN,2393
+IP-ASN,2394
+IP-ASN,2395
+IP-ASN,2396
+IP-ASN,2397
+IP-ASN,2398
+IP-ASN,2399
+IP-ASN,2400
+IP-ASN,2401
+IP-ASN,2402
+IP-ASN,2403
+IP-ASN,2404
+IP-ASN,2405
+IP-ASN,2406
+IP-ASN,2407
+IP-ASN,2408
+IP-ASN,2409
+IP-ASN,2410
+IP-ASN,2411
+IP-ASN,2412
+IP-ASN,2413
+IP-ASN,2414
+IP-ASN,2415
+IP-ASN,2416
+IP-ASN,2417
+IP-ASN,2418
+IP-ASN,2419
+IP-ASN,2420
+IP-ASN,2421
+IP-ASN,2422
+IP-ASN,2423
+IP-ASN,2424
+IP-ASN,2425
+IP-ASN,2427
+IP-ASN,2428
+IP-ASN,2429
+IP-ASN,2430
+IP-ASN,2431
+IP-ASN,2432
+IP-ASN,2433
+IP-ASN,2434
+IP-ASN,2435
+IP-ASN,2436
+IP-ASN,2437
+IP-ASN,2438
+IP-ASN,2440
+IP-ASN,2441
+IP-ASN,2442
+IP-ASN,2443
+IP-ASN,2444
+IP-ASN,2446
+IP-ASN,2447
+IP-ASN,2448
+IP-ASN,2449
+IP-ASN,2451
+IP-ASN,2452
+IP-ASN,2453
+IP-ASN,2454
+IP-ASN,2455
+IP-ASN,2456
+IP-ASN,2458
+IP-ASN,2459
+IP-ASN,2460
+IP-ASN,2461
+IP-ASN,2463
+IP-ASN,2464
+IP-ASN,2465
+IP-ASN,2466
+IP-ASN,2467
+IP-ASN,2468
+IP-ASN,2469
+IP-ASN,2473
+IP-ASN,2474
+IP-ASN,2475
+IP-ASN,2476
+IP-ASN,2477
+IP-ASN,2478
+IP-ASN,2479
+IP-ASN,2480
+IP-ASN,2487
+IP-ASN,2530
+IP-ASN,2921
+IP-ASN,3151
+IP-ASN,3843
+IP-ASN,4148
+IP-ASN,4457
+IP-ASN,4458
+IP-ASN,4524
+IP-ASN,4588
+IP-ASN,4589
+IP-ASN,4974
+IP-ASN,6067
+IP-ASN,8093
+IP-ASN,11341
+IP-ASN,11660
+IP-ASN,18732
+IP-ASN,19376
+IP-ASN,22108
+IP-ASN,22627
+IP-ASN,139247

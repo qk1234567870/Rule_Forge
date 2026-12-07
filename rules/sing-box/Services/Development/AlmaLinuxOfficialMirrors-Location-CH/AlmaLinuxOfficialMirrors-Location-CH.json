@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "linuxsoft.cern.ch",
+        "mirror.bf-net.ch",
+        "mirror.init7.net",
+        "pkg.adfinis-on-exoscale.ch"
+      ]
+    }
+  ]
+}

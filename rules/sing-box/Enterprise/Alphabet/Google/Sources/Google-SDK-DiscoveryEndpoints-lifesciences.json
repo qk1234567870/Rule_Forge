@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "lifesciences.googleapis.com",
+        "lifesciences.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

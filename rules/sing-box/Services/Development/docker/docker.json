@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ai-backend-service.docker.com",
+        "api.docker.com",
+        "api.dso.docker.com",
+        "api.offload.docker.com",
+        "api.sandboxes-cloud.docker.com",
+        "auth.docker.com",
+        "auth.docker.io",
+        "desktop.docker.com",
+        "dhi.io",
+        "docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com",
+        "docker-pinata-support.s3.amazonaws.com",
+        "hub.docker.com",
+        "login.docker.com",
+        "production.cloudfront.docker.com",
+        "registry-1.docker.io",
+        "registry.scout.docker.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "compose-spec.io",
+        "docker.com",
+        "docker.io",
+        "dockerstatic.com"
+      ]
+    }
+  ]
+}

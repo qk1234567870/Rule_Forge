@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.uk.mirror.allworldit.com",
+        "gb.mirrors.cicku.me",
+        "lon.mirror.rackspace.com",
+        "london.mirror.pkgbuild.com",
+        "mirror.cov.ukservers.com",
+        "mirror.marcusn.net",
+        "mirror.netweaver.uk",
+        "mirror.server.net",
+        "mirror.st2projects.com",
+        "mirrors.melbourne.co.uk",
+        "mirrors.ukfast.co.uk",
+        "repo.c48.uk",
+        "uk.arch.niranjan.co",
+        "www.mirrorservice.org"
+      ]
+    }
+  ]
+}

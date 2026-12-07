@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ar-bhi-as28109.anchors.atlas.ripe.net",
+        "ar-bue-as274011.anchors.atlas.ripe.net",
+        "ar-bue-as4270.anchors.atlas.ripe.net",
+        "ar-bue-as52376.anchors.atlas.ripe.net",
+        "ar-cor-as27976.anchors.atlas.ripe.net",
+        "ar-fte-as61510.anchors.atlas.ripe.net",
+        "ar-tdl-as61496.anchors.atlas.ripe.net",
+        "ar-vgg-as11815.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

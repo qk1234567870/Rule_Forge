@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "bibliotecas.unam.mx",
+        "www.dgae.unam.mx",
+        "www.dgoae.unam.mx",
+        "www.unam.mx"
+      ]
+    }
+  ]
+}

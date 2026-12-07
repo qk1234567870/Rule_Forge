@@ -1,0 +1,7 @@
+host,managedblockchain.ap-northeast-1.amazonaws.com,proxy
+host,managedblockchain.ap-northeast-2.amazonaws.com,proxy
+host,managedblockchain.ap-southeast-1.amazonaws.com,proxy
+host,managedblockchain.eu-west-1.amazonaws.com,proxy
+host,managedblockchain.eu-west-2.amazonaws.com,proxy
+host,managedblockchain.us-east-1.amazonaws.com,proxy
+host,managedblockchain.us-gov-west-1.amazonaws.com,proxy

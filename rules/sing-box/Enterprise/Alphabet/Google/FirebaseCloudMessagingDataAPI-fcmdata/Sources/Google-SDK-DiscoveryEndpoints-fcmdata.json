@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fcmdata.googleapis.com",
+        "fcmdata.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

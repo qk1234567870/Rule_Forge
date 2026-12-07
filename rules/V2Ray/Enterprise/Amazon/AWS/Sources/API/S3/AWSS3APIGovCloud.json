@@ -1,0 +1,10 @@
+[
+  "full:s3-fips.dualstack.us-gov-east-1.amazonaws.com",
+  "full:s3-fips.dualstack.us-gov-west-1.amazonaws.com",
+  "full:s3-fips.us-gov-east-1.amazonaws.com",
+  "full:s3-fips.us-gov-west-1.amazonaws.com",
+  "full:s3.dualstack.us-gov-east-1.amazonaws.com",
+  "full:s3.dualstack.us-gov-west-1.amazonaws.com",
+  "full:s3.us-gov-east-1.amazonaws.com",
+  "full:s3.us-gov-west-1.amazonaws.com"
+]

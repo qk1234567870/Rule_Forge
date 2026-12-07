@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "colaboratory.googleapis.com",
+        "colaboratory.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN,api.ap1.datadoghq.com"
+  - "DOMAIN,api.ap2.datadoghq.com"
+  - "DOMAIN,api.datadoghq.com"
+  - "DOMAIN,api.datadoghq.eu"
+  - "DOMAIN,api.ddog-gov.com"
+  - "DOMAIN,api.uk1.datadoghq.com"
+  - "DOMAIN,api.us2.ddog-gov.com"
+  - "DOMAIN,api.us3.datadoghq.com"
+  - "DOMAIN,api.us5.datadoghq.com"

@@ -1,0 +1,5 @@
+host,almalinux.excellmedia.net,proxy
+host,blr.aws.repo.almalinux.org,proxy
+host,mirror.bharatdatacenter.com,proxy
+host,mum.aws.repo.almalinux.org,proxy
+host,repo.extreme-ix.org,proxy

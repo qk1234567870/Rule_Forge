@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "appconfigdata.af-south-1.amazonaws.com",
+        "appconfigdata.ap-east-1.amazonaws.com",
+        "appconfigdata.ap-east-2.amazonaws.com",
+        "appconfigdata.ap-northeast-1.amazonaws.com",
+        "appconfigdata.ap-northeast-2.amazonaws.com",
+        "appconfigdata.ap-northeast-3.amazonaws.com",
+        "appconfigdata.ap-south-1.amazonaws.com",
+        "appconfigdata.ap-south-2.amazonaws.com",
+        "appconfigdata.ap-southeast-1.amazonaws.com",
+        "appconfigdata.ap-southeast-2.amazonaws.com",
+        "appconfigdata.ap-southeast-3.amazonaws.com",
+        "appconfigdata.ap-southeast-4.amazonaws.com",
+        "appconfigdata.ap-southeast-5.amazonaws.com",
+        "appconfigdata.ap-southeast-6.amazonaws.com",
+        "appconfigdata.ap-southeast-7.amazonaws.com",
+        "appconfigdata.ca-central-1.amazonaws.com",
+        "appconfigdata.ca-west-1.amazonaws.com",
+        "appconfigdata.cn-north-1.amazonaws.com.cn",
+        "appconfigdata.cn-northwest-1.amazonaws.com.cn",
+        "appconfigdata.eu-central-1.amazonaws.com",
+        "appconfigdata.eu-central-2.amazonaws.com",
+        "appconfigdata.eu-north-1.amazonaws.com",
+        "appconfigdata.eu-south-1.amazonaws.com",
+        "appconfigdata.eu-south-2.amazonaws.com",
+        "appconfigdata.eu-west-1.amazonaws.com",
+        "appconfigdata.eu-west-2.amazonaws.com",
+        "appconfigdata.eu-west-3.amazonaws.com",
+        "appconfigdata.eusc-de-east-1.amazonaws.eu",
+        "appconfigdata.il-central-1.amazonaws.com",
+        "appconfigdata.me-central-1.amazonaws.com",
+        "appconfigdata.me-south-1.amazonaws.com",
+        "appconfigdata.mx-central-1.amazonaws.com",
+        "appconfigdata.sa-east-1.amazonaws.com",
+        "appconfigdata.us-east-1.amazonaws.com",
+        "appconfigdata.us-east-2.amazonaws.com",
+        "appconfigdata.us-gov-east-1.amazonaws.com",
+        "appconfigdata.us-gov-west-1.amazonaws.com",
+        "appconfigdata.us-west-1.amazonaws.com",
+        "appconfigdata.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

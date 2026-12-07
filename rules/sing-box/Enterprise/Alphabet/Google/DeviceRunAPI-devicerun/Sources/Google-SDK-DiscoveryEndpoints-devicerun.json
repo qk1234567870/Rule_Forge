@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "devicerun.googleapis.com",
+        "devicerun.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

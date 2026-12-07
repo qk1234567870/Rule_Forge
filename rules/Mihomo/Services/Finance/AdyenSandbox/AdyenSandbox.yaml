@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,checkout-test.adyen.com"
+  - "DOMAIN,pal-test.adyen.com"

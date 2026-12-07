@@ -1,0 +1,14 @@
+host,apn10.contribute.live-video.net,proxy
+host,apn20.contribute.live-video.net,proxy
+host,aps10.contribute.live-video.net,proxy
+host,aps20.contribute.live-video.net,proxy
+host,aps30.contribute.live-video.net,proxy
+host,euc10.contribute.live-video.net,proxy
+host,eun10.contribute.live-video.net,proxy
+host,euw10.contribute.live-video.net,proxy
+host,euw30.contribute.live-video.net,proxy
+host,ingest.global-contribute.live-video.net,proxy
+host,sae10.contribute.live-video.net,proxy
+host,use10.contribute.live-video.net,proxy
+host,use20.contribute.live-video.net,proxy
+host,usw20.contribute.live-video.net,proxy

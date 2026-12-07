@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.isid.ac.in",
+        "mirror.niser.ac.in"
+      ]
+    }
+  ]
+}

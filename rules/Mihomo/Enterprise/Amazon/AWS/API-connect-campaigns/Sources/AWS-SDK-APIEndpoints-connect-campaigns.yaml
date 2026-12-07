@@ -1,0 +1,13 @@
+payload:
+  - "DOMAIN,connect-campaigns-fips.us-east-1.amazonaws.com"
+  - "DOMAIN,connect-campaigns-fips.us-west-2.amazonaws.com"
+  - "DOMAIN,connect-campaigns.af-south-1.amazonaws.com"
+  - "DOMAIN,connect-campaigns.ap-northeast-1.amazonaws.com"
+  - "DOMAIN,connect-campaigns.ap-northeast-2.amazonaws.com"
+  - "DOMAIN,connect-campaigns.ap-southeast-1.amazonaws.com"
+  - "DOMAIN,connect-campaigns.ap-southeast-2.amazonaws.com"
+  - "DOMAIN,connect-campaigns.ca-central-1.amazonaws.com"
+  - "DOMAIN,connect-campaigns.eu-central-1.amazonaws.com"
+  - "DOMAIN,connect-campaigns.eu-west-2.amazonaws.com"
+  - "DOMAIN,connect-campaigns.us-east-1.amazonaws.com"
+  - "DOMAIN,connect-campaigns.us-west-2.amazonaws.com"

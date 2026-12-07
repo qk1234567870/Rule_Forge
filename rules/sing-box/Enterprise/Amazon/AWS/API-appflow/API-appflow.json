@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "appflow-fips.us-east-1.amazonaws.com",
+        "appflow-fips.us-east-2.amazonaws.com",
+        "appflow-fips.us-west-1.amazonaws.com",
+        "appflow-fips.us-west-2.amazonaws.com",
+        "appflow.af-south-1.amazonaws.com",
+        "appflow.ap-northeast-1.amazonaws.com",
+        "appflow.ap-northeast-2.amazonaws.com",
+        "appflow.ap-south-1.amazonaws.com",
+        "appflow.ap-southeast-1.amazonaws.com",
+        "appflow.ap-southeast-2.amazonaws.com",
+        "appflow.ca-central-1.amazonaws.com",
+        "appflow.eu-central-1.amazonaws.com",
+        "appflow.eu-west-1.amazonaws.com",
+        "appflow.eu-west-2.amazonaws.com",
+        "appflow.eu-west-3.amazonaws.com",
+        "appflow.sa-east-1.amazonaws.com",
+        "appflow.us-east-1.amazonaws.com",
+        "appflow.us-east-2.amazonaws.com",
+        "appflow.us-west-1.amazonaws.com",
+        "appflow.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

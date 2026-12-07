@@ -1,0 +1,11 @@
+host,connectors.googleapis.com,proxy
+host,connectors.mtls.googleapis.com,proxy
+host,connectors.us-central1.rep.googleapis.com,proxy
+host,connectors.us-east1.rep.googleapis.com,proxy
+host,connectors.us-east4.rep.googleapis.com,proxy
+host,connectors.us-east5.rep.googleapis.com,proxy
+host,connectors.us-south1.rep.googleapis.com,proxy
+host,connectors.us-west1.rep.googleapis.com,proxy
+host,connectors.us-west2.rep.googleapis.com,proxy
+host,connectors.us-west3.rep.googleapis.com,proxy
+host,connectors.us-west4.rep.googleapis.com,proxy

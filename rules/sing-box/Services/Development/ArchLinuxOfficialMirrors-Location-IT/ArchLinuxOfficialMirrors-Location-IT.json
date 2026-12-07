@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "arch.mirror.hyperbit.it",
+        "archlinux.mirror.server24.net",
+        "it.mirrors.cicku.me",
+        "mala-arch-server.eu"
+      ]
+    }
+  ]
+}

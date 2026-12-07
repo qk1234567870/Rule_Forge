@@ -1,0 +1,5 @@
+ip-cidr,18.89.128.0/18,proxy
+ip-cidr,198.41.100.0/24,proxy
+ip6-cidr,2600:1f1d:4000::/36,proxy
+ip6-cidr,2600:1f2d:4000::/36,proxy
+ip6-cidr,2600:1f6a:d400::/46,proxy

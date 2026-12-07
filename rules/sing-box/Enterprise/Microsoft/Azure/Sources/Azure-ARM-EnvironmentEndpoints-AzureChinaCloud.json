@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "batch.chinacloudapi.cn",
+        "gallery.chinacloudapi.cn",
+        "graph.chinacloudapi.cn",
+        "login.chinacloudapi.cn",
+        "management.chinacloudapi.cn",
+        "management.core.chinacloudapi.cn",
+        "portal.azure.cn",
+        "rest.media.chinacloudapi.cn"
+      ]
+    }
+  ]
+}

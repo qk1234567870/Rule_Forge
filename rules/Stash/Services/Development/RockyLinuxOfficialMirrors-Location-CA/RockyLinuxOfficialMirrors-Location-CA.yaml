@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,ca.mirrors.cicku.me"
+  - "DOMAIN,mirror.cpsc.ucalgary.ca"
+  - "DOMAIN,mirror.dst.ca"
+  - "DOMAIN,mirror.reenigne.net"
+  - "DOMAIN,rocky-linux-northamerica-northeast1.production.gcp.mirrors.ctrliq.cloud"
+  - "DOMAIN,rocky-linux-northamerica-northeast2.production.gcp.mirrors.ctrliq.cloud"

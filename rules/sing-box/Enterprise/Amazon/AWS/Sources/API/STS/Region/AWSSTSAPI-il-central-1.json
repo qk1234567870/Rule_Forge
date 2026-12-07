@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sts.il-central-1.amazonaws.com",
+        "sts.il-central-1.api.aws"
+      ]
+    }
+  ]
+}

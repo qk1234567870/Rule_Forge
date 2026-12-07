@@ -1,0 +1,13 @@
+payload:
+  - "DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com"
+  - "DOMAIN,gitlab.com"
+  - "DOMAIN,registry.gitlab.com"
+  - "DOMAIN-SUFFIX,gitlab-static.net"
+  - "DOMAIN-SUFFIX,gitlab.com"
+  - "DOMAIN-SUFFIX,gitlab.io"
+  - "DOMAIN-SUFFIX,gitlab.net"
+  - "DOMAIN-REGEX,^.+\\.cdn\\.registry\\.gitlab\\-static\\.net$"
+  - "DOMAIN-REGEX,^.+\\.gitlab\\-static\\.net$"
+  - "DOMAIN-REGEX,^.+\\.gitlab\\.com$"
+  - "DOMAIN-REGEX,^.+\\.gitlab\\.io$"
+  - "DOMAIN-REGEX,^.+\\.gitlab\\.net$"

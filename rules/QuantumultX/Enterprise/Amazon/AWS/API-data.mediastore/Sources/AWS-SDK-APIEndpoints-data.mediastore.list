@@ -1,0 +1,9 @@
+host,data.mediastore.ap-northeast-1.amazonaws.com,proxy
+host,data.mediastore.ap-northeast-2.amazonaws.com,proxy
+host,data.mediastore.ap-southeast-2.amazonaws.com,proxy
+host,data.mediastore.eu-central-1.amazonaws.com,proxy
+host,data.mediastore.eu-north-1.amazonaws.com,proxy
+host,data.mediastore.eu-west-1.amazonaws.com,proxy
+host,data.mediastore.eu-west-2.amazonaws.com,proxy
+host,data.mediastore.us-east-1.amazonaws.com,proxy
+host,data.mediastore.us-west-2.amazonaws.com,proxy

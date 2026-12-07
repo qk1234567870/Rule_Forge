@@ -1,0 +1,21 @@
+[
+  "full:amplifybackend.ap-northeast-1.amazonaws.com",
+  "full:amplifybackend.ap-northeast-2.amazonaws.com",
+  "full:amplifybackend.ap-northeast-3.amazonaws.com",
+  "full:amplifybackend.ap-south-1.amazonaws.com",
+  "full:amplifybackend.ap-southeast-1.amazonaws.com",
+  "full:amplifybackend.ap-southeast-2.amazonaws.com",
+  "full:amplifybackend.ca-central-1.amazonaws.com",
+  "full:amplifybackend.eu-central-1.amazonaws.com",
+  "full:amplifybackend.eu-north-1.amazonaws.com",
+  "full:amplifybackend.eu-south-1.amazonaws.com",
+  "full:amplifybackend.eu-west-1.amazonaws.com",
+  "full:amplifybackend.eu-west-2.amazonaws.com",
+  "full:amplifybackend.eu-west-3.amazonaws.com",
+  "full:amplifybackend.me-south-1.amazonaws.com",
+  "full:amplifybackend.sa-east-1.amazonaws.com",
+  "full:amplifybackend.us-east-1.amazonaws.com",
+  "full:amplifybackend.us-east-2.amazonaws.com",
+  "full:amplifybackend.us-west-1.amazonaws.com",
+  "full:amplifybackend.us-west-2.amazonaws.com"
+]

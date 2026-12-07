@@ -1,0 +1,9 @@
+host,batch.core.windows.net,proxy
+host,datalake.azure.net,proxy
+host,gallery.azure.com,proxy
+host,graph.windows.net,proxy
+host,login.microsoftonline.com,proxy
+host,management.azure.com,proxy
+host,management.core.windows.net,proxy
+host,portal.azure.com,proxy
+host,rest.media.azure.net,proxy

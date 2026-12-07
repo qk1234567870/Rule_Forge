@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "assuredworkloads.ca.rep.googleapis.com",
+        "assuredworkloads.eu.rep.googleapis.com",
+        "assuredworkloads.googleapis.com",
+        "assuredworkloads.mtls.googleapis.com",
+        "assuredworkloads.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

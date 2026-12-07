@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "moodle.academy",
+        "moodle.com",
+        "moodle.net",
+        "moodle.org"
+      ]
+    }
+  ]
+}

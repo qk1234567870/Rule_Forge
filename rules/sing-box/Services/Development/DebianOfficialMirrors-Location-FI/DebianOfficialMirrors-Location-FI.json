@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.web.trex.fi",
+        "ftp.fi.debian.org",
+        "mirror.5i.fi",
+        "www.nic.funet.fi"
+      ]
+    }
+  ]
+}

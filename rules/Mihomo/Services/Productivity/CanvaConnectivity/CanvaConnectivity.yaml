@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,www.canva.com"
+  - "DOMAIN-REGEX,^.+\\.canva\\-apps\\.com$"
+  - "DOMAIN-REGEX,^.+\\.canva\\.ai$"
+  - "DOMAIN-REGEX,^.+\\.canva\\.com$"
+  - "DOMAIN-REGEX,^.+\\.canva\\.link$"
+  - "DOMAIN-REGEX,^.+\\.canvacode\\.com$"

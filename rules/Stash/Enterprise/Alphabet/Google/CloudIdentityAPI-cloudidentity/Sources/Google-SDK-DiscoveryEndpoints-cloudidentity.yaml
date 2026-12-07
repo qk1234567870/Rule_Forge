@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cloudidentity.googleapis.com"
+  - "DOMAIN,cloudidentity.mtls.googleapis.com"

@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "monitoring-fips.us-east-1.amazonaws.com",
+        "monitoring-fips.us-east-2.amazonaws.com",
+        "monitoring-fips.us-east-2.api.aws",
+        "monitoring-fips.us-west-1.amazonaws.com",
+        "monitoring-fips.us-west-2.amazonaws.com",
+        "monitoring.ap-east-2.amazonaws.com",
+        "monitoring.us-east-2.amazonaws.com",
+        "monitoring.us-east-2.api.aws"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+host,thinclient.ap-south-1.amazonaws.com,proxy
+host,thinclient.ca-central-1.amazonaws.com,proxy
+host,thinclient.eu-central-1.amazonaws.com,proxy
+host,thinclient.eu-west-1.amazonaws.com,proxy
+host,thinclient.eu-west-2.amazonaws.com,proxy
+host,thinclient.us-east-1.amazonaws.com,proxy
+host,thinclient.us-west-2.amazonaws.com,proxy

@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "index.golang.org",
+        "proxy.golang.org",
+        "sum.golang.org"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  "full:attachments.office365-net.us",
+  "full:autodiscover-s.office365.us",
+  "full:manage.office365.us",
+  "full:outlook.office365.us",
+  "full:scc.office365.us",
+  "regexp:^.+\\.manage\\.office365\\.us$",
+  "regexp:^.+\\.protection\\.office365\\.us$",
+  "regexp:^.+\\.scc\\.office365\\.us$",
+  "regexp:^.+\\.usgovcloud\\-mx\\.microsoft$",
+  "regexp:^autodiscover\\.[^.]+\\.mail\\.onmicrosoft\\.com$",
+  "regexp:^autodiscover\\.[^.]+\\.mail\\.onmicrosoft\\.us$",
+  "regexp:^autodiscover\\.[^.]+\\.onmicrosoft\\.com$",
+  "regexp:^autodiscover\\.[^.]+\\.onmicrosoft\\.us$"
+]

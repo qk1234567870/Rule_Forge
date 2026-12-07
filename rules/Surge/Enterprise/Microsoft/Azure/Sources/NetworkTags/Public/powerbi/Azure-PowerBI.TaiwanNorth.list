@@ -1,0 +1,10 @@
+IP-CIDR,51.53.28.212/31,no-resolve
+IP-CIDR,51.53.30.152/30,no-resolve
+IP-CIDR,51.53.30.160/29,no-resolve
+IP-CIDR,70.157.3.16/28,no-resolve
+IP-CIDR,70.157.3.32/28,no-resolve
+IP-CIDR,70.157.11.16/28,no-resolve
+IP-CIDR,70.157.12.16/28,no-resolve
+IP-CIDR,70.157.200.128/28,no-resolve
+IP-CIDR6,2603:1040:1302:1::680/122,no-resolve
+IP-CIDR6,2603:1040:1302:1::6c0/123,no-resolve

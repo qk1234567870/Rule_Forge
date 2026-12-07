@@ -1,0 +1,11 @@
+payload:
+  - "DOMAIN,ftp.psn.ru"
+  - "DOMAIN,ftp.ru.debian.org"
+  - "DOMAIN,mirror.docker.ru"
+  - "DOMAIN,mirror.kpfu.ru"
+  - "DOMAIN,mirror.mephi.ru"
+  - "DOMAIN,mirror.neftm.ru"
+  - "DOMAIN,mirror.truenetwork.ru"
+  - "DOMAIN,mirror.yandex.ru"
+  - "DOMAIN,mirrors.powernet.com.ru"
+  - "DOMAIN,repository.su"

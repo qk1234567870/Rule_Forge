@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,sts.me-central-1.amazonaws.com"
+  - "DOMAIN,sts.me-central-1.api.aws"

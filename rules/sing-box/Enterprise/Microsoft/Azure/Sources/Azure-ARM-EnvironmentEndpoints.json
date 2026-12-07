@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "batch.chinacloudapi.cn",
+        "batch.core.usgovcloudapi.net",
+        "batch.core.windows.net",
+        "datalake.azure.net",
+        "gallery.azure.com",
+        "gallery.chinacloudapi.cn",
+        "gallery.usgovcloudapi.net",
+        "graph.chinacloudapi.cn",
+        "graph.windows.net",
+        "login.chinacloudapi.cn",
+        "login.microsoftonline.com",
+        "login.microsoftonline.us",
+        "management.azure.com",
+        "management.chinacloudapi.cn",
+        "management.core.chinacloudapi.cn",
+        "management.core.usgovcloudapi.net",
+        "management.core.windows.net",
+        "management.usgovcloudapi.net",
+        "portal.azure.cn",
+        "portal.azure.com",
+        "portal.azure.us",
+        "rest.media.azure.net",
+        "rest.media.chinacloudapi.cn",
+        "rest.media.usgovcloudapi.net"
+      ]
+    }
+  ]
+}

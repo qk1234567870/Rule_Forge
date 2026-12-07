@@ -1,0 +1,3 @@
+host,bigquerydatapolicy.googleapis.com,proxy
+host,bigquerydatapolicy.mtls.googleapis.com,proxy
+host,bigquerydatapolicy.us-central1.rep.googleapis.com,proxy

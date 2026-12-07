@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ivschat.ap-northeast-1.amazonaws.com",
+        "ivschat.ap-northeast-2.amazonaws.com",
+        "ivschat.ap-south-1.amazonaws.com",
+        "ivschat.eu-central-1.amazonaws.com",
+        "ivschat.eu-west-1.amazonaws.com",
+        "ivschat.us-east-1.amazonaws.com",
+        "ivschat.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

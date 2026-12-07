@@ -1,0 +1,11 @@
+[
+  "full:outlook.cloud.microsoft",
+  "full:outlook.office.com",
+  "full:outlook.office365.com",
+  "full:smtp.office365.com",
+  "regexp:^.+\\.mail\\.protection\\.outlook\\.com$",
+  "regexp:^.+\\.mx\\.microsoft$",
+  "regexp:^.+\\.outlook\\.com$",
+  "regexp:^.+\\.protection\\.outlook\\.com$",
+  "regexp:^autodiscover\\.[^.]+\\.onmicrosoft\\.com$"
+]

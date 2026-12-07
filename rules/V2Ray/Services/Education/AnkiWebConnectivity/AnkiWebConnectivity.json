@@ -1,0 +1,6 @@
+[
+  "full:ankiweb.net",
+  "full:sync.ankiweb.net",
+  "full:sync2.ankiweb.net",
+  "regexp:^.+\\.ankiweb\\.net$"
+]

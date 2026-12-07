@@ -1,0 +1,14 @@
+# ASN Core — China_International — 中國大陸 ASN 具有已核實國際網路業務
+# 平台中立；ASN 註冊國別不是 IP 實際地理位置。
+# 原生 ASN 必須先匹配 DNS；CIDR 已按已知 DNS 排除政策處理。
+# 網段狀態：available
+
+# ===== 中國大陸 =====
+# 營運組織：中國電信
+IP-ASN,4809
+# 營運組織：中文名稱待核實（原名：CHINA UNICOM China169 Backbone）
+IP-ASN,4837
+# 營運組織：中文名稱待核實（原名：CHINA UNICOM Industrial Internet Backbone）
+IP-ASN,9929
+# 營運組織：中文名稱待核實（原名：Chinanet）
+IP-ASN,4134

@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,domainsrdap.googleapis.com"
+  - "DOMAIN,domainsrdap.mtls.googleapis.com"

@@ -1,0 +1,9 @@
+IP-CIDR,20.111.117.248/29,no-resolve
+IP-CIDR,51.138.160.76/30,no-resolve
+IP-CIDR,52.136.184.232/30,no-resolve
+IP-CIDR,98.66.8.88/29,no-resolve
+IP-CIDR,98.66.8.160/30,no-resolve
+IP-CIDR,98.66.37.232/29,no-resolve
+IP-CIDR,98.66.38.0/30,no-resolve
+IP-CIDR6,2603:1020:905:2::760/124,no-resolve
+IP-CIDR6,2603:1020:905:b::5d0/124,no-resolve

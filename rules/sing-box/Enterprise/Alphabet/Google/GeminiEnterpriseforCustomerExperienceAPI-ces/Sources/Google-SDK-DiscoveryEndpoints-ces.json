@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ces.eu.rep.googleapis.com",
+        "ces.googleapis.com",
+        "ces.mtls.googleapis.com",
+        "ces.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,debian-mirror.puq.apoapsis.cl"
+  - "DOMAIN,ftp.cl.debian.org"
+  - "DOMAIN,mirror.hnd.cl"
+  - "DOMAIN,mirror.insacom.cl"

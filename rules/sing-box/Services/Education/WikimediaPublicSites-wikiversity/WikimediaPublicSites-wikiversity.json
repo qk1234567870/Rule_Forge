@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ar.wikiversity.org",
+        "cs.wikiversity.org",
+        "de.wikiversity.org",
+        "el.wikiversity.org",
+        "en.wikiversity.org",
+        "es.wikiversity.org",
+        "fi.wikiversity.org",
+        "fr.wikiversity.org",
+        "hi.wikiversity.org",
+        "it.wikiversity.org",
+        "ja.wikiversity.org",
+        "ko.wikiversity.org",
+        "pt.wikiversity.org",
+        "ru.wikiversity.org",
+        "sl.wikiversity.org",
+        "sv.wikiversity.org",
+        "zh.wikiversity.org"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "factchecktools.googleapis.com",
+        "factchecktools.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

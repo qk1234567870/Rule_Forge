@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "storagetransfer.googleapis.com",
+        "storagetransfer.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

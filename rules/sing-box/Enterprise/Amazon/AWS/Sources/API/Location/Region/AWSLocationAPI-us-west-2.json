@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "geofencing.geo.us-west-2.amazonaws.com",
+        "maps.geo.us-west-2.amazonaws.com",
+        "metadata.geo.us-west-2.amazonaws.com",
+        "places.geo.us-west-2.amazonaws.com",
+        "routes.geo.us-west-2.amazonaws.com",
+        "tracking.geo.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

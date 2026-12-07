@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.yz.yamagata-u.ac.jp"
+      ]
+    }
+  ]
+}

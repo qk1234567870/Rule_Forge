@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ecpayment.ecpay.com.tw",
+        "payment.ecpay.com.tw"
+      ]
+    }
+  ]
+}

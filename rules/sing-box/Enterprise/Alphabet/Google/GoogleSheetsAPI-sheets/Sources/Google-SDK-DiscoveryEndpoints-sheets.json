@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sheets.googleapis.com",
+        "sheets.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

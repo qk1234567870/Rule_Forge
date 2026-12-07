@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "g.live.com",
+        "oneclient.sfx.ms"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.dps\\.mil$",
+        "^.+\\.sharepoint\\-mil\\.us$",
+        "^.+\\.svc\\.ms$",
+        "^.+\\.wns\\.windows\\.com$"
+      ]
+    },
+    {
+      "ip_cidr": [
+        "20.34.12.0/22",
+        "2001:489a:2204:902::/63",
+        "2001:489a:2204:c00::/63"
+      ]
+    }
+  ]
+}

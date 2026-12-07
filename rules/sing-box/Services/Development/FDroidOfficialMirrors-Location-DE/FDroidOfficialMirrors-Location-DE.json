@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.agdsn.de",
+        "ftp.fau.de",
+        "ftp.gwdg.de",
+        "mirror.level66.services"
+      ]
+    }
+  ]
+}

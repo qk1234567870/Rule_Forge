@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "hypercomputecluster.googleapis.com",
+        "hypercomputecluster.mtls.googleapis.com",
+        "hypercomputecluster.us-central1.rep.googleapis.com",
+        "hypercomputecluster.us-east1.rep.googleapis.com",
+        "hypercomputecluster.us-east4.rep.googleapis.com",
+        "hypercomputecluster.us-east5.rep.googleapis.com",
+        "hypercomputecluster.us-south1.rep.googleapis.com",
+        "hypercomputecluster.us-west1.rep.googleapis.com",
+        "hypercomputecluster.us-west2.rep.googleapis.com",
+        "hypercomputecluster.us-west3.rep.googleapis.com",
+        "hypercomputecluster.us-west4.rep.googleapis.com"
+      ]
+    }
+  ]
+}

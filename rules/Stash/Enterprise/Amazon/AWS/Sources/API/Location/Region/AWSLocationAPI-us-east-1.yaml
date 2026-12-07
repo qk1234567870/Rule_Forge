@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,geofencing.geo.us-east-1.amazonaws.com"
+  - "DOMAIN,maps.geo.us-east-1.amazonaws.com"
+  - "DOMAIN,metadata.geo.us-east-1.amazonaws.com"
+  - "DOMAIN,places.geo.us-east-1.amazonaws.com"
+  - "DOMAIN,routes.geo.us-east-1.amazonaws.com"
+  - "DOMAIN,tracking.geo.us-east-1.amazonaws.com"

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "solar.googleapis.com",
+        "solar.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

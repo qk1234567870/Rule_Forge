@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN,almalinux.excellmedia.net"
+  - "DOMAIN,blr.aws.repo.almalinux.org"
+  - "DOMAIN,mirror.bharatdatacenter.com"
+  - "DOMAIN,mum.aws.repo.almalinux.org"
+  - "DOMAIN,repo.extreme-ix.org"

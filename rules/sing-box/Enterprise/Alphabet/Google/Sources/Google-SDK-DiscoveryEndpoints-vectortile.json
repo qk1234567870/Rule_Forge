@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "vectortile.googleapis.com",
+        "vectortile.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

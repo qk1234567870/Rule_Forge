@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "deo.shopeemobile.com",
+        "down-tw.img.susercontent.com",
+        "shopee.tw"
+      ]
+    }
+  ]
+}

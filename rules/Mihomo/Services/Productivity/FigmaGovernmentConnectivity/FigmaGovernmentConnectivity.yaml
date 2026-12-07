@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-REGEX,^.+\\.figma\\-gov\\.com$"
+  - "DOMAIN-REGEX,^.+\\.figma\\-gov\\.site$"
+  - "DOMAIN-REGEX,^.+\\.makeproxy\\-c\\.figma\\-gov\\.site$"

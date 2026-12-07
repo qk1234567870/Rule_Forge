@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sourcerepo.googleapis.com",
+        "sourcerepo.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

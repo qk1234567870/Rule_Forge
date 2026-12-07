@@ -1,0 +1,4 @@
+host,cdn.auth0.com,proxy
+host,docker-pinata-support.s3.amazonaws.com,proxy
+host,notify.bugsnag.com,proxy
+host,sessions.bugsnag.com,proxy

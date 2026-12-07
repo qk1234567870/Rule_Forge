@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ug-kla-as37386.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

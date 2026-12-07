@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "code.visualstudio.com",
+        "default.exp-tas.com",
+        "download.visualstudio.microsoft.com",
+        "go.microsoft.com",
+        "marketplace.visualstudio.com",
+        "raw.githubusercontent.com",
+        "rink.hockeyapp.net",
+        "update.code.visualstudio.com",
+        "vscode-sync-insiders.trafficmanager.net",
+        "vscode-sync.trafficmanager.net",
+        "vscode.dev",
+        "vscode.download.prss.microsoft.com",
+        "vsmarketplacebadges.dev"
+      ]
+    }
+  ]
+}

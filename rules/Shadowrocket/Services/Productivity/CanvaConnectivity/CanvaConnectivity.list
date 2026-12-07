@@ -1,0 +1,6 @@
+DOMAIN,www.canva.com
+DOMAIN-WILDCARD,*.canva-apps.com
+DOMAIN-WILDCARD,*.canva.ai
+DOMAIN-WILDCARD,*.canva.com
+DOMAIN-WILDCARD,*.canva.link
+DOMAIN-WILDCARD,*.canvacode.com

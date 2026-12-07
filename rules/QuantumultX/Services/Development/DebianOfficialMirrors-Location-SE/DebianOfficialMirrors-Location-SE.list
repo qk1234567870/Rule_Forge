@@ -1,0 +1,10 @@
+host,cdimage.debian.org,proxy
+host,debian.lth.se,proxy
+host,debian.mirror.su.se,proxy
+host,ftp.acc.umu.se,proxy
+host,ftp.se.debian.org,proxy
+host,ftpmirror1.infania.net,proxy
+host,mirror.braindrainlan.nu,proxy
+host,mirror.retropc.se,proxy
+host,mirror.zyner.org,proxy
+host,mirrors.glesys.net,proxy

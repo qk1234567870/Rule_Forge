@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gh-acc-as30997.anchors.atlas.ripe.net",
+        "gh-acc-as37271.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

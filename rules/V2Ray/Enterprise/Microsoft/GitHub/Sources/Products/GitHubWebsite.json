@@ -1,0 +1,7 @@
+[
+  "regexp:^.+\\.github\\.com$",
+  "regexp:^.+\\.github\\.dev$",
+  "regexp:^.+\\.github\\.io$",
+  "regexp:^.+\\.githubassets\\.com$",
+  "regexp:^.+\\.githubusercontent\\.com$"
+]

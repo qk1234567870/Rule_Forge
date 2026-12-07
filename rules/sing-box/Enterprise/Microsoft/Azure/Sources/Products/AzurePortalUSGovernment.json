@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gallery.usgovcloudapi.net",
+        "portal.azure.us"
+      ]
+    }
+  ]
+}

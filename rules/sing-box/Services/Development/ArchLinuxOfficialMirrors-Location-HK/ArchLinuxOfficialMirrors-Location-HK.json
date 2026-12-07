@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "arch-mirror.wtako.net",
+        "hk.mirrors.cicku.me",
+        "hkg.mirror.rackspace.com",
+        "mirror-hk.koddos.net",
+        "mirror.xtom.com.hk"
+      ]
+    }
+  ]
+}

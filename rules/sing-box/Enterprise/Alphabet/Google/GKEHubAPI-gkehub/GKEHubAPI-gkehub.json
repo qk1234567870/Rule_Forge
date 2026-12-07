@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gkehub.asia-south1.rep.googleapis.com",
+        "gkehub.asia-south2.rep.googleapis.com",
+        "gkehub.googleapis.com",
+        "gkehub.mtls.googleapis.com",
+        "gkehub.us-central1.rep.googleapis.com",
+        "gkehub.us-central2.rep.googleapis.com",
+        "gkehub.us-east1.rep.googleapis.com",
+        "gkehub.us-east4.rep.googleapis.com",
+        "gkehub.us-east5.rep.googleapis.com",
+        "gkehub.us-east7.rep.googleapis.com",
+        "gkehub.us-south1.rep.googleapis.com",
+        "gkehub.us-west1.rep.googleapis.com",
+        "gkehub.us-west2.rep.googleapis.com",
+        "gkehub.us-west3.rep.googleapis.com",
+        "gkehub.us-west4.rep.googleapis.com",
+        "gkehub.us-west8.rep.googleapis.com"
+      ]
+    }
+  ]
+}

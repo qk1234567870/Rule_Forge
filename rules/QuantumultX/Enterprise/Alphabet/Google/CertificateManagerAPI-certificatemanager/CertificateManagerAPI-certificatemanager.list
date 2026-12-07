@@ -1,0 +1,2 @@
+host,certificatemanager.googleapis.com,proxy
+host,certificatemanager.mtls.googleapis.com,proxy

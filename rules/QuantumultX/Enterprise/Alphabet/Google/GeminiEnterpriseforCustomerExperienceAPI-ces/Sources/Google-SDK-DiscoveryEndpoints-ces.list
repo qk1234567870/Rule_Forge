@@ -1,0 +1,4 @@
+host,ces.eu.rep.googleapis.com,proxy
+host,ces.googleapis.com,proxy
+host,ces.mtls.googleapis.com,proxy
+host,ces.us.rep.googleapis.com,proxy

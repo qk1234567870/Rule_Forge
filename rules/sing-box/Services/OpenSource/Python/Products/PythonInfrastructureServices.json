@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "bugs.python.org",
+        "docs.python.org",
+        "files.pythonhosted.org",
+        "mail.python.org",
+        "pypi.org",
+        "python.org",
+        "wiki.python.org"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+host,geofencing.geo.ap-southeast-5.amazonaws.com,proxy
+host,maps.geo.ap-southeast-5.amazonaws.com,proxy
+host,metadata.geo.ap-southeast-5.amazonaws.com,proxy
+host,places.geo.ap-southeast-5.amazonaws.com,proxy
+host,routes.geo.ap-southeast-5.amazonaws.com,proxy
+host,tracking.geo.ap-southeast-5.amazonaws.com,proxy

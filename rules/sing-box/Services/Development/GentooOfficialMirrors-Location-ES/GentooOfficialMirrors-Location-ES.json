@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "es.mirrors.cicku.me",
+        "mirror.javier.eu.org",
+        "mirror.raiolanetworks.com",
+        "repo.ifca.es"
+      ]
+    }
+  ]
+}

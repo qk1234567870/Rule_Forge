@@ -1,0 +1,16 @@
+host,gkehub.asia-south1.rep.googleapis.com,proxy
+host,gkehub.asia-south2.rep.googleapis.com,proxy
+host,gkehub.googleapis.com,proxy
+host,gkehub.mtls.googleapis.com,proxy
+host,gkehub.us-central1.rep.googleapis.com,proxy
+host,gkehub.us-central2.rep.googleapis.com,proxy
+host,gkehub.us-east1.rep.googleapis.com,proxy
+host,gkehub.us-east4.rep.googleapis.com,proxy
+host,gkehub.us-east5.rep.googleapis.com,proxy
+host,gkehub.us-east7.rep.googleapis.com,proxy
+host,gkehub.us-south1.rep.googleapis.com,proxy
+host,gkehub.us-west1.rep.googleapis.com,proxy
+host,gkehub.us-west2.rep.googleapis.com,proxy
+host,gkehub.us-west3.rep.googleapis.com,proxy
+host,gkehub.us-west4.rep.googleapis.com,proxy
+host,gkehub.us-west8.rep.googleapis.com,proxy

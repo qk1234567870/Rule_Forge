@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN-REGEX,^.+\\.github\\.com$"
+  - "DOMAIN-REGEX,^.+\\.github\\.dev$"
+  - "DOMAIN-REGEX,^.+\\.github\\.io$"
+  - "DOMAIN-REGEX,^.+\\.githubassets\\.com$"
+  - "DOMAIN-REGEX,^.+\\.githubusercontent\\.com$"

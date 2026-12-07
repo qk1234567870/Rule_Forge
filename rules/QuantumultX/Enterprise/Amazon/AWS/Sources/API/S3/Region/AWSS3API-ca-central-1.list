@@ -1,0 +1,4 @@
+host,s3-fips.ca-central-1.amazonaws.com,proxy
+host,s3-fips.dualstack.ca-central-1.amazonaws.com,proxy
+host,s3.ca-central-1.amazonaws.com,proxy
+host,s3.dualstack.ca-central-1.amazonaws.com,proxy

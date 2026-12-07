@@ -1,0 +1,10 @@
+host,documentai.asia-south1.rep.googleapis.com,proxy
+host,documentai.asia-southeast1.rep.googleapis.com,proxy
+host,documentai.australia-southeast1.rep.googleapis.com,proxy
+host,documentai.eu.rep.googleapis.com,proxy
+host,documentai.europe-west2.rep.googleapis.com,proxy
+host,documentai.europe-west3.rep.googleapis.com,proxy
+host,documentai.googleapis.com,proxy
+host,documentai.mtls.googleapis.com,proxy
+host,documentai.northamerica-northeast1.rep.googleapis.com,proxy
+host,documentai.us.rep.googleapis.com,proxy

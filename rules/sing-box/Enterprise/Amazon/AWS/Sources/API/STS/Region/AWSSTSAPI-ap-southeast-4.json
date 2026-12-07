@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sts.ap-southeast-4.amazonaws.com",
+        "sts.ap-southeast-4.api.aws"
+      ]
+    }
+  ]
+}

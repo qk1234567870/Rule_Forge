@@ -1,0 +1,8 @@
+[
+  "full:www.canva.com",
+  "regexp:^.+\\.canva\\-apps\\.com$",
+  "regexp:^.+\\.canva\\.ai$",
+  "regexp:^.+\\.canva\\.com$",
+  "regexp:^.+\\.canva\\.link$",
+  "regexp:^.+\\.canvacode\\.com$"
+]

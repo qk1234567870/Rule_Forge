@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gentoo.osuosl.org",
+        "mirror.clarkson.edu",
+        "mirror.cs.odu.edu",
+        "mirror.leaseweb.com",
+        "mirror.planetunix.net",
+        "mirror.rackspace.com",
+        "mirror.servaxnet.com",
+        "mirror.umd.edu",
+        "mirrors.kernel.org",
+        "mirrors.mit.edu",
+        "mirrors.rit.edu",
+        "us.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

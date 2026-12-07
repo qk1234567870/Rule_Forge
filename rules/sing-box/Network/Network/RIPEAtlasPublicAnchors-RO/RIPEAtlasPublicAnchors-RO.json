@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ro-buh-as211281.anchors.atlas.ripe.net",
+        "ro-buh-as41494.anchors.atlas.ripe.net",
+        "ro-buh-as48112.anchors.atlas.ripe.net",
+        "ro-buh-as52023.anchors.atlas.ripe.net",
+        "ro-buh-as57050.anchors.atlas.ripe.net",
+        "ro-clj-as56951.anchors.atlas.ripe.net",
+        "ro-dts-as44024.anchors.atlas.ripe.net",
+        "ro-ias-as60149.anchors.atlas.ripe.net",
+        "ro-tsr-as60149.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudformation-fips.us-east-1.amazonaws.com",
+        "cloudformation-fips.us-east-2.amazonaws.com",
+        "cloudformation-fips.us-west-1.amazonaws.com",
+        "cloudformation-fips.us-west-2.amazonaws.com",
+        "cloudformation.af-south-1.amazonaws.com",
+        "cloudformation.ap-east-1.amazonaws.com",
+        "cloudformation.ap-east-2.amazonaws.com",
+        "cloudformation.ap-northeast-1.amazonaws.com",
+        "cloudformation.ap-northeast-2.amazonaws.com",
+        "cloudformation.ap-northeast-3.amazonaws.com",
+        "cloudformation.ap-south-1.amazonaws.com",
+        "cloudformation.ap-south-2.amazonaws.com",
+        "cloudformation.ap-southeast-1.amazonaws.com",
+        "cloudformation.ap-southeast-2.amazonaws.com",
+        "cloudformation.ap-southeast-3.amazonaws.com",
+        "cloudformation.ap-southeast-4.amazonaws.com",
+        "cloudformation.ap-southeast-5.amazonaws.com",
+        "cloudformation.ap-southeast-6.amazonaws.com",
+        "cloudformation.ap-southeast-7.amazonaws.com",
+        "cloudformation.ca-central-1.amazonaws.com",
+        "cloudformation.ca-west-1.amazonaws.com",
+        "cloudformation.cn-north-1.amazonaws.com.cn",
+        "cloudformation.cn-northwest-1.amazonaws.com.cn",
+        "cloudformation.eu-central-1.amazonaws.com",
+        "cloudformation.eu-central-2.amazonaws.com",
+        "cloudformation.eu-north-1.amazonaws.com",
+        "cloudformation.eu-south-1.amazonaws.com",
+        "cloudformation.eu-south-2.amazonaws.com",
+        "cloudformation.eu-west-1.amazonaws.com",
+        "cloudformation.eu-west-2.amazonaws.com",
+        "cloudformation.eu-west-3.amazonaws.com",
+        "cloudformation.eusc-de-east-1.amazonaws.eu",
+        "cloudformation.il-central-1.amazonaws.com",
+        "cloudformation.me-central-1.amazonaws.com",
+        "cloudformation.me-south-1.amazonaws.com",
+        "cloudformation.mx-central-1.amazonaws.com",
+        "cloudformation.sa-east-1.amazonaws.com",
+        "cloudformation.us-east-1.amazonaws.com",
+        "cloudformation.us-east-2.amazonaws.com",
+        "cloudformation.us-gov-east-1.amazonaws.com",
+        "cloudformation.us-gov-west-1.amazonaws.com",
+        "cloudformation.us-west-1.amazonaws.com",
+        "cloudformation.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

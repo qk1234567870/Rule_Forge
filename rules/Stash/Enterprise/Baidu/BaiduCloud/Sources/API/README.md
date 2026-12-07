@@ -1,0 +1,14 @@
+# API（API 端點）
+
+[← 返回上一層](../README.md)
+
+規則數為此平台實際輸出條目；集合數為原始訂閱集合個數（不含衍生總集合），不同集合可能重疊。
+
+BaiduCloud：百度智能雲官方管理 API；僅固定主機，非所有雲端租戶網域。原始規則可能包含第三方依賴。
+
+
+| 訂閱範圍 | 產出規則數 | 訂閱檔 | 說明 |
+|---|---:|---|---|
+| BBCAPI | 7 | [BaiduCloudBBCAPI.yaml](BaiduCloudBBCAPI.yaml) | 原始來源集合；範圍依來源 |
+| BCIAPI | 5 | [BaiduCloudBCIAPI.yaml](BaiduCloudBCIAPI.yaml) | 原始來源集合；範圍依來源 |
+| CloudAssistantAPI | 5 | [BaiduCloudCloudAssistantAPI.yaml](BaiduCloudCloudAssistantAPI.yaml) | 原始來源集合；範圍依來源 |

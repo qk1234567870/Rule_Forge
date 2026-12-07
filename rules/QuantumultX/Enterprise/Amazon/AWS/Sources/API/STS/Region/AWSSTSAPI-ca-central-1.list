@@ -1,0 +1,4 @@
+host,sts-fips.ca-central-1.amazonaws.com,proxy
+host,sts-fips.ca-central-1.api.aws,proxy
+host,sts.ca-central-1.amazonaws.com,proxy
+host,sts.ca-central-1.api.aws,proxy

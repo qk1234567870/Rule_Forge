@@ -1,0 +1,15 @@
+[
+  "full:comprehendmedical-fips.ca-central-1.amazonaws.com",
+  "full:comprehendmedical-fips.us-east-1.amazonaws.com",
+  "full:comprehendmedical-fips.us-east-2.amazonaws.com",
+  "full:comprehendmedical-fips.us-gov-west-1.amazonaws.com",
+  "full:comprehendmedical-fips.us-west-2.amazonaws.com",
+  "full:comprehendmedical.ap-southeast-2.amazonaws.com",
+  "full:comprehendmedical.ca-central-1.amazonaws.com",
+  "full:comprehendmedical.eu-west-1.amazonaws.com",
+  "full:comprehendmedical.eu-west-2.amazonaws.com",
+  "full:comprehendmedical.us-east-1.amazonaws.com",
+  "full:comprehendmedical.us-east-2.amazonaws.com",
+  "full:comprehendmedical.us-gov-west-1.amazonaws.com",
+  "full:comprehendmedical.us-west-2.amazonaws.com"
+]

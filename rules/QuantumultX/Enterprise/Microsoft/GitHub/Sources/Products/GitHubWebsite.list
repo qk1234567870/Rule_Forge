@@ -1,0 +1,5 @@
+host-wildcard,*.github.com,proxy
+host-wildcard,*.github.dev,proxy
+host-wildcard,*.github.io,proxy
+host-wildcard,*.githubassets.com,proxy
+host-wildcard,*.githubusercontent.com,proxy

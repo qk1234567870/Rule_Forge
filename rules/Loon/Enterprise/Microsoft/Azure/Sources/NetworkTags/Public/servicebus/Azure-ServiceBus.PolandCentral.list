@@ -1,0 +1,9 @@
+IP-CIDR,20.215.6.0/25,no-resolve
+IP-CIDR,20.215.18.80/29,no-resolve
+IP-CIDR,20.215.18.96/28,no-resolve
+IP-CIDR,20.215.26.80/29,no-resolve
+IP-CIDR,20.215.26.96/28,no-resolve
+IP-CIDR,20.215.78.128/26,no-resolve
+IP-CIDR,20.215.154.80/29,no-resolve
+IP-CIDR,20.215.154.96/28,no-resolve
+IP-CIDR6,2603:1020:1302::780/121,no-resolve

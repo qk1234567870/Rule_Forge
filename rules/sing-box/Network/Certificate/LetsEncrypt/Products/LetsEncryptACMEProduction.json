@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "acme-v02.api.letsencrypt.org"
+      ]
+    }
+  ]
+}

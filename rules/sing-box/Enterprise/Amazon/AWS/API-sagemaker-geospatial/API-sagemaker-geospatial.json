@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sagemaker-geospatial.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

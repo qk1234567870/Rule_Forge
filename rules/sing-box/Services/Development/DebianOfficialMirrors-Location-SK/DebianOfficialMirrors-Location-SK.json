@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "deb.bbxnet.sk",
+        "ftp.antik.sk",
+        "ftp.debian.sk",
+        "ftp.sk.debian.org"
+      ]
+    }
+  ]
+}

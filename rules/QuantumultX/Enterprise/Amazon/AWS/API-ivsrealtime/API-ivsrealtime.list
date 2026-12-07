@@ -1,0 +1,7 @@
+host,ivsrealtime.ap-northeast-1.amazonaws.com,proxy
+host,ivsrealtime.ap-northeast-2.amazonaws.com,proxy
+host,ivsrealtime.ap-south-1.amazonaws.com,proxy
+host,ivsrealtime.eu-central-1.amazonaws.com,proxy
+host,ivsrealtime.eu-west-1.amazonaws.com,proxy
+host,ivsrealtime.us-east-1.amazonaws.com,proxy
+host,ivsrealtime.us-west-2.amazonaws.com,proxy

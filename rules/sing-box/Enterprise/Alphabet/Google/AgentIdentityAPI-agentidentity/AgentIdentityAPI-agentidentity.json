@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "agentidentity.googleapis.com",
+        "agentidentity.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

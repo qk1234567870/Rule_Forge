@@ -1,0 +1,3 @@
+host,databasecenter.googleapis.com,proxy
+host,databasecenter.mtls.googleapis.com,proxy
+host,databasecenter.us.rep.googleapis.com,proxy

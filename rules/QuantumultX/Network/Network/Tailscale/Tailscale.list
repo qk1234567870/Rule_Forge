@@ -1,0 +1,5 @@
+host,controlplane.tailscale.com,proxy
+host,login.tailscale.com,proxy
+host-suffix,tailscale.com,proxy
+host-suffix,tailscale.io,proxy
+host-suffix,ts.net,proxy

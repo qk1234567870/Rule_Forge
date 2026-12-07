@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.alastyr.com",
+        "mirror.cloudbt.com",
+        "mirror.verinomi.com",
+        "mirror.veritescil.com.tr",
+        "tr.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

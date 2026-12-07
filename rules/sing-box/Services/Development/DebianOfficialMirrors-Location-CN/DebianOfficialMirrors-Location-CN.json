@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.cn.debian.org",
+        "mirror.lzu.edu.cn",
+        "mirror.nju.edu.cn",
+        "mirror.nyist.edu.cn",
+        "mirrors.bfsu.edu.cn",
+        "mirrors.jlu.edu.cn",
+        "mirrors.qlu.edu.cn",
+        "mirrors.tuna.tsinghua.edu.cn",
+        "mirrors.ustc.edu.cn",
+        "mirrors.zju.edu.cn"
+      ]
+    }
+  ]
+}

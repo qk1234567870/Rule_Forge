@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.ourhome.kiwi",
+        "mirror.2degrees.nz",
+        "mirror.fsmg.org.nz",
+        "nz.arch.niranjan.co"
+      ]
+    }
+  ]
+}

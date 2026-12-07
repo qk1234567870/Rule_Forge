@@ -1,0 +1,11 @@
+[
+  "full:zdmapi.zoom.us",
+  "full:zoom.us",
+  "domain:zoom.com",
+  "domain:zoom.com.cn",
+  "domain:zoom.us",
+  "regexp:^.+\\.zoom\\.com$",
+  "regexp:^.+\\.zoom\\.us$",
+  "regexp:^.+\\.zoomapp\\.cloud$",
+  "regexp:^.+\\.zoomstatus\\.com$"
+]

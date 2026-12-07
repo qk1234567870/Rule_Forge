@@ -1,0 +1,5 @@
+[
+  "full:dashscope-intl.aliyuncs.com",
+  "full:trial.ap-southeast-1.maas.aliyuncs.com",
+  "regexp:^.+\\.ap\\-southeast\\-1\\.maas\\.aliyuncs\\.com$"
+]

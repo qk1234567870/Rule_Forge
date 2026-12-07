@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudscheduler.googleapis.com",
+        "cloudscheduler.mtls.googleapis.com",
+        "cloudscheduler.us-central1.rep.googleapis.com",
+        "cloudscheduler.us-east1.rep.googleapis.com",
+        "cloudscheduler.us-east4.rep.googleapis.com",
+        "cloudscheduler.us-south1.rep.googleapis.com",
+        "cloudscheduler.us-west1.rep.googleapis.com",
+        "cloudscheduler.us-west2.rep.googleapis.com",
+        "cloudscheduler.us-west3.rep.googleapis.com",
+        "cloudscheduler.us-west4.rep.googleapis.com"
+      ]
+    }
+  ]
+}

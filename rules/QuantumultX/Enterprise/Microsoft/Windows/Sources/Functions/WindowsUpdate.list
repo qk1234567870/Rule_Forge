@@ -1,0 +1,8 @@
+host,emdl.ws.microsoft.com,proxy
+host,tsfe.trafficshaping.dsp.mp.microsoft.com,proxy
+host-wildcard,*.delivery.mp.microsoft.com,proxy
+host-wildcard,*.dl.delivery.mp.microsoft.com,proxy
+host-wildcard,*.download.windowsupdate.com,proxy
+host-wildcard,*.prod.do.dsp.mp.microsoft.com,proxy
+host-wildcard,*.update.microsoft.com,proxy
+host-wildcard,*.windowsupdate.com,proxy

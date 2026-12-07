@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.x.ai",
+        "us.api.x.ai"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "grok.com",
+        "grok.x.com",
+        "grokbot.com",
+        "grokipedia.com",
+        "x.ai"
+      ]
+    }
+  ]
+}

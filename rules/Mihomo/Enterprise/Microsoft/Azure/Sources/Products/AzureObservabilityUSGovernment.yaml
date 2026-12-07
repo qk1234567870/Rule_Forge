@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,api.applicationinsights.us"
+  - "DOMAIN,api.loganalytics.us"
+  - "DOMAIN,dc.applicationinsights.us"

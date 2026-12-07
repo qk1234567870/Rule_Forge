@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,oslogin.googleapis.com"
+  - "DOMAIN,oslogin.mtls.googleapis.com"

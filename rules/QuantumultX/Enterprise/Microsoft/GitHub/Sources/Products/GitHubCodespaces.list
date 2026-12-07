@@ -1,0 +1,9 @@
+host-wildcard,*.api.github.com,proxy
+host-wildcard,*.azureedge.net,proxy
+host-wildcard,*.github.com,proxy
+host-wildcard,*.github.dev,proxy
+host-wildcard,*.microsoft.com,proxy
+host-wildcard,*.msecnd.net,proxy
+host-wildcard,*.visualstudio.com,proxy
+host-wildcard,*.vscode-webview.net,proxy
+host-wildcard,*.windows.net,proxy

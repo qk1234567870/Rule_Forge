@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "workspaceevents.googleapis.com",
+        "workspaceevents.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

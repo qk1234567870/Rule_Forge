@@ -1,0 +1,11 @@
+payload:
+  - "DOMAIN,trustedadvisor-fips.us-east-1.api.aws"
+  - "DOMAIN,trustedadvisor-fips.us-east-2.api.aws"
+  - "DOMAIN,trustedadvisor-fips.us-west-2.api.aws"
+  - "DOMAIN,trustedadvisor.ap-northeast-2.amazonaws.com"
+  - "DOMAIN,trustedadvisor.ap-southeast-2.amazonaws.com"
+  - "DOMAIN,trustedadvisor.eu-west-1.amazonaws.com"
+  - "DOMAIN,trustedadvisor.eusc-de-east-1.amazonaws.eu"
+  - "DOMAIN,trustedadvisor.us-east-1.amazonaws.com"
+  - "DOMAIN,trustedadvisor.us-east-2.amazonaws.com"
+  - "DOMAIN,trustedadvisor.us-west-2.amazonaws.com"

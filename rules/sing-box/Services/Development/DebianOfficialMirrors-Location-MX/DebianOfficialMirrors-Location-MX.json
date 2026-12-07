@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.vranetworks.lat",
+        "lidsol.fi-b.unam.mx"
+      ]
+    }
+  ]
+}

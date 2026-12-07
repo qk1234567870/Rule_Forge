@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "seller.flipkart.com",
+        "www.flipkart.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "policytroubleshooter.googleapis.com",
+        "policytroubleshooter.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

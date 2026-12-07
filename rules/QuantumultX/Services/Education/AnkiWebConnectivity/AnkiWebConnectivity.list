@@ -1,0 +1,4 @@
+host,ankiweb.net,proxy
+host,sync.ankiweb.net,proxy
+host,sync2.ankiweb.net,proxy
+host-wildcard,*.ankiweb.net,proxy

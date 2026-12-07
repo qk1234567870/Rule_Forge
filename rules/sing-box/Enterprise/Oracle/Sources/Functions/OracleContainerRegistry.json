@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "container-registry-sydney.oracle.com",
+        "container-registry.oracle.com"
+      ]
+    }
+  ]
+}

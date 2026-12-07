@@ -1,0 +1,7 @@
+host,migrationhub-strategy.ap-northeast-1.amazonaws.com,proxy
+host,migrationhub-strategy.ap-southeast-2.amazonaws.com,proxy
+host,migrationhub-strategy.eu-central-1.amazonaws.com,proxy
+host,migrationhub-strategy.eu-west-1.amazonaws.com,proxy
+host,migrationhub-strategy.eu-west-2.amazonaws.com,proxy
+host,migrationhub-strategy.us-east-1.amazonaws.com,proxy
+host,migrationhub-strategy.us-west-2.amazonaws.com,proxy

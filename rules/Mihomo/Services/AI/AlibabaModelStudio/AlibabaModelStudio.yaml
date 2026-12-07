@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,dashscope-intl.aliyuncs.com"
+  - "DOMAIN,trial.ap-southeast-1.maas.aliyuncs.com"
+  - "DOMAIN-REGEX,^.+\\.ap\\-southeast\\-1\\.maas\\.aliyuncs\\.com$"

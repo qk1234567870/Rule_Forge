@@ -1,0 +1,16 @@
+DOMAIN,sfu.voip.signal.org
+DOMAIN,signal.art
+DOMAIN,signal.group
+DOMAIN,signal.link
+DOMAIN,signal.me
+DOMAIN,signal.tube
+DOMAIN,turn3.voip.signal.org
+DOMAIN-SUFFIX,signal.art
+DOMAIN-SUFFIX,signal.group
+DOMAIN-SUFFIX,signal.link
+DOMAIN-SUFFIX,signal.me
+DOMAIN-SUFFIX,signal.org
+DOMAIN-SUFFIX,signal.tube
+DOMAIN-SUFFIX,signalusers.org
+DOMAIN-SUFFIX,whispersystems.org
+DOMAIN-WILDCARD,*.signal.org

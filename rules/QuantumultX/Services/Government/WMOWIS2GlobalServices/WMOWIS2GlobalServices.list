@@ -1,0 +1,7 @@
+host,gb.wis.cma.cn,proxy
+host,gdc.wis.cma.cn,proxy
+host,globalbroker.inmet.gov.br,proxy
+host,globalbroker.meteo.fr,proxy
+host,wis2-gdc.weather.gc.ca,proxy
+host,wis2.dwd.de,proxy
+host,wis2broker.globaldata.nws.noaa.gov,proxy

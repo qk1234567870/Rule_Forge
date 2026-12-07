@@ -1,0 +1,9 @@
+payload:
+  - "DOMAIN,global.health.amazonaws.com"
+  - "DOMAIN,global.health.amazonaws.com.cn"
+  - "DOMAIN,global.health.us-gov.amazonaws.com"
+  - "DOMAIN,health-fips.us-east-2.amazonaws.com"
+  - "DOMAIN,health-fips.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,health.eusc-de-east-1.amazonaws.eu"
+  - "DOMAIN,health.us-east-2.amazonaws.com"
+  - "DOMAIN,health.us-gov-west-1.amazonaws.com"

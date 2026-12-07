@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN,securitycenter.eu.rep.googleapis.com"
+  - "DOMAIN,securitycenter.googleapis.com"
+  - "DOMAIN,securitycenter.me-central2.rep.googleapis.com"
+  - "DOMAIN,securitycenter.mtls.googleapis.com"
+  - "DOMAIN,securitycenter.us.rep.googleapis.com"

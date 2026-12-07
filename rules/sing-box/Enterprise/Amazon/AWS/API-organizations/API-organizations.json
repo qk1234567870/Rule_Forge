@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "organizations-fips.us-east-1.amazonaws.com",
+        "organizations.cn-northwest-1.amazonaws.com.cn",
+        "organizations.us-east-1.amazonaws.com",
+        "organizations.us-gov-west-1.amazonaws.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "pinpoint-fips.ca-central-1.amazonaws.com",
+        "pinpoint-fips.us-east-1.amazonaws.com",
+        "pinpoint-fips.us-east-2.amazonaws.com",
+        "pinpoint-fips.us-gov-west-1.amazonaws.com",
+        "pinpoint-fips.us-west-2.amazonaws.com",
+        "pinpoint.ap-northeast-1.amazonaws.com",
+        "pinpoint.ap-northeast-2.amazonaws.com",
+        "pinpoint.ap-south-1.amazonaws.com",
+        "pinpoint.ap-southeast-1.amazonaws.com",
+        "pinpoint.ap-southeast-2.amazonaws.com",
+        "pinpoint.ca-central-1.amazonaws.com",
+        "pinpoint.eu-central-1.amazonaws.com",
+        "pinpoint.eu-west-1.amazonaws.com",
+        "pinpoint.eu-west-2.amazonaws.com",
+        "pinpoint.us-east-1.amazonaws.com",
+        "pinpoint.us-east-2.amazonaws.com",
+        "pinpoint.us-gov-west-1.amazonaws.com",
+        "pinpoint.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fr.mirrors.cicku.me",
+        "fr2.rpmfind.net",
+        "mirror.in2p3.fr",
+        "prism.viarezo.fr"
+      ]
+    }
+  ]
+}

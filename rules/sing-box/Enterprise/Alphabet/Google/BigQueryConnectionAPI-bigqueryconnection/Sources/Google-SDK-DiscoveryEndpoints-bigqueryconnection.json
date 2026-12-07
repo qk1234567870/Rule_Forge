@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "bigqueryconnection.googleapis.com",
+        "bigqueryconnection.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

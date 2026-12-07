@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "altssh.bitbucket.org",
+        "api.bitbucket.org",
+        "bitbucket.org"
+      ]
+    }
+  ]
+}

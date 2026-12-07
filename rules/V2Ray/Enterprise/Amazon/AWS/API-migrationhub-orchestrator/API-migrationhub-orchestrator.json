@@ -1,0 +1,9 @@
+[
+  "full:migrationhub-orchestrator.ap-northeast-1.amazonaws.com",
+  "full:migrationhub-orchestrator.ap-southeast-2.amazonaws.com",
+  "full:migrationhub-orchestrator.eu-central-1.amazonaws.com",
+  "full:migrationhub-orchestrator.eu-west-1.amazonaws.com",
+  "full:migrationhub-orchestrator.eu-west-2.amazonaws.com",
+  "full:migrationhub-orchestrator.us-east-1.amazonaws.com",
+  "full:migrationhub-orchestrator.us-west-2.amazonaws.com"
+]

@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,de.sentry.io"
+  - "DOMAIN,sentry.io"
+  - "DOMAIN,us.sentry.io"

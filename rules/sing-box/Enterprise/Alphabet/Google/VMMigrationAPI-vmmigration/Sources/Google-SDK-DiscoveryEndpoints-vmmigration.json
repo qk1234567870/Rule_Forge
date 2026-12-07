@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "vmmigration.googleapis.com",
+        "vmmigration.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

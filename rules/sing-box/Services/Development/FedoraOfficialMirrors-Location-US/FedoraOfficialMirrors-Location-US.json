@@ -1,0 +1,50 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "abqix.mm.fcix.net",
+        "codingflyboy.mm.fcix.net",
+        "cofractal-sea.mm.fcix.net",
+        "coresite-atl.mm.fcix.net",
+        "coresite.mm.fcix.net",
+        "dfw.mirror.rackspace.com",
+        "fdix-ind.mm.fcix.net",
+        "fedora-mirror-atl.gigsouth.com",
+        "fedora.mirror.constant.com",
+        "forksystems.mm.fcix.net",
+        "iad.mirror.rackspace.com",
+        "insect.mm.fcix.net",
+        "irltoolkit.mm.fcix.net",
+        "ix-denver.mm.fcix.net",
+        "lolhost.mm.fcix.net",
+        "mirror.cs.odu.edu",
+        "mirror.cs.princeton.edu",
+        "mirror.cs.siue.edu",
+        "mirror.fcix.net",
+        "mirror.lstn.net",
+        "mirror.servaxnet.com",
+        "mirror.shomepower.com",
+        "mirror.web-ster.com",
+        "mirrors.lug.mtu.edu",
+        "mirrors.mit.edu",
+        "mirrors.xmission.com",
+        "nnenix.mm.fcix.net",
+        "nocix.mm.fcix.net",
+        "nullroute.mm.fcix.net",
+        "ohioix.mm.fcix.net",
+        "ord.mirror.rackspace.com",
+        "paducahix.mm.fcix.net",
+        "pubmirror1.math.uh.edu",
+        "pubmirror2.math.uh.edu",
+        "ryamer.mm.fcix.net",
+        "sjc.mirror.rackspace.com",
+        "solidrock.mm.fcix.net",
+        "southfront.mm.fcix.net",
+        "us.mirrors.cicku.me",
+        "veronanetworks.mm.fcix.net",
+        "volico.mm.fcix.net"
+      ]
+    }
+  ]
+}

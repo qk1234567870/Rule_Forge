@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fedora.ipacct.com",
+        "mirror.telepoint.bg",
+        "mirrors.neterra.net",
+        "mirrors.netix.net"
+      ]
+    }
+  ]
+}

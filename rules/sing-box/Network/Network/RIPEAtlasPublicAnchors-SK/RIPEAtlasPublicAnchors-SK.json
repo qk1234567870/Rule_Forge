@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sk-bby-as49798-client.anchors.atlas.ripe.net",
+        "sk-bts-as31117.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

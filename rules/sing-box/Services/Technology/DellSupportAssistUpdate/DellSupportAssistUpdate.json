@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dellupdater.dell.com",
+        "dl.dell.com",
+        "downloads.dell.com",
+        "saupdates.dell.com"
+      ]
+    }
+  ]
+}

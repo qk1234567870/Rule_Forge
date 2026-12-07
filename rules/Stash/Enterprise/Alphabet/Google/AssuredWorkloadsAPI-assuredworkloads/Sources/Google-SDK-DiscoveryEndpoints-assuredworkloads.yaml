@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN,assuredworkloads.ca.rep.googleapis.com"
+  - "DOMAIN,assuredworkloads.eu.rep.googleapis.com"
+  - "DOMAIN,assuredworkloads.googleapis.com"
+  - "DOMAIN,assuredworkloads.mtls.googleapis.com"
+  - "DOMAIN,assuredworkloads.us.rep.googleapis.com"

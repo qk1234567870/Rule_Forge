@@ -1,0 +1,8 @@
+[
+  "full:edge.sagemaker.ap-northeast-1.amazonaws.com",
+  "full:edge.sagemaker.eu-central-1.amazonaws.com",
+  "full:edge.sagemaker.eu-west-1.amazonaws.com",
+  "full:edge.sagemaker.us-east-1.amazonaws.com",
+  "full:edge.sagemaker.us-east-2.amazonaws.com",
+  "full:edge.sagemaker.us-west-2.amazonaws.com"
+]

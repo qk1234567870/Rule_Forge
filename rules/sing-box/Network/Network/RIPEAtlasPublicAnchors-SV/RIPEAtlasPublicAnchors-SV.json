@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sv-sal-as12127.anchors.atlas.ripe.net",
+        "sv-sal-as26617.anchors.atlas.ripe.net",
+        "sv-smg-as264635.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

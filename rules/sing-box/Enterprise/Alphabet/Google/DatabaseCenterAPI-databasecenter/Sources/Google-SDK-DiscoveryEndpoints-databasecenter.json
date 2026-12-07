@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "databasecenter.googleapis.com",
+        "databasecenter.mtls.googleapis.com",
+        "databasecenter.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

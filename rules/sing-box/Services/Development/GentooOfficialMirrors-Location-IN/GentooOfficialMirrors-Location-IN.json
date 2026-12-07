@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ariel.in.ext.planetunix.net",
+        "gentoo.mirrors.ovh.net",
+        "in.mirrors.cicku.me",
+        "mirrors.nxtgen.com"
+      ]
+    }
+  ]
+}

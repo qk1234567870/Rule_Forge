@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "oracledatabase.asia-northeast2.rep.googleapis.com",
+        "oracledatabase.asia-south1.rep.googleapis.com",
+        "oracledatabase.asia-south2.rep.googleapis.com",
+        "oracledatabase.australia-southeast2.rep.googleapis.com",
+        "oracledatabase.europe-west8.rep.googleapis.com",
+        "oracledatabase.googleapis.com",
+        "oracledatabase.mtls.googleapis.com",
+        "oracledatabase.northamerica-northeast2.rep.googleapis.com"
+      ]
+    }
+  ]
+}

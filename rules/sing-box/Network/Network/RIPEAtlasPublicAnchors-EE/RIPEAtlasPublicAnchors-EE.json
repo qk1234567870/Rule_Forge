@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ee-tll-as204671.anchors.atlas.ripe.net",
+        "ee-tll-as51349.anchors.atlas.ripe.net",
+        "ee-tll-as8240-client.anchors.atlas.ripe.net",
+        "ee-tll-as8728.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

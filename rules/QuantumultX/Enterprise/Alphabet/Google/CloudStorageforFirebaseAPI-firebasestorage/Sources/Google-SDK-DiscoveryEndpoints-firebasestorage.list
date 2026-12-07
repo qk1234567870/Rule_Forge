@@ -1,0 +1,2 @@
+host,firebasestorage.googleapis.com,proxy
+host,firebasestorage.mtls.googleapis.com,proxy

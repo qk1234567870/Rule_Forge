@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mybusinessaccountmanagement.googleapis.com",
+        "mybusinessaccountmanagement.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-REGEX,^.+\\.dl\\.delivery\\.mp\\.microsoft\\.com$"
+  - "DOMAIN-REGEX,^.+\\.do\\.dsp\\.mp\\.microsoft\\.com$"
+  - "DOMAIN-REGEX,^.+\\.windowsupdate\\.com$"

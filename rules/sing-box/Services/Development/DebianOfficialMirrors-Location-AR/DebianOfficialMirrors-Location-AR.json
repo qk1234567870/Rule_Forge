@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.xfree.com.ar",
+        "mirror.sitsa.com.ar"
+      ]
+    }
+  ]
+}

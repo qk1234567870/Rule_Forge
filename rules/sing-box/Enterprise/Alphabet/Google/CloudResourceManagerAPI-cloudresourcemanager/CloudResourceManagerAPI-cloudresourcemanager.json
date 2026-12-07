@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudresourcemanager.googleapis.com",
+        "cloudresourcemanager.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

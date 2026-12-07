@@ -1,0 +1,9 @@
+host,zdmapi.zoom.us,proxy
+host,zoom.us,proxy
+host-suffix,zoom.com,proxy
+host-suffix,zoom.com.cn,proxy
+host-suffix,zoom.us,proxy
+host-wildcard,*.zoom.com,proxy
+host-wildcard,*.zoom.us,proxy
+host-wildcard,*.zoomapp.cloud,proxy
+host-wildcard,*.zoomstatus.com,proxy

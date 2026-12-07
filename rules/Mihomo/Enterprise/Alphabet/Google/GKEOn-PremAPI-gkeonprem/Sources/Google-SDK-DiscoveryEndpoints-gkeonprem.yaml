@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,gkeonprem.googleapis.com"
+  - "DOMAIN,gkeonprem.mtls.googleapis.com"

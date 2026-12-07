@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "readerrevenuesubscriptionlinking.googleapis.com",
+        "readerrevenuesubscriptionlinking.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

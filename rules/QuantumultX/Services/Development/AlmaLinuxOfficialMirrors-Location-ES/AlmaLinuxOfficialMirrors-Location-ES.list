@@ -1,0 +1,6 @@
+host,almalinux.elhacker.net,proxy
+host,ftp.cixug.es,proxy
+host,ftp.csuc.cat,proxy
+host,mirror.raiolanetworks.com,proxy
+host,mirrors.ft.uam.es,proxy
+host,repo.ifca.es,proxy

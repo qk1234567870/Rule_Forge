@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "th-bkk-as59238.anchors.atlas.ripe.net",
+        "th-bkk-as63528.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+host,admin.onedrive.us,proxy
+host,g.live.com,proxy
+host,oneclient.sfx.ms,proxy
+host-wildcard,*.sharepoint.us,proxy
+host-wildcard,*.svc.ms,proxy
+host-wildcard,*.wns.windows.com,proxy
+ip-cidr,20.34.8.0/22,proxy
+ip6-cidr,2001:489a:2204:800::/63,proxy
+ip6-cidr,2001:489a:2204:900::/63,proxy

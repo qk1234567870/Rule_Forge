@@ -1,0 +1,4 @@
+DOMAIN,sts-fips.us-east-1.amazonaws.com
+DOMAIN,sts-fips.us-east-1.api.aws
+DOMAIN,sts.us-east-1.amazonaws.com
+DOMAIN,sts.us-east-1.api.aws

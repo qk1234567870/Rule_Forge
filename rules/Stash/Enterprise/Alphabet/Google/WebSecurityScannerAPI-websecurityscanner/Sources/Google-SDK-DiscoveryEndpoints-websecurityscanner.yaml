@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,websecurityscanner.googleapis.com"
+  - "DOMAIN,websecurityscanner.mtls.googleapis.com"

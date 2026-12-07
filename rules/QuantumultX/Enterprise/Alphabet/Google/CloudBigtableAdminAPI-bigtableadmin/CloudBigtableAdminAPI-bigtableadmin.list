@@ -1,0 +1,2 @@
+host,bigtableadmin.googleapis.com,proxy
+host,bigtableadmin.mtls.googleapis.com,proxy

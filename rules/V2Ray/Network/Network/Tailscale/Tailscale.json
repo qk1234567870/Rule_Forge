@@ -1,0 +1,7 @@
+[
+  "full:controlplane.tailscale.com",
+  "full:login.tailscale.com",
+  "domain:tailscale.com",
+  "domain:tailscale.io",
+  "domain:ts.net"
+]

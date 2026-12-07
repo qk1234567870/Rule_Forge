@@ -1,0 +1,2 @@
+host,tasks.googleapis.com,proxy
+host,tasks.mtls.googleapis.com,proxy

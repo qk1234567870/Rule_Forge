@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "config-fips.us-east-1.amazonaws.com",
+        "config-fips.us-east-2.amazonaws.com",
+        "config-fips.us-west-1.amazonaws.com",
+        "config-fips.us-west-2.amazonaws.com",
+        "config.af-south-1.amazonaws.com",
+        "config.ap-east-1.amazonaws.com",
+        "config.ap-east-2.amazonaws.com",
+        "config.ap-northeast-1.amazonaws.com",
+        "config.ap-northeast-2.amazonaws.com",
+        "config.ap-northeast-3.amazonaws.com",
+        "config.ap-south-1.amazonaws.com",
+        "config.ap-south-2.amazonaws.com",
+        "config.ap-southeast-1.amazonaws.com",
+        "config.ap-southeast-2.amazonaws.com",
+        "config.ap-southeast-3.amazonaws.com",
+        "config.ap-southeast-4.amazonaws.com",
+        "config.ap-southeast-5.amazonaws.com",
+        "config.ap-southeast-6.amazonaws.com",
+        "config.ap-southeast-7.amazonaws.com",
+        "config.ca-central-1.amazonaws.com",
+        "config.ca-west-1.amazonaws.com",
+        "config.cn-north-1.amazonaws.com.cn",
+        "config.cn-northwest-1.amazonaws.com.cn",
+        "config.eu-central-1.amazonaws.com",
+        "config.eu-central-2.amazonaws.com",
+        "config.eu-north-1.amazonaws.com",
+        "config.eu-south-1.amazonaws.com",
+        "config.eu-south-2.amazonaws.com",
+        "config.eu-west-1.amazonaws.com",
+        "config.eu-west-2.amazonaws.com",
+        "config.eu-west-3.amazonaws.com",
+        "config.eusc-de-east-1.amazonaws.eu",
+        "config.il-central-1.amazonaws.com",
+        "config.me-central-1.amazonaws.com",
+        "config.me-south-1.amazonaws.com",
+        "config.mx-central-1.amazonaws.com",
+        "config.sa-east-1.amazonaws.com",
+        "config.us-east-1.amazonaws.com",
+        "config.us-east-2.amazonaws.com",
+        "config.us-gov-east-1.amazonaws.com",
+        "config.us-gov-west-1.amazonaws.com",
+        "config.us-west-1.amazonaws.com",
+        "config.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

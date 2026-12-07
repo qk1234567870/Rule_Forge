@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "identitytoolkit.googleapis.com",
+        "identitytoolkit.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.lagoon.nc",
+        "debian.nautile.nc",
+        "ftp.nc.debian.org"
+      ]
+    }
+  ]
+}

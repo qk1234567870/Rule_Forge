@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,sts.ap-east-2.amazonaws.com"
+  - "DOMAIN,sts.ap-east-2.api.aws"

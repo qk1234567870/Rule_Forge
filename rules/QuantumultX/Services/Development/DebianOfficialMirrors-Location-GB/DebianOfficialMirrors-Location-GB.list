@@ -1,0 +1,17 @@
+host,archive.debian.org,proxy
+host,debian-iso.mirror.anlx.net,proxy
+host,debian.mirror.uk.sargasso.net,proxy
+host,free.hands.com,proxy
+host,ftp.ticklers.org,proxy
+host,ftp.uk.debian.org,proxy
+host,mirror.cov.ukservers.com,proxy
+host,mirror.lchost.net,proxy
+host,mirror.mythic-beasts.com,proxy
+host,mirror.ox.ac.uk,proxy
+host,mirror.positive-internet.com,proxy
+host,mirror.uk.hyehost.net,proxy
+host,mirror.vinehost.net,proxy
+host,mirrors.coreix.net,proxy
+host,mirrorservice.org,proxy
+host,uk.mirrors.clouvider.net,proxy
+host,ukdebian.mirror.anlx.net,proxy

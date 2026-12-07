@@ -1,0 +1,11 @@
+[
+  "regexp:^.+\\.api\\.github\\.com$",
+  "regexp:^.+\\.azureedge\\.net$",
+  "regexp:^.+\\.github\\.com$",
+  "regexp:^.+\\.github\\.dev$",
+  "regexp:^.+\\.microsoft\\.com$",
+  "regexp:^.+\\.msecnd\\.net$",
+  "regexp:^.+\\.visualstudio\\.com$",
+  "regexp:^.+\\.vscode\\-webview\\.net$",
+  "regexp:^.+\\.windows\\.net$"
+]

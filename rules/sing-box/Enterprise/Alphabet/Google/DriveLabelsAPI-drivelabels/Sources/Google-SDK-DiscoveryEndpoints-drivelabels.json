@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "drivelabels.googleapis.com",
+        "drivelabels.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

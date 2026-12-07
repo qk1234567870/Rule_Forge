@@ -1,0 +1,6 @@
+host,geofencing.geo.ca-central-1.amazonaws.com,proxy
+host,maps.geo.ca-central-1.amazonaws.com,proxy
+host,metadata.geo.ca-central-1.amazonaws.com,proxy
+host,places.geo.ca-central-1.amazonaws.com,proxy
+host,routes.geo.ca-central-1.amazonaws.com,proxy
+host,tracking.geo.ca-central-1.amazonaws.com,proxy

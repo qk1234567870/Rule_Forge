@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ws-feed-public.sandbox.exchange.coinbase.com"
+      ]
+    }
+  ]
+}

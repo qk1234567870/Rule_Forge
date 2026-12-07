@@ -1,0 +1,4 @@
+[
+  "full:teams.microsoftonline.cn",
+  "regexp:^.+\\.teams\\.microsoftonline\\.cn$"
+]

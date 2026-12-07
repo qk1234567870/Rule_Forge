@@ -1,0 +1,13 @@
+host,a.trellocdn.com,proxy
+host,trello-attachments.s3.amazonaws.com,proxy
+host,trello-avatars.s3.amazonaws.com,proxy
+host,trello-backgrounds.s3.amazonaws.com,proxy
+host,trello-emoji.s3.amazonaws.com,proxy
+host,trello-logos.s3.amazonaws.com,proxy
+host,trello-stickers.s3.amazonaws.com,proxy
+host-suffix,trello.com,proxy
+host-suffix,trellocdn.com,proxy
+host-wildcard,*.butlerfortrello.com,proxy
+host-wildcard,*.trello.com,proxy
+host-wildcard,*.trello.services,proxy
+host-wildcard,*.trellostatus.com,proxy

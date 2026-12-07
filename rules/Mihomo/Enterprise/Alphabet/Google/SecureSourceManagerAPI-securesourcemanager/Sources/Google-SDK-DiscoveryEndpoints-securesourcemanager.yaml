@@ -1,0 +1,12 @@
+payload:
+  - "DOMAIN,securesourcemanager.asia-east1.rep.googleapis.com"
+  - "DOMAIN,securesourcemanager.asia-northeast1.rep.googleapis.com"
+  - "DOMAIN,securesourcemanager.asia-northeast3.rep.googleapis.com"
+  - "DOMAIN,securesourcemanager.australia-southeast1.rep.googleapis.com"
+  - "DOMAIN,securesourcemanager.europe-west4.rep.googleapis.com"
+  - "DOMAIN,securesourcemanager.googleapis.com"
+  - "DOMAIN,securesourcemanager.me-central2.rep.googleapis.com"
+  - "DOMAIN,securesourcemanager.me-west1.rep.googleapis.com"
+  - "DOMAIN,securesourcemanager.mtls.googleapis.com"
+  - "DOMAIN,securesourcemanager.northamerica-northeast1.rep.googleapis.com"
+  - "DOMAIN,securesourcemanager.us-central1.rep.googleapis.com"

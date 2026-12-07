@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudkms.ca.rep.googleapis.com",
+        "cloudkms.europe-west3.rep.googleapis.com",
+        "cloudkms.europe-west6.rep.googleapis.com",
+        "cloudkms.europe-west8.rep.googleapis.com",
+        "cloudkms.europe-west9.rep.googleapis.com",
+        "cloudkms.googleapis.com",
+        "cloudkms.in.rep.googleapis.com",
+        "cloudkms.me-central2.rep.googleapis.com",
+        "cloudkms.mtls.googleapis.com",
+        "cloudkms.northamerica-northeast1.rep.googleapis.com",
+        "cloudkms.northamerica-northeast2.rep.googleapis.com",
+        "cloudkms.us-central1.rep.googleapis.com",
+        "cloudkms.us-central2.rep.googleapis.com",
+        "cloudkms.us-east1.rep.googleapis.com",
+        "cloudkms.us-east4.rep.googleapis.com",
+        "cloudkms.us-east5.rep.googleapis.com",
+        "cloudkms.us-east7.rep.googleapis.com",
+        "cloudkms.us-south1.rep.googleapis.com",
+        "cloudkms.us-west1.rep.googleapis.com",
+        "cloudkms.us-west2.rep.googleapis.com",
+        "cloudkms.us-west3.rep.googleapis.com",
+        "cloudkms.us-west4.rep.googleapis.com",
+        "cloudkms.us-west8.rep.googleapis.com",
+        "cloudkms.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

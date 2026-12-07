@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,auth.docker.io"
+  - "DOMAIN,registry-1.docker.io"

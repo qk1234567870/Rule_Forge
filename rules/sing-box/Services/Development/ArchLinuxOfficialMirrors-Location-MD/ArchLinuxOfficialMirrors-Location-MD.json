@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "md.arch.niranjan.co",
+        "mirror.hosthink.net",
+        "mirror.ihost.md",
+        "mirror.mangohost.net"
+      ]
+    }
+  ]
+}

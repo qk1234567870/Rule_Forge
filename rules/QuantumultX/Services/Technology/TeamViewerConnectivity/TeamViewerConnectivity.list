@@ -1,0 +1,3 @@
+host,configdl.teamviewer.com,proxy
+host,webapi.teamviewer.com,proxy
+host-wildcard,*.teamviewer.com,proxy

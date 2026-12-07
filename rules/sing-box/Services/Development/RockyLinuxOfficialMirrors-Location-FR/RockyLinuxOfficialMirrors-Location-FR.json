@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fr.mirrors.cicku.me",
+        "rocky-linux-europe-west9.production.gcp.mirrors.ctrliq.cloud",
+        "rocky.reloumirrors.net",
+        "rockylinux.mirrors.ovh.net"
+      ]
+    }
+  ]
+}

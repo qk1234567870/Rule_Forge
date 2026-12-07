@@ -1,0 +1,6 @@
+host,networkmanager-fips.us-west-2.amazonaws.com,proxy
+host,networkmanager-fips.us-west-2.api.aws,proxy
+host,networkmanager.us-gov-west-1.amazonaws.com,proxy
+host,networkmanager.us-gov-west-1.api.aws,proxy
+host,networkmanager.us-west-2.amazonaws.com,proxy
+host,networkmanager.us-west-2.api.aws,proxy

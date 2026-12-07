@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "androidpublisher.googleapis.com",
+        "androidpublisher.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "device.autopatch.microsoft.com",
+        "devicelistenerprod.microsoft.com",
+        "devicelistenprod.eudb.microsoft.com",
+        "emdl.ws.microsoft.com",
+        "mmdcustomer.microsoft.com",
+        "mmdls.microsoft.com",
+        "services.autopatch.microsoft.com",
+        "time.windows.com",
+        "tsfe.trafficshaping.dsp.mp.microsoft.com",
+        "v10.events.data.microsoft.com",
+        "watson.telemetry.microsoft.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.delivery\\.mp\\.microsoft\\.com$",
+        "^.+\\.dl\\.delivery\\.mp\\.microsoft\\.com$",
+        "^.+\\.do\\.dsp\\.mp\\.microsoft\\.com$",
+        "^.+\\.download\\.windowsupdate\\.com$",
+        "^.+\\.prod\\.do\\.dsp\\.mp\\.microsoft\\.com$",
+        "^.+\\.update\\.microsoft\\.com$",
+        "^.+\\.windowsupdate\\.com$"
+      ]
+    }
+  ]
+}

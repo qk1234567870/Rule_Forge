@@ -1,0 +1,4 @@
+host,fr.mirrors.cicku.me,proxy
+host,rocky-linux-europe-west9.production.gcp.mirrors.ctrliq.cloud,proxy
+host,rocky.reloumirrors.net,proxy
+host,rockylinux.mirrors.ovh.net,proxy

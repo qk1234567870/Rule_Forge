@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,threatintelligence.googleapis.com"
+  - "DOMAIN,threatintelligence.mtls.googleapis.com"
+  - "DOMAIN,threatintelligence.us-central1.rep.googleapis.com"

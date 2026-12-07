@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "chat.googleapis.com",
+        "chat.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

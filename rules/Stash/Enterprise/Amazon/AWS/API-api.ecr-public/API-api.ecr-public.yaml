@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,api.ecr-public.us-east-1.amazonaws.com"
+  - "DOMAIN,api.ecr-public.us-west-2.amazonaws.com"
+  - "DOMAIN,ecr-public.us-east-1.api.aws"

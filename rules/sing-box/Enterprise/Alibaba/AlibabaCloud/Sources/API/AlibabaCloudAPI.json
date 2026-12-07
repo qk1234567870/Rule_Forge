@@ -1,0 +1,49 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ecs.aliyuncs.com",
+        "ecs.ap-northeast-1.aliyuncs.com",
+        "ecs.ap-northeast-2.aliyuncs.com",
+        "ecs.ap-southeast-1.aliyuncs.com",
+        "ecs.ap-southeast-3.aliyuncs.com",
+        "ecs.ap-southeast-5.aliyuncs.com",
+        "ecs.ap-southeast-6.aliyuncs.com",
+        "ecs.ap-southeast-7.aliyuncs.com",
+        "ecs.ap-southeast-8.aliyuncs.com",
+        "ecs.cn-beijing-finance-1.aliyuncs.com",
+        "ecs.cn-beijing.aliyuncs.com",
+        "ecs.cn-chengdu.aliyuncs.com",
+        "ecs.cn-guangzhou.aliyuncs.com",
+        "ecs.cn-hangzhou.aliyuncs.com",
+        "ecs.cn-heyuan-acdr-1.aliyuncs.com",
+        "ecs.cn-heyuan.aliyuncs.com",
+        "ecs.cn-hongkong.aliyuncs.com",
+        "ecs.cn-huhehaote.aliyuncs.com",
+        "ecs.cn-qingdao.aliyuncs.com",
+        "ecs.cn-shanghai-finance-1.aliyuncs.com",
+        "ecs.cn-shanghai.aliyuncs.com",
+        "ecs.cn-shenzhen-finance-1.aliyuncs.com",
+        "ecs.cn-shenzhen.aliyuncs.com",
+        "ecs.cn-wuhan-lr.aliyuncs.com",
+        "ecs.cn-wulanchabu-gic-1.aliyuncs.com",
+        "ecs.cn-wulanchabu.aliyuncs.com",
+        "ecs.cn-zhangjiakou.aliyuncs.com",
+        "ecs.cn-zhengzhou-jva.aliyuncs.com",
+        "ecs.cn-zhongwei.aliyuncs.com",
+        "ecs.eu-central-1.aliyuncs.com",
+        "ecs.eu-west-1.aliyuncs.com",
+        "ecs.eu-west-2.aliyuncs.com",
+        "ecs.eu-west-3.aliyuncs.com",
+        "ecs.me-central-1.aliyuncs.com",
+        "ecs.me-east-1.aliyuncs.com",
+        "ecs.na-south-1.aliyuncs.com",
+        "ecs.sa-east-1.aliyuncs.com",
+        "ecs.us-east-1.aliyuncs.com",
+        "ecs.us-southeast-1.aliyuncs.com",
+        "ecs.us-west-1.aliyuncs.com"
+      ]
+    }
+  ]
+}

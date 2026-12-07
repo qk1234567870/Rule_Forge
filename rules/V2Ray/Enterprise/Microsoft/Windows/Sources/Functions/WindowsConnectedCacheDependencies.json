@@ -1,0 +1,5 @@
+[
+  "regexp:^.+\\.dl\\.delivery\\.mp\\.microsoft\\.com$",
+  "regexp:^.+\\.do\\.dsp\\.mp\\.microsoft\\.com$",
+  "regexp:^.+\\.windowsupdate\\.com$"
+]

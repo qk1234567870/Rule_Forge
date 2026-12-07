@@ -1,0 +1,2 @@
+host,firebasedatabase.googleapis.com,proxy
+host,firebasedatabase.mtls.googleapis.com,proxy

@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "files.ngc.nvidia.com",
+        "xfiles.ngc.nvidia.com",
+        "xlfiles.ngc.nvidia.com"
+      ]
+    }
+  ]
+}

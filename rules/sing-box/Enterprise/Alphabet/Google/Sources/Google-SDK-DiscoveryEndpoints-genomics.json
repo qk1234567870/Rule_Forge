@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "genomics.googleapis.com",
+        "genomics.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

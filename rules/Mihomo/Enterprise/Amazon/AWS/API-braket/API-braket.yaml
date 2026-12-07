@@ -1,0 +1,11 @@
+payload:
+  - "DOMAIN,braket.eu-north-1.amazonaws.com"
+  - "DOMAIN,braket.eu-north-1.api.aws"
+  - "DOMAIN,braket.eu-west-2.amazonaws.com"
+  - "DOMAIN,braket.eu-west-2.api.aws"
+  - "DOMAIN,braket.us-east-1.amazonaws.com"
+  - "DOMAIN,braket.us-east-1.api.aws"
+  - "DOMAIN,braket.us-west-1.amazonaws.com"
+  - "DOMAIN,braket.us-west-1.api.aws"
+  - "DOMAIN,braket.us-west-2.amazonaws.com"
+  - "DOMAIN,braket.us-west-2.api.aws"

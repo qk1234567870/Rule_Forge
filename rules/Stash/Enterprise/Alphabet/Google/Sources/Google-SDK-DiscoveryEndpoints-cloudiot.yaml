@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cloudiot.googleapis.com"
+  - "DOMAIN,cloudiot.mtls.googleapis.com"

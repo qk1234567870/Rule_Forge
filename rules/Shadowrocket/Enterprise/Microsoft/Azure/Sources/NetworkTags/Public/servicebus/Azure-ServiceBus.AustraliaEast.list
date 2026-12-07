@@ -1,0 +1,15 @@
+IP-CIDR,4.237.170.192/26,no-resolve
+IP-CIDR,4.237.171.0/24,no-resolve
+IP-CIDR,4.237.172.0/25,no-resolve
+IP-CIDR,13.70.72.16/29,no-resolve
+IP-CIDR,13.70.114.0/26,no-resolve
+IP-CIDR,20.70.216.128/25,no-resolve
+IP-CIDR,40.79.162.16/29,no-resolve
+IP-CIDR,40.79.166.128/26,no-resolve
+IP-CIDR,40.79.170.16/29,no-resolve
+IP-CIDR,40.79.173.64/26,no-resolve
+IP-CIDR6,2603:1010:6::700/120,no-resolve
+IP-CIDR6,2603:1010:6:1::220/123,no-resolve
+IP-CIDR6,2603:1010:6:402::170/125,no-resolve
+IP-CIDR6,2603:1010:6:802::150/125,no-resolve
+IP-CIDR6,2603:1010:6:c02::150/125,no-resolve

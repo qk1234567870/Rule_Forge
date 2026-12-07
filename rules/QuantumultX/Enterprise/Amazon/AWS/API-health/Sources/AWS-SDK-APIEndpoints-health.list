@@ -1,0 +1,8 @@
+host,global.health.amazonaws.com,proxy
+host,global.health.amazonaws.com.cn,proxy
+host,global.health.us-gov.amazonaws.com,proxy
+host,health-fips.us-east-2.amazonaws.com,proxy
+host,health-fips.us-gov-west-1.amazonaws.com,proxy
+host,health.eusc-de-east-1.amazonaws.eu,proxy
+host,health.us-east-2.amazonaws.com,proxy
+host,health.us-gov-west-1.amazonaws.com,proxy

@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.perplexity.ai",
+        "ppl-ai-file-upload.s3.amazonaws.com",
+        "pplx-res.cloudinary.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "perplexity.ai",
+        "perplexity.com",
+        "pplx.ai"
+      ]
+    }
+  ]
+}

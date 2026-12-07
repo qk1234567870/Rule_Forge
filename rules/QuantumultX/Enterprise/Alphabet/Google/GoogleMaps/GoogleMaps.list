@@ -1,0 +1,15 @@
+host,keyhole-pa.googleapis.com,proxy
+host,khm.google.com,proxy
+host,khm.googleapis.com,proxy
+host,khm0.google.com,proxy
+host,khm0.googleapis.com,proxy
+host,khm1.google.com,proxy
+host,khm1.googleapis.com,proxy
+host,khmdb0.google.com,proxy
+host,khmdb0.googleapis.com,proxy
+host,khmdb1.google.com,proxy
+host,khmdb1.googleapis.com,proxy
+host,maps.googleapis.com,proxy
+host,maps.gstatic.com,proxy
+host,maps.l.google.com,proxy
+host,mapsresources-pa.googleapis.com,proxy

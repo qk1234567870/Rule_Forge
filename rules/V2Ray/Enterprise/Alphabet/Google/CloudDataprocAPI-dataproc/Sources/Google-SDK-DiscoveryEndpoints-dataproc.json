@@ -1,0 +1,23 @@
+[
+  "full:dataproc.asia-south1.rep.googleapis.com",
+  "full:dataproc.asia-south2.rep.googleapis.com",
+  "full:dataproc.europe-west3.rep.googleapis.com",
+  "full:dataproc.europe-west6.rep.googleapis.com",
+  "full:dataproc.europe-west8.rep.googleapis.com",
+  "full:dataproc.europe-west9.rep.googleapis.com",
+  "full:dataproc.googleapis.com",
+  "full:dataproc.me-central2.rep.googleapis.com",
+  "full:dataproc.mtls.googleapis.com",
+  "full:dataproc.us-central1.rep.googleapis.com",
+  "full:dataproc.us-central2.rep.googleapis.com",
+  "full:dataproc.us-east1.rep.googleapis.com",
+  "full:dataproc.us-east4.rep.googleapis.com",
+  "full:dataproc.us-east5.rep.googleapis.com",
+  "full:dataproc.us-east7.rep.googleapis.com",
+  "full:dataproc.us-south1.rep.googleapis.com",
+  "full:dataproc.us-west1.rep.googleapis.com",
+  "full:dataproc.us-west2.rep.googleapis.com",
+  "full:dataproc.us-west3.rep.googleapis.com",
+  "full:dataproc.us-west4.rep.googleapis.com",
+  "full:dataproc.us-west8.rep.googleapis.com"
+]

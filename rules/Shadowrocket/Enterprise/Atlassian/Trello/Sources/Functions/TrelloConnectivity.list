@@ -1,0 +1,5 @@
+DOMAIN,a.trellocdn.com
+DOMAIN-WILDCARD,*.butlerfortrello.com
+DOMAIN-WILDCARD,*.trello.com
+DOMAIN-WILDCARD,*.trello.services
+DOMAIN-WILDCARD,*.trellostatus.com

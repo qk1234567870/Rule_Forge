@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "essentialcontacts.googleapis.com",
+        "essentialcontacts.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "bigtableadmin.googleapis.com",
+        "bigtableadmin.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

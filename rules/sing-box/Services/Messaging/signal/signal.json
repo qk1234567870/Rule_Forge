@@ -1,0 +1,33 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sfu.voip.signal.org",
+        "signal.art",
+        "signal.group",
+        "signal.link",
+        "signal.me",
+        "signal.tube",
+        "turn3.voip.signal.org"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "signal.art",
+        "signal.group",
+        "signal.link",
+        "signal.me",
+        "signal.org",
+        "signal.tube",
+        "signalusers.org",
+        "whispersystems.org"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.signal\\.org$"
+      ]
+    }
+  ]
+}

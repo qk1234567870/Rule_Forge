@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.kaist.ac.kr",
+        "ftp.lanet.kr",
+        "kr.mirrors.cicku.me",
+        "mirror.keiminem.com",
+        "mirror2.keiminem.com"
+      ]
+    }
+  ]
+}

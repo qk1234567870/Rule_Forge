@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "developerknowledge.googleapis.com",
+        "developerknowledge.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

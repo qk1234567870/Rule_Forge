@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cdn.packages.unity.com",
+        "download.packages.unity.com",
+        "packages-v2.unity.com",
+        "packages.unity.com",
+        "private.download.packages.unity.com",
+        "upm-cdn-china.unitychina.cn"
+      ]
+    }
+  ]
+}

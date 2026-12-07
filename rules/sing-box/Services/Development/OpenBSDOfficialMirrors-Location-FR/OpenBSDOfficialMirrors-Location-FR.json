@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.fr.openbsd.org",
+        "ftp.lip6.fr",
+        "mirror.ibcp.fr"
+      ]
+    }
+  ]
+}

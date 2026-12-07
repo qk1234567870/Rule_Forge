@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "config.googleapis.com",
+        "config.mtls.googleapis.com",
+        "config.us-central1.rep.googleapis.com",
+        "config.us-east1.rep.googleapis.com",
+        "config.us-east4.rep.googleapis.com",
+        "config.us-east5.rep.googleapis.com",
+        "config.us-east7.rep.googleapis.com",
+        "config.us-south1.rep.googleapis.com",
+        "config.us-west1.rep.googleapis.com",
+        "config.us-west2.rep.googleapis.com",
+        "config.us-west3.rep.googleapis.com",
+        "config.us-west4.rep.googleapis.com",
+        "config.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

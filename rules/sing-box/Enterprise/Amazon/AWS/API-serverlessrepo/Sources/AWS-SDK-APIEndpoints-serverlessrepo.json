@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "serverlessrepo-fips.ca-central-1.amazonaws.com",
+        "serverlessrepo-fips.us-east-1.amazonaws.com",
+        "serverlessrepo-fips.us-east-2.amazonaws.com",
+        "serverlessrepo-fips.us-west-1.amazonaws.com",
+        "serverlessrepo-fips.us-west-2.amazonaws.com",
+        "serverlessrepo.ap-east-1.amazonaws.com",
+        "serverlessrepo.ap-northeast-1.amazonaws.com",
+        "serverlessrepo.ap-northeast-2.amazonaws.com",
+        "serverlessrepo.ap-south-1.amazonaws.com",
+        "serverlessrepo.ap-southeast-1.amazonaws.com",
+        "serverlessrepo.ap-southeast-2.amazonaws.com",
+        "serverlessrepo.ca-central-1.amazonaws.com",
+        "serverlessrepo.cn-north-1.amazonaws.com.cn",
+        "serverlessrepo.cn-northwest-1.amazonaws.com.cn",
+        "serverlessrepo.eu-central-1.amazonaws.com",
+        "serverlessrepo.eu-north-1.amazonaws.com",
+        "serverlessrepo.eu-west-1.amazonaws.com",
+        "serverlessrepo.eu-west-2.amazonaws.com",
+        "serverlessrepo.eu-west-3.amazonaws.com",
+        "serverlessrepo.me-south-1.amazonaws.com",
+        "serverlessrepo.sa-east-1.amazonaws.com",
+        "serverlessrepo.us-east-1.amazonaws.com",
+        "serverlessrepo.us-east-2.amazonaws.com",
+        "serverlessrepo.us-gov-east-1.amazonaws.com",
+        "serverlessrepo.us-gov-west-1.amazonaws.com",
+        "serverlessrepo.us-west-1.amazonaws.com",
+        "serverlessrepo.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

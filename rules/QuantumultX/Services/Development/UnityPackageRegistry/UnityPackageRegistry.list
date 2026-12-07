@@ -1,0 +1,6 @@
+host,cdn.packages.unity.com,proxy
+host,download.packages.unity.com,proxy
+host,packages-v2.unity.com,proxy
+host,packages.unity.com,proxy
+host,private.download.packages.unity.com,proxy
+host,upm-cdn-china.unitychina.cn,proxy

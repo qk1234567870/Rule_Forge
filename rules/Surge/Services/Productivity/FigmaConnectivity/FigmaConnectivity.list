@@ -1,0 +1,6 @@
+DOMAIN-WILDCARD,*.figma.app
+DOMAIN-WILDCARD,*.figma.com
+DOMAIN-WILDCARD,*.figma.site
+DOMAIN-WILDCARD,*.figmaweave.com
+DOMAIN-WILDCARD,*.makeproxy-c.figma.site
+DOMAIN-WILDCARD,*.makeproxy-m.figma.site

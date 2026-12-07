@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN,admin.onedrive.us"
+  - "DOMAIN,g.live.com"
+  - "DOMAIN,oneclient.sfx.ms"
+  - "DOMAIN-REGEX,^.+\\.sharepoint\\.us$"
+  - "DOMAIN-REGEX,^.+\\.svc\\.ms$"
+  - "DOMAIN-REGEX,^.+\\.wns\\.windows\\.com$"
+  - "IP-CIDR,20.34.8.0/22,no-resolve"
+  - "IP-CIDR6,2001:489a:2204:800::/63,no-resolve"
+  - "IP-CIDR6,2001:489a:2204:900::/63,no-resolve"

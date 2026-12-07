@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.nevacloud.com",
+        "rocky-linux-asia-southeast2.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

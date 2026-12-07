@@ -1,0 +1,41 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archive.kernel.org",
+        "atl.mirrors.clouvider.net",
+        "debian.cc.lehigh.edu",
+        "debian.cif.rochester.edu",
+        "debian.csail.mit.edu",
+        "debian.mirror.constant.com",
+        "debian.osuosl.org",
+        "debian.uchicago.edu",
+        "ftp.us.debian.org",
+        "la.mirrors.clouvider.net",
+        "lethe.chinstrap.org",
+        "mirror.0x626b.com",
+        "mirror.141networks.com",
+        "mirror.clarkson.edu",
+        "mirror.keystealth.org",
+        "mirror.lug.umbc.edu",
+        "mirror.shomepower.com",
+        "mirror.siena.edu",
+        "mirror.steadfast.net",
+        "mirror.tzulo.com",
+        "mirror.us.leaseweb.net",
+        "mirror.us.oneandone.net",
+        "mirrors.accretive-networks.net",
+        "mirrors.bloomu.edu",
+        "mirrors.egr.msu.edu",
+        "mirrors.lug.mtu.edu",
+        "mirrors.ocf.berkeley.edu",
+        "mirrors.vcea.wsu.edu",
+        "mirrors.xtom.com",
+        "nyc.mirrors.clouvider.net",
+        "plug-mirror.rcac.purdue.edu",
+        "repo.ialab.dsu.edu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "access-2.kahoot.com",
+        "apis.kahoot.it",
+        "assets-cdn.kahoot.it",
+        "captcha.kahoot.it",
+        "create.kahoot.it",
+        "game.kahoot.it",
+        "kahoot.com",
+        "kahoot.it",
+        "media.kahoot.it",
+        "new-game.kahoot.it",
+        "play.kahoot.it",
+        "test.kahoot.it"
+      ]
+    }
+  ]
+}

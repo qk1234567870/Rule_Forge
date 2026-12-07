@@ -1,0 +1,8 @@
+[
+  "full:api.access.redhat.com",
+  "full:cert-api.access.redhat.com",
+  "full:quay.io",
+  "full:registry.redhat.io",
+  "domain:redhat.com",
+  "domain:redhat.org"
+]

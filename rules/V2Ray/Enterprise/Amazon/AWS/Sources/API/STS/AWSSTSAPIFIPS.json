@@ -1,0 +1,14 @@
+[
+  "full:sts-fips.ca-central-1.amazonaws.com",
+  "full:sts-fips.ca-central-1.api.aws",
+  "full:sts-fips.ca-west-1.amazonaws.com",
+  "full:sts-fips.ca-west-1.api.aws",
+  "full:sts-fips.us-east-1.amazonaws.com",
+  "full:sts-fips.us-east-1.api.aws",
+  "full:sts-fips.us-east-2.amazonaws.com",
+  "full:sts-fips.us-east-2.api.aws",
+  "full:sts-fips.us-west-1.amazonaws.com",
+  "full:sts-fips.us-west-1.api.aws",
+  "full:sts-fips.us-west-2.amazonaws.com",
+  "full:sts-fips.us-west-2.api.aws"
+]

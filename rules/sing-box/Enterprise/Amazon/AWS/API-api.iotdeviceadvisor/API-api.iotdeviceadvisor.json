@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.iotdeviceadvisor.ap-northeast-1.amazonaws.com",
+        "api.iotdeviceadvisor.eu-west-1.amazonaws.com",
+        "api.iotdeviceadvisor.us-east-1.amazonaws.com",
+        "api.iotdeviceadvisor.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

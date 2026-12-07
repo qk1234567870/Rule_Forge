@@ -1,0 +1,14 @@
+host,networkconnectivity.googleapis.com,proxy
+host,networkconnectivity.mtls.googleapis.com,proxy
+host,networkconnectivity.us-central1.rep.googleapis.com,proxy
+host,networkconnectivity.us-central2.rep.googleapis.com,proxy
+host,networkconnectivity.us-east1.rep.googleapis.com,proxy
+host,networkconnectivity.us-east4.rep.googleapis.com,proxy
+host,networkconnectivity.us-east5.rep.googleapis.com,proxy
+host,networkconnectivity.us-east7.rep.googleapis.com,proxy
+host,networkconnectivity.us-south1.rep.googleapis.com,proxy
+host,networkconnectivity.us-west1.rep.googleapis.com,proxy
+host,networkconnectivity.us-west2.rep.googleapis.com,proxy
+host,networkconnectivity.us-west3.rep.googleapis.com,proxy
+host,networkconnectivity.us-west4.rep.googleapis.com,proxy
+host,networkconnectivity.us-west8.rep.googleapis.com,proxy

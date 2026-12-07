@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,apigeeregistry.googleapis.com"
+  - "DOMAIN,apigeeregistry.mtls.googleapis.com"

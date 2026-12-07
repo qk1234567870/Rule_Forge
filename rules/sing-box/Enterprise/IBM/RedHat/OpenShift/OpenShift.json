@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "quay.io",
+        "registry.redhat.io"
+      ]
+    }
+  ]
+}

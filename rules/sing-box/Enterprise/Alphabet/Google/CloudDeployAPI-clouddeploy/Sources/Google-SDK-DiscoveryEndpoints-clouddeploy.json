@@ -1,0 +1,23 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "clouddeploy.asia-south1.rep.googleapis.com",
+        "clouddeploy.asia-south2.rep.googleapis.com",
+        "clouddeploy.googleapis.com",
+        "clouddeploy.mtls.googleapis.com",
+        "clouddeploy.us-central1.rep.googleapis.com",
+        "clouddeploy.us-east1.rep.googleapis.com",
+        "clouddeploy.us-east4.rep.googleapis.com",
+        "clouddeploy.us-east5.rep.googleapis.com",
+        "clouddeploy.us-east7.rep.googleapis.com",
+        "clouddeploy.us-south1.rep.googleapis.com",
+        "clouddeploy.us-west1.rep.googleapis.com",
+        "clouddeploy.us-west2.rep.googleapis.com",
+        "clouddeploy.us-west3.rep.googleapis.com",
+        "clouddeploy.us-west4.rep.googleapis.com"
+      ]
+    }
+  ]
+}

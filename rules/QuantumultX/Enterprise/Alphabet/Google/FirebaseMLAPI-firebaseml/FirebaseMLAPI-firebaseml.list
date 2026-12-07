@@ -1,0 +1,2 @@
+host,firebaseml.googleapis.com,proxy
+host,firebaseml.mtls.googleapis.com,proxy

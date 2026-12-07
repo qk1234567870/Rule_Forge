@@ -1,0 +1,14 @@
+host,api.ap1.datadoghq.com,proxy
+host,api.ap2.datadoghq.com,proxy
+host,api.datadoghq.com,proxy
+host,api.datadoghq.eu,proxy
+host,api.ddog-gov.com,proxy
+host,api.uk1.datadoghq.com,proxy
+host,api.us2.ddog-gov.com,proxy
+host,api.us3.datadoghq.com,proxy
+host,api.us5.datadoghq.com,proxy
+host,apt.datadoghq.com,proxy
+host,install.datadoghq.com,proxy
+host,keys.datadoghq.com,proxy
+host,windows-agent.datadoghq.com,proxy
+host,yum.datadoghq.com,proxy

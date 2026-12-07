@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "spanner.europe-southwest1.rep.googleapis.com",
+        "spanner.europe-west8.rep.googleapis.com",
+        "spanner.googleapis.com",
+        "spanner.me-central2.rep.googleapis.com",
+        "spanner.mtls.googleapis.com",
+        "spanner.us-central1.rep.googleapis.com",
+        "spanner.us-central2.rep.googleapis.com",
+        "spanner.us-east1.rep.googleapis.com",
+        "spanner.us-east4.rep.googleapis.com",
+        "spanner.us-east5.rep.googleapis.com",
+        "spanner.us-south1.rep.googleapis.com",
+        "spanner.us-west1.rep.googleapis.com",
+        "spanner.us-west2.rep.googleapis.com",
+        "spanner.us-west3.rep.googleapis.com",
+        "spanner.us-west4.rep.googleapis.com",
+        "spanner.us-west8.rep.googleapis.com",
+        "spanner.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

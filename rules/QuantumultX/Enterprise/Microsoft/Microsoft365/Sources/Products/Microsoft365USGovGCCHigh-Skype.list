@@ -1,0 +1,9 @@
+host,gov.teams.microsoft.us,proxy
+host,msteamsstatics.blob.core.usgovcloudapi.net,proxy
+host,statics.teams.microsoft.com,proxy
+host-wildcard,*.gov.teams.microsoft.us,proxy
+ip-cidr,13.72.144.0/20,proxy
+ip-cidr,52.127.88.0/21,proxy
+ip-cidr,57.16.0.0/17,proxy
+ip-cidr,104.212.44.0/22,proxy
+ip6-cidr,2001:489a:2240::/44,proxy

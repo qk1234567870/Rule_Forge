@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archive.linux.duke.edu",
+        "cloud.r-project.org",
+        "cran.case.edu",
+        "cran.mirrors.hoobly.com",
+        "cran.wustl.edu",
+        "ftp.osuosl.org",
+        "lib.stat.cmu.edu",
+        "mirror.chpc.utah.edu",
+        "mirror.its.umich.edu",
+        "mirrors.cicku.me",
+        "mirrors.nics.utk.edu"
+      ]
+    }
+  ]
+}

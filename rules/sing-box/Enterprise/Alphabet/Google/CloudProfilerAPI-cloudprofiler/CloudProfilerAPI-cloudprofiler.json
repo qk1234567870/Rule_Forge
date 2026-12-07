@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudprofiler.googleapis.com",
+        "cloudprofiler.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,bigqueryconnection.googleapis.com"
+  - "DOMAIN,bigqueryconnection.mtls.googleapis.com"

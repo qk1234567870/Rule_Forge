@@ -1,0 +1,3 @@
+ASN data by DB-IP (https://db-ip.com/), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Original DB-IP auxiliary CSV retained; ASN lists and index derived by RuleForge. Monthly IP-to-ASN mapping, not live BGP.
+Source: https://download.db-ip.com/free/dbip-asn-lite-2026-12.csv.gz

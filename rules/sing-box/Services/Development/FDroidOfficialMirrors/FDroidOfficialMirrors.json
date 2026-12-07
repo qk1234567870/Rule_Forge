@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fdroid.tetaneutral.net",
+        "ftp.agdsn.de",
+        "ftp.fau.de",
+        "ftp.gwdg.de",
+        "ftp.lug.ro",
+        "ftp.lysator.liu.se",
+        "mirror.cyberbits.eu",
+        "mirror.eu.ossplanet.net",
+        "mirror.fcix.net",
+        "mirror.freedif.org",
+        "mirror.init7.net",
+        "mirror.kumi.systems",
+        "mirror.level66.services",
+        "mirror.ossplanet.net",
+        "mirrors.chroot.ro",
+        "mirrors.dotsrc.org",
+        "mirrors.hostico.ro",
+        "opencolo.mm.fcix.net",
+        "plug-mirror.rcac.purdue.edu"
+      ]
+    }
+  ]
+}

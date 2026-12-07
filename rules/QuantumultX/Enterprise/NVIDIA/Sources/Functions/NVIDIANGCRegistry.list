@@ -1,0 +1,3 @@
+host,helm.ngc.nvidia.com,proxy
+host,layers.nvcr.io,proxy
+host,nvcr.io,proxy

@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "appldnld.apple.com.edgesuite.net",
+        "apple-relay.cloudflare.com",
+        "apple-relay.fastly-edge.com",
+        "cp4.cloudflare.com",
+        "crl3.digicert.com",
+        "crl4.digicert.com",
+        "ocsp.digicert.cn",
+        "ocsp.digicert.com"
+      ]
+    }
+  ]
+}

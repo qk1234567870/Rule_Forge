@@ -1,0 +1,19 @@
+[
+  "full:geo-fips.us-gov-west-1.amazonaws.com",
+  "full:geo.ap-northeast-1.amazonaws.com",
+  "full:geo.ap-south-1.amazonaws.com",
+  "full:geo.ap-southeast-1.amazonaws.com",
+  "full:geo.ap-southeast-2.amazonaws.com",
+  "full:geo.ap-southeast-5.amazonaws.com",
+  "full:geo.ca-central-1.amazonaws.com",
+  "full:geo.eu-central-1.amazonaws.com",
+  "full:geo.eu-north-1.amazonaws.com",
+  "full:geo.eu-south-2.amazonaws.com",
+  "full:geo.eu-west-1.amazonaws.com",
+  "full:geo.eu-west-2.amazonaws.com",
+  "full:geo.sa-east-1.amazonaws.com",
+  "full:geo.us-east-1.amazonaws.com",
+  "full:geo.us-east-2.amazonaws.com",
+  "full:geo.us-gov-west-1.amazonaws.com",
+  "full:geo.us-west-2.amazonaws.com"
+]

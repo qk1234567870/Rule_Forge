@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.mithril.re",
+        "depot-debian.univ-reunion.fr"
+      ]
+    }
+  ]
+}

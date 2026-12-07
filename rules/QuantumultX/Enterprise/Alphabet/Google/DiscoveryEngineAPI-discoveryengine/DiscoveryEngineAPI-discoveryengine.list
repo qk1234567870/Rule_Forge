@@ -1,0 +1,3 @@
+host,discoveryengine.googleapis.com,proxy
+host,discoveryengine.mtls.googleapis.com,proxy
+host,discoveryengine.us.rep.googleapis.com,proxy

@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "alma.as3741.net",
+        "almalinux.mirror.net.za",
+        "mirror.africloud.com",
+        "mirror.almalinux.peralex.com"
+      ]
+    }
+  ]
+}

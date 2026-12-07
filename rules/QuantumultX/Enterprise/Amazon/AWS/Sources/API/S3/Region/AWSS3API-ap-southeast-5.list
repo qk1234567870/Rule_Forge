@@ -1,0 +1,2 @@
+host,s3.ap-southeast-5.amazonaws.com,proxy
+host,s3.dualstack.ap-southeast-5.amazonaws.com,proxy

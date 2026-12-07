@@ -1,0 +1,10 @@
+host,archlinux.lan.brgn.ch,proxy
+host,ch.mirrors.cicku.me,proxy
+host,mirror.arch-linux.ch,proxy
+host,mirror.hb9hil.org,proxy
+host,mirror.init7.net,proxy
+host,mirror.metanet.ch,proxy
+host,mirror.puzzle.ch,proxy
+host,mirror.ungleich.ch,proxy
+host,pkg.adfinis-on-exoscale.ch,proxy
+host,theswissbay.ch,proxy

@@ -1,0 +1,12 @@
+[
+  "full:adl.windows.com",
+  "full:aka.ms",
+  "full:teams.cloud.microsoft",
+  "full:teams.microsoft.com",
+  "regexp:^.+\\.keydelivery\\.mediaservices\\.windows\\.net$",
+  "regexp:^.+\\.lync\\.com$",
+  "regexp:^.+\\.skype\\.com$",
+  "regexp:^.+\\.streaming\\.mediaservices\\.windows\\.net$",
+  "regexp:^.+\\.teams\\.cloud\\.microsoft$",
+  "regexp:^.+\\.teams\\.microsoft\\.com$"
+]

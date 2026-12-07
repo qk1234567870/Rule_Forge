@@ -1,0 +1,9 @@
+payload:
+  - "DOMAIN,oracledatabase.asia-northeast2.rep.googleapis.com"
+  - "DOMAIN,oracledatabase.asia-south1.rep.googleapis.com"
+  - "DOMAIN,oracledatabase.asia-south2.rep.googleapis.com"
+  - "DOMAIN,oracledatabase.australia-southeast2.rep.googleapis.com"
+  - "DOMAIN,oracledatabase.europe-west8.rep.googleapis.com"
+  - "DOMAIN,oracledatabase.googleapis.com"
+  - "DOMAIN,oracledatabase.mtls.googleapis.com"
+  - "DOMAIN,oracledatabase.northamerica-northeast2.rep.googleapis.com"

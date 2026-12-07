@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "scheduler.af-south-1.amazonaws.com",
+        "scheduler.ap-east-1.amazonaws.com",
+        "scheduler.ap-east-2.amazonaws.com",
+        "scheduler.ap-northeast-1.amazonaws.com",
+        "scheduler.ap-northeast-2.amazonaws.com",
+        "scheduler.ap-northeast-3.amazonaws.com",
+        "scheduler.ap-south-1.amazonaws.com",
+        "scheduler.ap-south-2.amazonaws.com",
+        "scheduler.ap-southeast-1.amazonaws.com",
+        "scheduler.ap-southeast-2.amazonaws.com",
+        "scheduler.ap-southeast-3.amazonaws.com",
+        "scheduler.ap-southeast-4.amazonaws.com",
+        "scheduler.ap-southeast-5.amazonaws.com",
+        "scheduler.ap-southeast-6.amazonaws.com",
+        "scheduler.ap-southeast-7.amazonaws.com",
+        "scheduler.ca-central-1.amazonaws.com",
+        "scheduler.ca-west-1.amazonaws.com",
+        "scheduler.cn-north-1.amazonaws.com.cn",
+        "scheduler.cn-northwest-1.amazonaws.com.cn",
+        "scheduler.eu-central-1.amazonaws.com",
+        "scheduler.eu-central-2.amazonaws.com",
+        "scheduler.eu-north-1.amazonaws.com",
+        "scheduler.eu-south-1.amazonaws.com",
+        "scheduler.eu-south-2.amazonaws.com",
+        "scheduler.eu-west-1.amazonaws.com",
+        "scheduler.eu-west-2.amazonaws.com",
+        "scheduler.eu-west-3.amazonaws.com",
+        "scheduler.eusc-de-east-1.amazonaws.eu",
+        "scheduler.il-central-1.amazonaws.com",
+        "scheduler.me-central-1.amazonaws.com",
+        "scheduler.me-south-1.amazonaws.com",
+        "scheduler.mx-central-1.amazonaws.com",
+        "scheduler.sa-east-1.amazonaws.com",
+        "scheduler.us-east-1.amazonaws.com",
+        "scheduler.us-east-2.amazonaws.com",
+        "scheduler.us-gov-east-1.amazonaws.com",
+        "scheduler.us-gov-west-1.amazonaws.com",
+        "scheduler.us-west-1.amazonaws.com",
+        "scheduler.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

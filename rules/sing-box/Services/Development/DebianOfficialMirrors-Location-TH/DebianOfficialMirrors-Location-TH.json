@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.debianclub.org",
+        "mirror.applebred.net",
+        "mirror.kku.ac.th",
+        "mirrors.cloudforest.co.th"
+      ]
+    }
+  ]
+}

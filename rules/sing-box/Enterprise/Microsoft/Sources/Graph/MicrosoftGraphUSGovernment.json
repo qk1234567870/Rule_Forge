@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dod-graph.microsoft.us",
+        "graph.microsoft.us"
+      ]
+    }
+  ]
+}

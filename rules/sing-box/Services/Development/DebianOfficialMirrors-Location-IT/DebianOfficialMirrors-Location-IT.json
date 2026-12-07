@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.connesi.it",
+        "debian.dynamica.it",
+        "debian.mirror.garr.it",
+        "ftp.it.debian.org",
+        "ftp.linux.it",
+        "mirror.units.it"
+      ]
+    }
+  ]
+}

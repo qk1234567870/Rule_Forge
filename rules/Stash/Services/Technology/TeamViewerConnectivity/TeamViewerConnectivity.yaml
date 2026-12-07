@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN,configdl.teamviewer.com"
+  - "DOMAIN,webapi.teamviewer.com"
+  - "DOMAIN-REGEX,^.+\\.teamviewer\\.com$"
+  - "DOMAIN-REGEX,^master[^.]*\\.teamviewer\\.com$"
+  - "DOMAIN-REGEX,^router[^.]*\\.teamviewer\\.com$"

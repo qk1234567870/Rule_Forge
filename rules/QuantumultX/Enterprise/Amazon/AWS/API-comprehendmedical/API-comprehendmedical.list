@@ -1,0 +1,13 @@
+host,comprehendmedical-fips.ca-central-1.amazonaws.com,proxy
+host,comprehendmedical-fips.us-east-1.amazonaws.com,proxy
+host,comprehendmedical-fips.us-east-2.amazonaws.com,proxy
+host,comprehendmedical-fips.us-gov-west-1.amazonaws.com,proxy
+host,comprehendmedical-fips.us-west-2.amazonaws.com,proxy
+host,comprehendmedical.ap-southeast-2.amazonaws.com,proxy
+host,comprehendmedical.ca-central-1.amazonaws.com,proxy
+host,comprehendmedical.eu-west-1.amazonaws.com,proxy
+host,comprehendmedical.eu-west-2.amazonaws.com,proxy
+host,comprehendmedical.us-east-1.amazonaws.com,proxy
+host,comprehendmedical.us-east-2.amazonaws.com,proxy
+host,comprehendmedical.us-gov-west-1.amazonaws.com,proxy
+host,comprehendmedical.us-west-2.amazonaws.com,proxy

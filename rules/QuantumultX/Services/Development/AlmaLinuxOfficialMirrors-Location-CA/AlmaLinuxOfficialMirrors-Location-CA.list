@@ -1,0 +1,8 @@
+host,almalinux.mirror.globo.tech,proxy
+host,almalinux.savoirfairelinux.net,proxy
+host,mirror.cpsc.ucalgary.ca,proxy
+host,mirror.csclub.uwaterloo.ca,proxy
+host,mirror.hep.gg,proxy
+host,mirror.mtl2.ca.leaseweb.net,proxy
+host,mirror.rcg.sfu.ca,proxy
+host,muug.ca,proxy

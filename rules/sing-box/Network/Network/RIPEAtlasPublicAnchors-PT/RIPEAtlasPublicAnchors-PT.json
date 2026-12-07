@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "pt-lis-as212073.anchors.atlas.ripe.net",
+        "pt-lis-as62416.anchors.atlas.ripe.net",
+        "pt-sie-as214213.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

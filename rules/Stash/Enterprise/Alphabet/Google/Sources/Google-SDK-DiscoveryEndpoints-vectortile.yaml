@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,vectortile.googleapis.com"
+  - "DOMAIN,vectortile.mtls.googleapis.com"

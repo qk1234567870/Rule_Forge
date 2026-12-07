@@ -1,0 +1,5 @@
+host,apigtwb2c.us.dell.com,proxy
+host,coresvcs.amds.dell.com,proxy
+host,raas.dell.com,proxy
+host,sacommercial.apis.dell.com,proxy
+host,saservices.dell.com,proxy

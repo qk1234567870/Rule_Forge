@@ -1,0 +1,5 @@
+host,a.trellocdn.com,proxy
+host-wildcard,*.butlerfortrello.com,proxy
+host-wildcard,*.trello.com,proxy
+host-wildcard,*.trello.services,proxy
+host-wildcard,*.trellostatus.com,proxy

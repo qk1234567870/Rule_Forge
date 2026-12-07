@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "configdl.teamviewer.com",
+        "webapi.teamviewer.com"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^.+\\.teamviewer\\.com$",
+        "^master[^.]*\\.teamviewer\\.com$",
+        "^router[^.]*\\.teamviewer\\.com$"
+      ]
+    }
+  ]
+}

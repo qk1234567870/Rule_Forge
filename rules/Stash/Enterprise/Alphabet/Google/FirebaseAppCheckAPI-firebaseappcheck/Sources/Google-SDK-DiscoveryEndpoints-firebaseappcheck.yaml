@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,firebaseappcheck.googleapis.com"
+  - "DOMAIN,firebaseappcheck.mtls.googleapis.com"

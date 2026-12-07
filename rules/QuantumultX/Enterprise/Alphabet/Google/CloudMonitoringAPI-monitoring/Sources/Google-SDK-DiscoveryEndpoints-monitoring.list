@@ -1,0 +1,2 @@
+host,monitoring.googleapis.com,proxy
+host,monitoring.mtls.googleapis.com,proxy

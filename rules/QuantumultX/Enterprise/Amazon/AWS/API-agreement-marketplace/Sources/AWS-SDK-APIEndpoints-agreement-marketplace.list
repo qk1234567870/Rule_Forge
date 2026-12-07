@@ -1,0 +1,3 @@
+host,agreement-marketplace.eusc-de-east-1.amazonaws.eu,proxy
+host,agreement-marketplace.us-east-1.amazonaws.com,proxy
+host,agreement-marketplace.us-east-1.api.aws,proxy

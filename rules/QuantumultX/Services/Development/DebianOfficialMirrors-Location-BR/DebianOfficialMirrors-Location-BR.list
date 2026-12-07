@@ -1,0 +1,7 @@
+host,debian.c3sl.ufpr.br,proxy
+host,debian.pop-sc.rnp.br,proxy
+host,ftp.br.debian.org,proxy
+host,mirror.blue3.com.br,proxy
+host,mirror.uepg.br,proxy
+host,mirror.ufscar.br,proxy
+host,mirrors.ic.unicamp.br,proxy

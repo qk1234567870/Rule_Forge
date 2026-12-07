@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_regex": [
+        "^.+\\.do\\.dsp\\.mp\\.microsoft\\.com$"
+      ]
+    }
+  ]
+}

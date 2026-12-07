@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "www.jumia.com.ng"
+      ]
+    }
+  ]
+}

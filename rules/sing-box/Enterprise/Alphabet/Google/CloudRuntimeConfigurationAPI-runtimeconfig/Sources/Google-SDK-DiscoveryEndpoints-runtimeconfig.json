@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "runtimeconfig.googleapis.com",
+        "runtimeconfig.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

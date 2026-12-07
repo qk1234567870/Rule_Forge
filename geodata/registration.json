@@ -1,0 +1,1969 @@
+{
+  "bytes": 57283765,
+  "last_successful_check_utc": "2026-12-07",
+  "mode": "nro-aggregate",
+  "records": 438026,
+  "reference": "https://www.nro.net/about/rirs/statistics/",
+  "registered_country_codes": {
+    "AD": {
+      "asn_numbers": 4,
+      "asn_records": 4,
+      "ipv4_addresses": 62976,
+      "ipv4_records": 29,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "AE": {
+      "asn_numbers": 226,
+      "asn_records": 226,
+      "ipv4_addresses": 7280896,
+      "ipv4_records": 1313,
+      "ipv6_prefix_records": 598,
+      "ipv6_records": 598
+    },
+    "AF": {
+      "asn_numbers": 74,
+      "asn_records": 74,
+      "ipv4_addresses": 178176,
+      "ipv4_records": 133,
+      "ipv6_prefix_records": 34,
+      "ipv6_records": 34
+    },
+    "AG": {
+      "asn_numbers": 18,
+      "asn_records": 18,
+      "ipv4_addresses": 250368,
+      "ipv4_records": 47,
+      "ipv6_prefix_records": 9,
+      "ipv6_records": 9
+    },
+    "AI": {
+      "asn_numbers": 4,
+      "asn_records": 4,
+      "ipv4_addresses": 9728,
+      "ipv4_records": 9,
+      "ipv6_prefix_records": 3,
+      "ipv6_records": 3
+    },
+    "AL": {
+      "asn_numbers": 133,
+      "asn_records": 133,
+      "ipv4_addresses": 507968,
+      "ipv4_records": 245,
+      "ipv6_prefix_records": 101,
+      "ipv6_records": 101
+    },
+    "AM": {
+      "asn_numbers": 159,
+      "asn_records": 159,
+      "ipv4_addresses": 708896,
+      "ipv4_records": 208,
+      "ipv6_prefix_records": 56,
+      "ipv6_records": 56
+    },
+    "AO": {
+      "asn_numbers": 80,
+      "asn_records": 80,
+      "ipv4_addresses": 1295360,
+      "ipv4_records": 161,
+      "ipv6_prefix_records": 44,
+      "ipv6_records": 44
+    },
+    "AP": {
+      "asn_numbers": 2,
+      "asn_records": 2
+    },
+    "AQ": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 1024,
+      "ipv4_records": 3,
+      "ipv6_prefix_records": 1,
+      "ipv6_records": 1
+    },
+    "AR": {
+      "asn_numbers": 1364,
+      "asn_records": 1364,
+      "ipv4_addresses": 19433216,
+      "ipv4_records": 1934,
+      "ipv6_prefix_records": 1171,
+      "ipv6_records": 1171
+    },
+    "AS": {
+      "asn_numbers": 2,
+      "asn_records": 2,
+      "ipv4_addresses": 5120,
+      "ipv4_records": 2,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "AT": {
+      "asn_numbers": 772,
+      "asn_records": 772,
+      "ipv4_addresses": 11188064,
+      "ipv4_records": 2073,
+      "ipv6_prefix_records": 603,
+      "ipv6_records": 603
+    },
+    "AU": {
+      "asn_numbers": 3008,
+      "asn_records": 2943,
+      "ipv4_addresses": 46015744,
+      "ipv4_records": 9964,
+      "ipv6_prefix_records": 1741,
+      "ipv6_records": 1741
+    },
+    "AW": {
+      "asn_numbers": 4,
+      "asn_records": 4,
+      "ipv4_addresses": 111872,
+      "ipv4_records": 13,
+      "ipv6_prefix_records": 3,
+      "ipv6_records": 3
+    },
+    "AX": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 4864,
+      "ipv4_records": 3,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "AZ": {
+      "asn_numbers": 124,
+      "asn_records": 124,
+      "ipv4_addresses": 773376,
+      "ipv4_records": 232,
+      "ipv6_prefix_records": 74,
+      "ipv6_records": 74
+    },
+    "BA": {
+      "asn_numbers": 61,
+      "asn_records": 61,
+      "ipv4_addresses": 795136,
+      "ipv4_records": 173,
+      "ipv6_prefix_records": 39,
+      "ipv6_records": 39
+    },
+    "BB": {
+      "asn_numbers": 10,
+      "asn_records": 10,
+      "ipv4_addresses": 168704,
+      "ipv4_records": 30,
+      "ipv6_prefix_records": 4,
+      "ipv6_records": 4
+    },
+    "BD": {
+      "asn_numbers": 2039,
+      "asn_records": 2037,
+      "ipv4_addresses": 2100544,
+      "ipv4_records": 2372,
+      "ipv6_prefix_records": 1709,
+      "ipv6_records": 1709
+    },
+    "BE": {
+      "asn_numbers": 391,
+      "asn_records": 391,
+      "ipv4_addresses": 12305536,
+      "ipv4_records": 969,
+      "ipv6_prefix_records": 330,
+      "ipv6_records": 330
+    },
+    "BF": {
+      "asn_numbers": 32,
+      "asn_records": 32,
+      "ipv4_addresses": 339200,
+      "ipv4_records": 53,
+      "ipv6_prefix_records": 29,
+      "ipv6_records": 29
+    },
+    "BG": {
+      "asn_numbers": 757,
+      "asn_records": 757,
+      "ipv4_addresses": 4350784,
+      "ipv4_records": 1834,
+      "ipv6_prefix_records": 265,
+      "ipv6_records": 265
+    },
+    "BH": {
+      "asn_numbers": 25,
+      "asn_records": 25,
+      "ipv4_addresses": 414976,
+      "ipv4_records": 61,
+      "ipv6_prefix_records": 15,
+      "ipv6_records": 15
+    },
+    "BI": {
+      "asn_numbers": 10,
+      "asn_records": 10,
+      "ipv4_addresses": 36864,
+      "ipv4_records": 13,
+      "ipv6_prefix_records": 7,
+      "ipv6_records": 7
+    },
+    "BJ": {
+      "asn_numbers": 20,
+      "asn_records": 20,
+      "ipv4_addresses": 151296,
+      "ipv4_records": 39,
+      "ipv6_prefix_records": 17,
+      "ipv6_records": 17
+    },
+    "BL": {
+      "asn_numbers": 3,
+      "asn_records": 3,
+      "ipv4_addresses": 768,
+      "ipv4_records": 3,
+      "ipv6_prefix_records": 3,
+      "ipv6_records": 3
+    },
+    "BM": {
+      "asn_numbers": 22,
+      "asn_records": 22,
+      "ipv4_addresses": 108800,
+      "ipv4_records": 47,
+      "ipv6_prefix_records": 11,
+      "ipv6_records": 11
+    },
+    "BN": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 216576,
+      "ipv4_records": 38,
+      "ipv6_prefix_records": 11,
+      "ipv6_records": 11
+    },
+    "BO": {
+      "asn_numbers": 74,
+      "asn_records": 74,
+      "ipv4_addresses": 1170176,
+      "ipv4_records": 122,
+      "ipv6_prefix_records": 59,
+      "ipv6_records": 59
+    },
+    "BQ": {
+      "asn_numbers": 6,
+      "asn_records": 6,
+      "ipv4_addresses": 25856,
+      "ipv4_records": 13,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "BR": {
+      "asn_numbers": 9189,
+      "asn_records": 9189,
+      "ipv4_addresses": 78927616,
+      "ipv4_records": 13114,
+      "ipv6_prefix_records": 8981,
+      "ipv6_records": 8981
+    },
+    "BS": {
+      "asn_numbers": 14,
+      "asn_records": 14,
+      "ipv4_addresses": 146432,
+      "ipv4_records": 27,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "BT": {
+      "asn_numbers": 43,
+      "asn_records": 43,
+      "ipv4_addresses": 51456,
+      "ipv4_records": 60,
+      "ipv6_prefix_records": 29,
+      "ipv6_records": 29
+    },
+    "BW": {
+      "asn_numbers": 39,
+      "asn_records": 39,
+      "ipv4_addresses": 166912,
+      "ipv4_records": 57,
+      "ipv6_prefix_records": 23,
+      "ipv6_records": 23
+    },
+    "BY": {
+      "asn_numbers": 117,
+      "asn_records": 117,
+      "ipv4_addresses": 1794560,
+      "ipv4_records": 111,
+      "ipv6_prefix_records": 32,
+      "ipv6_records": 32
+    },
+    "BZ": {
+      "asn_numbers": 32,
+      "asn_records": 32,
+      "ipv4_addresses": 134656,
+      "ipv4_records": 63,
+      "ipv6_prefix_records": 27,
+      "ipv6_records": 27
+    },
+    "CA": {
+      "asn_numbers": 2538,
+      "asn_records": 2473,
+      "ipv4_addresses": 67476992,
+      "ipv4_records": 9354,
+      "ipv6_prefix_records": 1156,
+      "ipv6_records": 1156
+    },
+    "CD": {
+      "asn_numbers": 54,
+      "asn_records": 54,
+      "ipv4_addresses": 177664,
+      "ipv4_records": 83,
+      "ipv6_prefix_records": 24,
+      "ipv6_records": 24
+    },
+    "CF": {
+      "asn_numbers": 5,
+      "asn_records": 5,
+      "ipv4_addresses": 6656,
+      "ipv4_records": 6
+    },
+    "CG": {
+      "asn_numbers": 15,
+      "asn_records": 15,
+      "ipv4_addresses": 141824,
+      "ipv4_records": 21,
+      "ipv6_prefix_records": 13,
+      "ipv6_records": 13
+    },
+    "CH": {
+      "asn_numbers": 1074,
+      "asn_records": 1074,
+      "ipv4_addresses": 23296112,
+      "ipv4_records": 2898,
+      "ipv6_prefix_records": 880,
+      "ipv6_records": 880
+    },
+    "CI": {
+      "asn_numbers": 32,
+      "asn_records": 32,
+      "ipv4_addresses": 1720832,
+      "ipv4_records": 249,
+      "ipv6_prefix_records": 21,
+      "ipv6_records": 21
+    },
+    "CK": {
+      "asn_numbers": 2,
+      "asn_records": 2,
+      "ipv4_addresses": 8704,
+      "ipv4_records": 2,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "CL": {
+      "asn_numbers": 458,
+      "asn_records": 458,
+      "ipv4_addresses": 9634816,
+      "ipv4_records": 818,
+      "ipv6_prefix_records": 338,
+      "ipv6_records": 338
+    },
+    "CM": {
+      "asn_numbers": 32,
+      "asn_records": 32,
+      "ipv4_addresses": 600064,
+      "ipv4_records": 60,
+      "ipv6_prefix_records": 24,
+      "ipv6_records": 24
+    },
+    "CN": {
+      "asn_numbers": 6631,
+      "asn_records": 833,
+      "ipv4_addresses": 342985472,
+      "ipv4_records": 8815,
+      "ipv6_prefix_records": 2066,
+      "ipv6_records": 2066
+    },
+    "CO": {
+      "asn_numbers": 627,
+      "asn_records": 627,
+      "ipv4_addresses": 17524224,
+      "ipv4_records": 653,
+      "ipv6_prefix_records": 773,
+      "ipv6_records": 773
+    },
+    "CR": {
+      "asn_numbers": 125,
+      "asn_records": 125,
+      "ipv4_addresses": 2334976,
+      "ipv4_records": 185,
+      "ipv6_prefix_records": 111,
+      "ipv6_records": 111
+    },
+    "CU": {
+      "asn_numbers": 7,
+      "asn_records": 7,
+      "ipv4_addresses": 257024,
+      "ipv4_records": 21,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "CV": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 38144,
+      "ipv4_records": 23,
+      "ipv6_prefix_records": 7,
+      "ipv6_records": 7
+    },
+    "CW": {
+      "asn_numbers": 38,
+      "asn_records": 38,
+      "ipv4_addresses": 189440,
+      "ipv4_records": 50,
+      "ipv6_prefix_records": 21,
+      "ipv6_records": 21
+    },
+    "CY": {
+      "asn_numbers": 185,
+      "asn_records": 185,
+      "ipv4_addresses": 1325120,
+      "ipv4_records": 567,
+      "ipv6_prefix_records": 387,
+      "ipv6_records": 387
+    },
+    "CZ": {
+      "asn_numbers": 719,
+      "asn_records": 719,
+      "ipv4_addresses": 9560768,
+      "ipv4_records": 1799,
+      "ipv6_prefix_records": 678,
+      "ipv6_records": 678
+    },
+    "DE": {
+      "asn_numbers": 3276,
+      "asn_records": 3276,
+      "ipv4_addresses": 126416960,
+      "ipv4_records": 10904,
+      "ipv6_prefix_records": 3125,
+      "ipv6_records": 3125
+    },
+    "DJ": {
+      "asn_numbers": 4,
+      "asn_records": 4,
+      "ipv4_addresses": 47360,
+      "ipv4_records": 8,
+      "ipv6_prefix_records": 4,
+      "ipv6_records": 4
+    },
+    "DK": {
+      "asn_numbers": 469,
+      "asn_records": 469,
+      "ipv4_addresses": 12007968,
+      "ipv4_records": 1523,
+      "ipv6_prefix_records": 413,
+      "ipv6_records": 413
+    },
+    "DM": {
+      "asn_numbers": 8,
+      "asn_records": 8,
+      "ipv4_addresses": 10496,
+      "ipv4_records": 13,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "DO": {
+      "asn_numbers": 250,
+      "asn_records": 250,
+      "ipv4_addresses": 1623296,
+      "ipv4_records": 167,
+      "ipv6_prefix_records": 221,
+      "ipv6_records": 221
+    },
+    "DZ": {
+      "asn_numbers": 15,
+      "asn_records": 15,
+      "ipv4_addresses": 4767232,
+      "ipv4_records": 36,
+      "ipv6_prefix_records": 9,
+      "ipv6_records": 9
+    },
+    "EC": {
+      "asn_numbers": 299,
+      "asn_records": 299,
+      "ipv4_addresses": 2728448,
+      "ipv4_records": 438,
+      "ipv6_prefix_records": 288,
+      "ipv6_records": 288
+    },
+    "EE": {
+      "asn_numbers": 241,
+      "asn_records": 241,
+      "ipv4_addresses": 1361448,
+      "ipv4_records": 502,
+      "ipv6_prefix_records": 168,
+      "ipv6_records": 168
+    },
+    "EG": {
+      "asn_numbers": 95,
+      "asn_records": 95,
+      "ipv4_addresses": 24152320,
+      "ipv4_records": 188,
+      "ipv6_prefix_records": 22,
+      "ipv6_records": 22
+    },
+    "ER": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 4096,
+      "ipv4_records": 1
+    },
+    "ES": {
+      "asn_numbers": 1178,
+      "asn_records": 1178,
+      "ipv4_addresses": 31918976,
+      "ipv4_records": 3803,
+      "ipv6_prefix_records": 886,
+      "ipv6_records": 886
+    },
+    "ET": {
+      "asn_numbers": 10,
+      "asn_records": 10,
+      "ipv4_addresses": 371200,
+      "ipv4_records": 18,
+      "ipv6_prefix_records": 7,
+      "ipv6_records": 7
+    },
+    "EU": {
+      "asn_numbers": 379,
+      "asn_records": 379,
+      "ipv4_addresses": 201984,
+      "ipv4_records": 9
+    },
+    "FI": {
+      "asn_numbers": 365,
+      "asn_records": 365,
+      "ipv4_addresses": 13934656,
+      "ipv4_records": 1096,
+      "ipv6_prefix_records": 309,
+      "ipv6_records": 309
+    },
+    "FJ": {
+      "asn_numbers": 20,
+      "asn_records": 20,
+      "ipv4_addresses": 144640,
+      "ipv4_records": 41,
+      "ipv6_prefix_records": 18,
+      "ipv6_records": 18
+    },
+    "FK": {
+      "asn_numbers": 2,
+      "asn_records": 2,
+      "ipv4_addresses": 7168,
+      "ipv4_records": 11
+    },
+    "FM": {
+      "asn_numbers": 6,
+      "asn_records": 6,
+      "ipv4_addresses": 8704,
+      "ipv4_records": 5,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "FO": {
+      "asn_numbers": 6,
+      "asn_records": 6,
+      "ipv4_addresses": 45056,
+      "ipv4_records": 14,
+      "ipv6_prefix_records": 4,
+      "ipv6_records": 4
+    },
+    "FR": {
+      "asn_numbers": 1906,
+      "asn_records": 1906,
+      "ipv4_addresses": 81598288,
+      "ipv4_records": 4641,
+      "ipv6_prefix_records": 1418,
+      "ipv6_records": 1418
+    },
+    "GA": {
+      "asn_numbers": 12,
+      "asn_records": 12,
+      "ipv4_addresses": 393728,
+      "ipv4_records": 24,
+      "ipv6_prefix_records": 9,
+      "ipv6_records": 9
+    },
+    "GB": {
+      "asn_numbers": 3165,
+      "asn_records": 3165,
+      "ipv4_addresses": 138985472,
+      "ipv4_records": 9159,
+      "ipv6_prefix_records": 2027,
+      "ipv6_records": 2027
+    },
+    "GD": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 11264,
+      "ipv4_records": 15,
+      "ipv6_prefix_records": 10,
+      "ipv6_records": 10
+    },
+    "GE": {
+      "asn_numbers": 178,
+      "asn_records": 178,
+      "ipv4_addresses": 1306944,
+      "ipv4_records": 337,
+      "ipv6_prefix_records": 82,
+      "ipv6_records": 82
+    },
+    "GF": {
+      "asn_numbers": 7,
+      "asn_records": 7,
+      "ipv4_addresses": 22528,
+      "ipv4_records": 6,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "GG": {
+      "asn_numbers": 12,
+      "asn_records": 12,
+      "ipv4_addresses": 83968,
+      "ipv4_records": 60,
+      "ipv6_prefix_records": 9,
+      "ipv6_records": 9
+    },
+    "GH": {
+      "asn_numbers": 122,
+      "asn_records": 122,
+      "ipv4_addresses": 2204160,
+      "ipv4_records": 157,
+      "ipv6_prefix_records": 59,
+      "ipv6_records": 59
+    },
+    "GI": {
+      "asn_numbers": 26,
+      "asn_records": 26,
+      "ipv4_addresses": 131584,
+      "ipv4_records": 75,
+      "ipv6_prefix_records": 13,
+      "ipv6_records": 13
+    },
+    "GL": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 34304,
+      "ipv4_records": 25,
+      "ipv6_prefix_records": 3,
+      "ipv6_records": 3
+    },
+    "GM": {
+      "asn_numbers": 12,
+      "asn_records": 12,
+      "ipv4_addresses": 274944,
+      "ipv4_records": 24,
+      "ipv6_prefix_records": 10,
+      "ipv6_records": 10
+    },
+    "GN": {
+      "asn_numbers": 20,
+      "asn_records": 20,
+      "ipv4_addresses": 40192,
+      "ipv4_records": 26,
+      "ipv6_prefix_records": 14,
+      "ipv6_records": 14
+    },
+    "GP": {
+      "asn_numbers": 10,
+      "asn_records": 10,
+      "ipv4_addresses": 124928,
+      "ipv4_records": 16,
+      "ipv6_prefix_records": 5,
+      "ipv6_records": 5
+    },
+    "GQ": {
+      "asn_numbers": 7,
+      "asn_records": 7,
+      "ipv4_addresses": 17920,
+      "ipv4_records": 10,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "GR": {
+      "asn_numbers": 262,
+      "asn_records": 262,
+      "ipv4_addresses": 5722240,
+      "ipv4_records": 458,
+      "ipv6_prefix_records": 107,
+      "ipv6_records": 107
+    },
+    "GS": {
+      "asn_numbers": 1,
+      "asn_records": 1
+    },
+    "GT": {
+      "asn_numbers": 103,
+      "asn_records": 103,
+      "ipv4_addresses": 655104,
+      "ipv4_records": 155,
+      "ipv6_prefix_records": 83,
+      "ipv6_records": 83
+    },
+    "GU": {
+      "asn_numbers": 10,
+      "asn_records": 10,
+      "ipv4_addresses": 218624,
+      "ipv4_records": 29,
+      "ipv6_prefix_records": 11,
+      "ipv6_records": 11
+    },
+    "GW": {
+      "asn_numbers": 3,
+      "asn_records": 3,
+      "ipv4_addresses": 6656,
+      "ipv4_records": 4,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "GY": {
+      "asn_numbers": 8,
+      "asn_records": 8,
+      "ipv4_addresses": 68864,
+      "ipv4_records": 14,
+      "ipv6_prefix_records": 8,
+      "ipv6_records": 8
+    },
+    "HK": {
+      "asn_numbers": 1400,
+      "asn_records": 1388,
+      "ipv4_addresses": 16191808,
+      "ipv4_records": 3435,
+      "ipv6_prefix_records": 954,
+      "ipv6_records": 954
+    },
+    "HN": {
+      "asn_numbers": 121,
+      "asn_records": 121,
+      "ipv4_addresses": 537088,
+      "ipv4_records": 193,
+      "ipv6_prefix_records": 120,
+      "ipv6_records": 120
+    },
+    "HR": {
+      "asn_numbers": 178,
+      "asn_records": 178,
+      "ipv4_addresses": 2356224,
+      "ipv4_records": 290,
+      "ipv6_prefix_records": 76,
+      "ipv6_records": 76
+    },
+    "HT": {
+      "asn_numbers": 13,
+      "asn_records": 13,
+      "ipv4_addresses": 154880,
+      "ipv4_records": 25,
+      "ipv6_prefix_records": 10,
+      "ipv6_records": 10
+    },
+    "HU": {
+      "asn_numbers": 308,
+      "asn_records": 308,
+      "ipv4_addresses": 5922048,
+      "ipv4_records": 918,
+      "ipv6_prefix_records": 173,
+      "ipv6_records": 173
+    },
+    "ID": {
+      "asn_numbers": 4144,
+      "asn_records": 731,
+      "ipv4_addresses": 17843968,
+      "ipv4_records": 6391,
+      "ipv6_prefix_records": 2883,
+      "ipv6_records": 2883
+    },
+    "IE": {
+      "asn_numbers": 292,
+      "asn_records": 292,
+      "ipv4_addresses": 9997376,
+      "ipv4_records": 739,
+      "ipv6_prefix_records": 214,
+      "ipv6_records": 214
+    },
+    "IL": {
+      "asn_numbers": 388,
+      "asn_records": 388,
+      "ipv4_addresses": 8067712,
+      "ipv4_records": 999,
+      "ipv6_prefix_records": 160,
+      "ipv6_records": 160
+    },
+    "IM": {
+      "asn_numbers": 27,
+      "asn_records": 27,
+      "ipv4_addresses": 134656,
+      "ipv4_records": 74,
+      "ipv6_prefix_records": 17,
+      "ipv6_records": 17
+    },
+    "IN": {
+      "asn_numbers": 6333,
+      "asn_records": 1432,
+      "ipv4_addresses": 42049024,
+      "ipv4_records": 9361,
+      "ipv6_prefix_records": 2955,
+      "ipv6_records": 2955
+    },
+    "IO": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 3072,
+      "ipv4_records": 2,
+      "ipv6_prefix_records": 1,
+      "ipv6_records": 1
+    },
+    "IQ": {
+      "asn_numbers": 202,
+      "asn_records": 202,
+      "ipv4_addresses": 452928,
+      "ipv4_records": 344,
+      "ipv6_prefix_records": 122,
+      "ipv6_records": 122
+    },
+    "IR": {
+      "asn_numbers": 861,
+      "asn_records": 861,
+      "ipv4_addresses": 10841088,
+      "ipv4_records": 1973,
+      "ipv6_prefix_records": 578,
+      "ipv6_records": 578
+    },
+    "IS": {
+      "asn_numbers": 86,
+      "asn_records": 86,
+      "ipv4_addresses": 922880,
+      "ipv4_records": 179,
+      "ipv6_prefix_records": 72,
+      "ipv6_records": 72
+    },
+    "IT": {
+      "asn_numbers": 1321,
+      "asn_records": 1321,
+      "ipv4_addresses": 54099840,
+      "ipv4_records": 3766,
+      "ipv6_prefix_records": 1068,
+      "ipv6_records": 1068
+    },
+    "JE": {
+      "asn_numbers": 13,
+      "asn_records": 13,
+      "ipv4_addresses": 156416,
+      "ipv4_records": 49,
+      "ipv6_prefix_records": 11,
+      "ipv6_records": 11
+    },
+    "JM": {
+      "asn_numbers": 16,
+      "asn_records": 16,
+      "ipv4_addresses": 225536,
+      "ipv4_records": 55,
+      "ipv6_prefix_records": 10,
+      "ipv6_records": 10
+    },
+    "JO": {
+      "asn_numbers": 58,
+      "asn_records": 58,
+      "ipv4_addresses": 648192,
+      "ipv4_records": 129,
+      "ipv6_prefix_records": 40,
+      "ipv6_records": 40
+    },
+    "JP": {
+      "asn_numbers": 1305,
+      "asn_records": 283,
+      "ipv4_addresses": 188720448,
+      "ipv4_records": 4808,
+      "ipv6_prefix_records": 788,
+      "ipv6_records": 788
+    },
+    "KE": {
+      "asn_numbers": 284,
+      "asn_records": 284,
+      "ipv4_addresses": 6268160,
+      "ipv4_records": 410,
+      "ipv6_prefix_records": 186,
+      "ipv6_records": 186
+    },
+    "KG": {
+      "asn_numbers": 71,
+      "asn_records": 71,
+      "ipv4_addresses": 292864,
+      "ipv4_records": 128,
+      "ipv6_prefix_records": 32,
+      "ipv6_records": 32
+    },
+    "KH": {
+      "asn_numbers": 139,
+      "asn_records": 139,
+      "ipv4_addresses": 439808,
+      "ipv4_records": 281,
+      "ipv6_prefix_records": 91,
+      "ipv6_records": 91
+    },
+    "KI": {
+      "asn_numbers": 6,
+      "asn_records": 6,
+      "ipv4_addresses": 4352,
+      "ipv4_records": 6,
+      "ipv6_prefix_records": 4,
+      "ipv6_records": 4
+    },
+    "KM": {
+      "asn_numbers": 4,
+      "asn_records": 4,
+      "ipv4_addresses": 8448,
+      "ipv4_records": 6,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "KN": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 24064,
+      "ipv4_records": 23,
+      "ipv6_prefix_records": 5,
+      "ipv6_records": 5
+    },
+    "KP": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 1024,
+      "ipv4_records": 1
+    },
+    "KR": {
+      "asn_numbers": 1189,
+      "asn_records": 176,
+      "ipv4_addresses": 112499008,
+      "ipv4_records": 2432,
+      "ipv6_prefix_records": 182,
+      "ipv6_records": 182
+    },
+    "KW": {
+      "asn_numbers": 85,
+      "asn_records": 85,
+      "ipv4_addresses": 1903360,
+      "ipv4_records": 137,
+      "ipv6_prefix_records": 35,
+      "ipv6_records": 35
+    },
+    "KY": {
+      "asn_numbers": 18,
+      "asn_records": 18,
+      "ipv4_addresses": 91136,
+      "ipv4_records": 37,
+      "ipv6_prefix_records": 5,
+      "ipv6_records": 5
+    },
+    "KZ": {
+      "asn_numbers": 270,
+      "asn_records": 270,
+      "ipv4_addresses": 3387392,
+      "ipv4_records": 696,
+      "ipv6_prefix_records": 97,
+      "ipv6_records": 97
+    },
+    "LA": {
+      "asn_numbers": 43,
+      "asn_records": 43,
+      "ipv4_addresses": 98880,
+      "ipv4_records": 62,
+      "ipv6_prefix_records": 28,
+      "ipv6_records": 28
+    },
+    "LB": {
+      "asn_numbers": 170,
+      "asn_records": 170,
+      "ipv4_addresses": 568448,
+      "ipv4_records": 253,
+      "ipv6_prefix_records": 110,
+      "ipv6_records": 110
+    },
+    "LC": {
+      "asn_numbers": 7,
+      "asn_records": 7,
+      "ipv4_addresses": 22016,
+      "ipv4_records": 21,
+      "ipv6_prefix_records": 4,
+      "ipv6_records": 4
+    },
+    "LI": {
+      "asn_numbers": 30,
+      "asn_records": 30,
+      "ipv4_addresses": 104448,
+      "ipv4_records": 61,
+      "ipv6_prefix_records": 29,
+      "ipv6_records": 29
+    },
+    "LK": {
+      "asn_numbers": 33,
+      "asn_records": 33,
+      "ipv4_addresses": 563968,
+      "ipv4_records": 83,
+      "ipv6_prefix_records": 26,
+      "ipv6_records": 26
+    },
+    "LR": {
+      "asn_numbers": 18,
+      "asn_records": 18,
+      "ipv4_addresses": 40192,
+      "ipv4_records": 20,
+      "ipv6_prefix_records": 8,
+      "ipv6_records": 8
+    },
+    "LS": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 121344,
+      "ipv4_records": 20,
+      "ipv6_prefix_records": 8,
+      "ipv6_records": 8
+    },
+    "LT": {
+      "asn_numbers": 220,
+      "asn_records": 220,
+      "ipv4_addresses": 4163072,
+      "ipv4_records": 1438,
+      "ipv6_prefix_records": 358,
+      "ipv6_records": 358
+    },
+    "LU": {
+      "asn_numbers": 130,
+      "asn_records": 130,
+      "ipv4_addresses": 1848320,
+      "ipv4_records": 552,
+      "ipv6_prefix_records": 108,
+      "ipv6_records": 108
+    },
+    "LV": {
+      "asn_numbers": 331,
+      "asn_records": 331,
+      "ipv4_addresses": 1848320,
+      "ipv4_records": 455,
+      "ipv6_prefix_records": 93,
+      "ipv6_records": 93
+    },
+    "LY": {
+      "asn_numbers": 34,
+      "asn_records": 34,
+      "ipv4_addresses": 463104,
+      "ipv4_records": 74,
+      "ipv6_prefix_records": 18,
+      "ipv6_records": 18
+    },
+    "MA": {
+      "asn_numbers": 39,
+      "asn_records": 39,
+      "ipv4_addresses": 12274176,
+      "ipv4_records": 78,
+      "ipv6_prefix_records": 28,
+      "ipv6_records": 28
+    },
+    "MC": {
+      "asn_numbers": 5,
+      "asn_records": 5,
+      "ipv4_addresses": 65792,
+      "ipv4_records": 28,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "MD": {
+      "asn_numbers": 207,
+      "asn_records": 207,
+      "ipv4_addresses": 1260544,
+      "ipv4_records": 425,
+      "ipv6_prefix_records": 216,
+      "ipv6_records": 216
+    },
+    "ME": {
+      "asn_numbers": 30,
+      "asn_records": 30,
+      "ipv4_addresses": 192000,
+      "ipv4_records": 41,
+      "ipv6_prefix_records": 20,
+      "ipv6_records": 20
+    },
+    "MF": {
+      "asn_numbers": 6,
+      "asn_records": 6,
+      "ipv4_addresses": 3584,
+      "ipv4_records": 7,
+      "ipv6_prefix_records": 4,
+      "ipv6_records": 4
+    },
+    "MG": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 579840,
+      "ipv4_records": 27,
+      "ipv6_prefix_records": 9,
+      "ipv6_records": 9
+    },
+    "MH": {
+      "asn_numbers": 10,
+      "asn_records": 10,
+      "ipv4_addresses": 30976,
+      "ipv4_records": 8,
+      "ipv6_prefix_records": 4,
+      "ipv6_records": 4
+    },
+    "MK": {
+      "asn_numbers": 68,
+      "asn_records": 68,
+      "ipv4_addresses": 685568,
+      "ipv4_records": 147,
+      "ipv6_prefix_records": 42,
+      "ipv6_records": 42
+    },
+    "ML": {
+      "asn_numbers": 13,
+      "asn_records": 13,
+      "ipv4_addresses": 92928,
+      "ipv4_records": 28,
+      "ipv6_prefix_records": 9,
+      "ipv6_records": 9
+    },
+    "MM": {
+      "asn_numbers": 171,
+      "asn_records": 171,
+      "ipv4_addresses": 247296,
+      "ipv4_records": 237,
+      "ipv6_prefix_records": 132,
+      "ipv6_records": 132
+    },
+    "MN": {
+      "asn_numbers": 75,
+      "asn_records": 75,
+      "ipv4_addresses": 180992,
+      "ipv4_records": 138,
+      "ipv6_prefix_records": 56,
+      "ipv6_records": 56
+    },
+    "MO": {
+      "asn_numbers": 14,
+      "asn_records": 14,
+      "ipv4_addresses": 339712,
+      "ipv4_records": 39,
+      "ipv6_prefix_records": 11,
+      "ipv6_records": 11
+    },
+    "MP": {
+      "asn_numbers": 2,
+      "asn_records": 2,
+      "ipv4_addresses": 16128,
+      "ipv4_records": 8,
+      "ipv6_prefix_records": 1,
+      "ipv6_records": 1
+    },
+    "MQ": {
+      "asn_numbers": 8,
+      "asn_records": 8,
+      "ipv4_addresses": 134656,
+      "ipv4_records": 22,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "MR": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 51712,
+      "ipv4_records": 19,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "MS": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 1280,
+      "ipv4_records": 2
+    },
+    "MT": {
+      "asn_numbers": 53,
+      "asn_records": 53,
+      "ipv4_addresses": 675200,
+      "ipv4_records": 121,
+      "ipv6_prefix_records": 26,
+      "ipv6_records": 26
+    },
+    "MU": {
+      "asn_numbers": 49,
+      "asn_records": 49,
+      "ipv4_addresses": 3698944,
+      "ipv4_records": 107,
+      "ipv6_prefix_records": 33,
+      "ipv6_records": 33
+    },
+    "MV": {
+      "asn_numbers": 19,
+      "asn_records": 19,
+      "ipv4_addresses": 93952,
+      "ipv4_records": 46,
+      "ipv6_prefix_records": 15,
+      "ipv6_records": 15
+    },
+    "MW": {
+      "asn_numbers": 36,
+      "asn_records": 36,
+      "ipv4_addresses": 556544,
+      "ipv4_records": 51,
+      "ipv6_prefix_records": 33,
+      "ipv6_records": 33
+    },
+    "MX": {
+      "asn_numbers": 823,
+      "asn_records": 823,
+      "ipv4_addresses": 28969216,
+      "ipv4_records": 1404,
+      "ipv6_prefix_records": 625,
+      "ipv6_records": 625
+    },
+    "MY": {
+      "asn_numbers": 407,
+      "asn_records": 405,
+      "ipv4_addresses": 6702080,
+      "ipv4_records": 915,
+      "ipv6_prefix_records": 343,
+      "ipv6_records": 343
+    },
+    "MZ": {
+      "asn_numbers": 36,
+      "asn_records": 36,
+      "ipv4_addresses": 450560,
+      "ipv4_records": 60,
+      "ipv6_prefix_records": 19,
+      "ipv6_records": 19
+    },
+    "NA": {
+      "asn_numbers": 21,
+      "asn_records": 21,
+      "ipv4_addresses": 484096,
+      "ipv4_records": 43,
+      "ipv6_prefix_records": 11,
+      "ipv6_records": 11
+    },
+    "NC": {
+      "asn_numbers": 19,
+      "asn_records": 19,
+      "ipv4_addresses": 161536,
+      "ipv4_records": 46,
+      "ipv6_prefix_records": 14,
+      "ipv6_records": 14
+    },
+    "NE": {
+      "asn_numbers": 12,
+      "asn_records": 12,
+      "ipv4_addresses": 48128,
+      "ipv4_records": 15,
+      "ipv6_prefix_records": 8,
+      "ipv6_records": 8
+    },
+    "NF": {
+      "asn_numbers": 2,
+      "asn_records": 2,
+      "ipv4_addresses": 768,
+      "ipv4_records": 2,
+      "ipv6_prefix_records": 1,
+      "ipv6_records": 1
+    },
+    "NG": {
+      "asn_numbers": 301,
+      "asn_records": 301,
+      "ipv4_addresses": 3216384,
+      "ipv4_records": 417,
+      "ipv6_prefix_records": 137,
+      "ipv6_records": 137
+    },
+    "NI": {
+      "asn_numbers": 34,
+      "asn_records": 34,
+      "ipv4_addresses": 411136,
+      "ipv4_records": 53,
+      "ipv6_prefix_records": 24,
+      "ipv6_records": 24
+    },
+    "NL": {
+      "asn_numbers": 1617,
+      "asn_records": 1617,
+      "ipv4_addresses": 47987232,
+      "ipv4_records": 6256,
+      "ipv6_prefix_records": 1938,
+      "ipv6_records": 1938
+    },
+    "NO": {
+      "asn_numbers": 412,
+      "asn_records": 412,
+      "ipv4_addresses": 15534864,
+      "ipv4_records": 1339,
+      "ipv6_prefix_records": 459,
+      "ipv6_records": 459
+    },
+    "NP": {
+      "asn_numbers": 209,
+      "asn_records": 208,
+      "ipv4_addresses": 586240,
+      "ipv4_records": 285,
+      "ipv6_prefix_records": 168,
+      "ipv6_records": 168
+    },
+    "NR": {
+      "asn_numbers": 5,
+      "asn_records": 4,
+      "ipv4_addresses": 10240,
+      "ipv4_records": 7,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "NU": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 2048,
+      "ipv4_records": 2,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "NZ": {
+      "asn_numbers": 701,
+      "asn_records": 683,
+      "ipv4_addresses": 6530816,
+      "ipv4_records": 1464,
+      "ipv6_prefix_records": 440,
+      "ipv6_records": 440
+    },
+    "OM": {
+      "asn_numbers": 25,
+      "asn_records": 25,
+      "ipv4_addresses": 951872,
+      "ipv4_records": 78,
+      "ipv6_prefix_records": 24,
+      "ipv6_records": 24
+    },
+    "PA": {
+      "asn_numbers": 154,
+      "asn_records": 154,
+      "ipv4_addresses": 2188800,
+      "ipv4_records": 186,
+      "ipv6_prefix_records": 86,
+      "ipv6_records": 86
+    },
+    "PE": {
+      "asn_numbers": 273,
+      "asn_records": 273,
+      "ipv4_addresses": 3250688,
+      "ipv4_records": 270,
+      "ipv6_prefix_records": 233,
+      "ipv6_records": 233
+    },
+    "PF": {
+      "asn_numbers": 6,
+      "asn_records": 6,
+      "ipv4_addresses": 75520,
+      "ipv4_records": 19,
+      "ipv6_prefix_records": 7,
+      "ipv6_records": 7
+    },
+    "PG": {
+      "asn_numbers": 42,
+      "asn_records": 41,
+      "ipv4_addresses": 67840,
+      "ipv4_records": 65,
+      "ipv6_prefix_records": 26,
+      "ipv6_records": 26
+    },
+    "PH": {
+      "asn_numbers": 673,
+      "asn_records": 661,
+      "ipv4_addresses": 6267712,
+      "ipv4_records": 924,
+      "ipv6_prefix_records": 400,
+      "ipv6_records": 400
+    },
+    "PK": {
+      "asn_numbers": 478,
+      "asn_records": 478,
+      "ipv4_addresses": 5622272,
+      "ipv4_records": 838,
+      "ipv6_prefix_records": 359,
+      "ipv6_records": 359
+    },
+    "PL": {
+      "asn_numbers": 2471,
+      "asn_records": 2471,
+      "ipv4_addresses": 20079560,
+      "ipv4_records": 4314,
+      "ipv6_prefix_records": 988,
+      "ipv6_records": 988
+    },
+    "PM": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 4608,
+      "ipv4_records": 2,
+      "ipv6_prefix_records": 1,
+      "ipv6_records": 1
+    },
+    "PR": {
+      "asn_numbers": 122,
+      "asn_records": 122,
+      "ipv4_addresses": 878848,
+      "ipv4_records": 274,
+      "ipv6_prefix_records": 74,
+      "ipv6_records": 74
+    },
+    "PS": {
+      "asn_numbers": 69,
+      "asn_records": 69,
+      "ipv4_addresses": 873728,
+      "ipv4_records": 250,
+      "ipv6_prefix_records": 46,
+      "ipv6_records": 46
+    },
+    "PT": {
+      "asn_numbers": 166,
+      "asn_records": 166,
+      "ipv4_addresses": 6693408,
+      "ipv4_records": 442,
+      "ipv6_prefix_records": 120,
+      "ipv6_records": 120
+    },
+    "PW": {
+      "asn_numbers": 4,
+      "asn_records": 4,
+      "ipv4_addresses": 6144,
+      "ipv4_records": 4,
+      "ipv6_prefix_records": 3,
+      "ipv6_records": 3
+    },
+    "PY": {
+      "asn_numbers": 122,
+      "asn_records": 122,
+      "ipv4_addresses": 1153536,
+      "ipv4_records": 152,
+      "ipv6_prefix_records": 110,
+      "ipv6_records": 110
+    },
+    "QA": {
+      "asn_numbers": 32,
+      "asn_records": 32,
+      "ipv4_addresses": 856192,
+      "ipv4_records": 53,
+      "ipv6_prefix_records": 23,
+      "ipv6_records": 23
+    },
+    "RE": {
+      "asn_numbers": 5,
+      "asn_records": 5,
+      "ipv4_addresses": 409856,
+      "ipv4_records": 25,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "RO": {
+      "asn_numbers": 1086,
+      "asn_records": 1086,
+      "ipv4_addresses": 7866752,
+      "ipv4_records": 2860,
+      "ipv6_prefix_records": 271,
+      "ipv6_records": 271
+    },
+    "RS": {
+      "asn_numbers": 201,
+      "asn_records": 201,
+      "ipv4_addresses": 2314752,
+      "ipv4_records": 436,
+      "ipv6_prefix_records": 93,
+      "ipv6_records": 93
+    },
+    "RU": {
+      "asn_numbers": 5785,
+      "asn_records": 5785,
+      "ipv4_addresses": 45295680,
+      "ipv4_records": 11493,
+      "ipv6_prefix_records": 2182,
+      "ipv6_records": 2182
+    },
+    "RW": {
+      "asn_numbers": 33,
+      "asn_records": 33,
+      "ipv4_addresses": 282368,
+      "ipv4_records": 32,
+      "ipv6_prefix_records": 22,
+      "ipv6_records": 22
+    },
+    "SA": {
+      "asn_numbers": 202,
+      "asn_records": 202,
+      "ipv4_addresses": 11237696,
+      "ipv4_records": 627,
+      "ipv6_prefix_records": 126,
+      "ipv6_records": 126
+    },
+    "SB": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 14336,
+      "ipv4_records": 12,
+      "ipv6_prefix_records": 8,
+      "ipv6_records": 8
+    },
+    "SC": {
+      "asn_numbers": 94,
+      "asn_records": 94,
+      "ipv4_addresses": 8986368,
+      "ipv4_records": 880,
+      "ipv6_prefix_records": 728,
+      "ipv6_records": 728
+    },
+    "SD": {
+      "asn_numbers": 13,
+      "asn_records": 13,
+      "ipv4_addresses": 1891072,
+      "ipv4_records": 35,
+      "ipv6_prefix_records": 11,
+      "ipv6_records": 11
+    },
+    "SE": {
+      "asn_numbers": 864,
+      "asn_records": 864,
+      "ipv4_addresses": 31431456,
+      "ipv4_records": 2119,
+      "ipv6_prefix_records": 862,
+      "ipv6_records": 862
+    },
+    "SG": {
+      "asn_numbers": 729,
+      "asn_records": 721,
+      "ipv4_addresses": 29485632,
+      "ipv4_records": 1912,
+      "ipv6_prefix_records": 535,
+      "ipv6_records": 535
+    },
+    "SH": {
+      "asn_numbers": 1,
+      "asn_records": 1
+    },
+    "SI": {
+      "asn_numbers": 309,
+      "asn_records": 309,
+      "ipv4_addresses": 2684928,
+      "ipv4_records": 547,
+      "ipv6_prefix_records": 149,
+      "ipv6_records": 149
+    },
+    "SK": {
+      "asn_numbers": 226,
+      "asn_records": 226,
+      "ipv4_addresses": 2684416,
+      "ipv4_records": 439,
+      "ipv6_prefix_records": 149,
+      "ipv6_records": 149
+    },
+    "SL": {
+      "asn_numbers": 21,
+      "asn_records": 21,
+      "ipv4_addresses": 85760,
+      "ipv4_records": 30,
+      "ipv6_prefix_records": 10,
+      "ipv6_records": 10
+    },
+    "SM": {
+      "asn_numbers": 14,
+      "asn_records": 14,
+      "ipv4_addresses": 43008,
+      "ipv4_records": 26,
+      "ipv6_prefix_records": 14,
+      "ipv6_records": 14
+    },
+    "SN": {
+      "asn_numbers": 22,
+      "asn_records": 22,
+      "ipv4_addresses": 406272,
+      "ipv4_records": 40,
+      "ipv6_prefix_records": 13,
+      "ipv6_records": 13
+    },
+    "SO": {
+      "asn_numbers": 24,
+      "asn_records": 24,
+      "ipv4_addresses": 51968,
+      "ipv4_records": 30,
+      "ipv6_prefix_records": 15,
+      "ipv6_records": 15
+    },
+    "SR": {
+      "asn_numbers": 7,
+      "asn_records": 7,
+      "ipv4_addresses": 82688,
+      "ipv4_records": 15,
+      "ipv6_prefix_records": 5,
+      "ipv6_records": 5
+    },
+    "SS": {
+      "asn_numbers": 23,
+      "asn_records": 23,
+      "ipv4_addresses": 26368,
+      "ipv4_records": 29,
+      "ipv6_prefix_records": 10,
+      "ipv6_records": 10
+    },
+    "ST": {
+      "asn_numbers": 2,
+      "asn_records": 2,
+      "ipv4_addresses": 12288,
+      "ipv4_records": 5,
+      "ipv6_prefix_records": 1,
+      "ipv6_records": 1
+    },
+    "SV": {
+      "asn_numbers": 55,
+      "asn_records": 55,
+      "ipv4_addresses": 664832,
+      "ipv4_records": 84,
+      "ipv6_prefix_records": 46,
+      "ipv6_records": 46
+    },
+    "SX": {
+      "asn_numbers": 4,
+      "asn_records": 4,
+      "ipv4_addresses": 34304,
+      "ipv4_records": 13,
+      "ipv6_prefix_records": 7,
+      "ipv6_records": 7
+    },
+    "SY": {
+      "asn_numbers": 17,
+      "asn_records": 17,
+      "ipv4_addresses": 1278720,
+      "ipv4_records": 206,
+      "ipv6_prefix_records": 37,
+      "ipv6_records": 37
+    },
+    "SZ": {
+      "asn_numbers": 14,
+      "asn_records": 14,
+      "ipv4_addresses": 55296,
+      "ipv4_records": 27,
+      "ipv6_prefix_records": 10,
+      "ipv6_records": 10
+    },
+    "TC": {
+      "asn_numbers": 2,
+      "asn_records": 2,
+      "ipv4_addresses": 10496,
+      "ipv4_records": 7,
+      "ipv6_prefix_records": 1,
+      "ipv6_records": 1
+    },
+    "TD": {
+      "asn_numbers": 17,
+      "asn_records": 17,
+      "ipv4_addresses": 25600,
+      "ipv4_records": 19,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "TG": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 354816,
+      "ipv4_records": 17,
+      "ipv6_prefix_records": 9,
+      "ipv6_records": 9
+    },
+    "TH": {
+      "asn_numbers": 622,
+      "asn_records": 615,
+      "ipv4_addresses": 8931840,
+      "ipv4_records": 1201,
+      "ipv6_prefix_records": 243,
+      "ipv6_records": 243
+    },
+    "TJ": {
+      "asn_numbers": 45,
+      "asn_records": 45,
+      "ipv4_addresses": 86336,
+      "ipv4_records": 72,
+      "ipv6_prefix_records": 25,
+      "ipv6_records": 25
+    },
+    "TK": {
+      "asn_numbers": 3,
+      "asn_records": 3,
+      "ipv4_addresses": 3072,
+      "ipv4_records": 5,
+      "ipv6_prefix_records": 5,
+      "ipv6_records": 5
+    },
+    "TL": {
+      "asn_numbers": 20,
+      "asn_records": 19,
+      "ipv4_addresses": 28416,
+      "ipv4_records": 38,
+      "ipv6_prefix_records": 15,
+      "ipv6_records": 15
+    },
+    "TM": {
+      "asn_numbers": 9,
+      "asn_records": 9,
+      "ipv4_addresses": 22336,
+      "ipv4_records": 11,
+      "ipv6_prefix_records": 3,
+      "ipv6_records": 3
+    },
+    "TN": {
+      "asn_numbers": 30,
+      "asn_records": 30,
+      "ipv4_addresses": 7877632,
+      "ipv4_records": 45,
+      "ipv6_prefix_records": 12,
+      "ipv6_records": 12
+    },
+    "TO": {
+      "asn_numbers": 5,
+      "asn_records": 5,
+      "ipv4_addresses": 11520,
+      "ipv4_records": 11,
+      "ipv6_prefix_records": 5,
+      "ipv6_records": 5
+    },
+    "TR": {
+      "asn_numbers": 1116,
+      "asn_records": 1116,
+      "ipv4_addresses": 16830720,
+      "ipv4_records": 2052,
+      "ipv6_prefix_records": 669,
+      "ipv6_records": 669
+    },
+    "TT": {
+      "asn_numbers": 17,
+      "asn_records": 17,
+      "ipv4_addresses": 543744,
+      "ipv4_records": 64,
+      "ipv6_prefix_records": 16,
+      "ipv6_records": 16
+    },
+    "TV": {
+      "asn_numbers": 3,
+      "asn_records": 3,
+      "ipv4_addresses": 8192,
+      "ipv4_records": 2,
+      "ipv6_prefix_records": 2,
+      "ipv6_records": 2
+    },
+    "TW": {
+      "asn_numbers": 481,
+      "asn_records": 193,
+      "ipv4_addresses": 35743488,
+      "ipv4_records": 1087,
+      "ipv6_prefix_records": 327,
+      "ipv6_records": 327
+    },
+    "TZ": {
+      "asn_numbers": 126,
+      "asn_records": 126,
+      "ipv4_addresses": 1091072,
+      "ipv4_records": 204,
+      "ipv6_prefix_records": 85,
+      "ipv6_records": 85
+    },
+    "UA": {
+      "asn_numbers": 2016,
+      "asn_records": 2016,
+      "ipv4_addresses": 9082496,
+      "ipv4_records": 2897,
+      "ipv6_prefix_records": 626,
+      "ipv6_records": 626
+    },
+    "UG": {
+      "asn_numbers": 68,
+      "asn_records": 68,
+      "ipv4_addresses": 1426432,
+      "ipv4_records": 113,
+      "ipv6_prefix_records": 39,
+      "ipv6_records": 39
+    },
+    "US": {
+      "asn_numbers": 32432,
+      "asn_records": 30165,
+      "ipv4_addresses": 1606263200,
+      "ipv4_records": 70590,
+      "ipv6_prefix_records": 10966,
+      "ipv6_records": 10966
+    },
+    "UY": {
+      "asn_numbers": 53,
+      "asn_records": 53,
+      "ipv4_addresses": 2516992,
+      "ipv4_records": 93,
+      "ipv6_prefix_records": 45,
+      "ipv6_records": 45
+    },
+    "UZ": {
+      "asn_numbers": 133,
+      "asn_records": 133,
+      "ipv4_addresses": 338176,
+      "ipv4_records": 229,
+      "ipv6_prefix_records": 49,
+      "ipv6_records": 49
+    },
+    "VA": {
+      "asn_numbers": 4,
+      "asn_records": 4,
+      "ipv4_addresses": 10752,
+      "ipv4_records": 4,
+      "ipv6_prefix_records": 3,
+      "ipv6_records": 3
+    },
+    "VC": {
+      "asn_numbers": 6,
+      "asn_records": 6,
+      "ipv4_addresses": 10496,
+      "ipv4_records": 12,
+      "ipv6_prefix_records": 3,
+      "ipv6_records": 3
+    },
+    "VE": {
+      "asn_numbers": 310,
+      "asn_records": 310,
+      "ipv4_addresses": 6708736,
+      "ipv4_records": 261,
+      "ipv6_prefix_records": 245,
+      "ipv6_records": 245
+    },
+    "VG": {
+      "asn_numbers": 52,
+      "asn_records": 52,
+      "ipv4_addresses": 1107456,
+      "ipv4_records": 203,
+      "ipv6_prefix_records": 48,
+      "ipv6_records": 48
+    },
+    "VI": {
+      "asn_numbers": 12,
+      "asn_records": 12,
+      "ipv4_addresses": 130304,
+      "ipv4_records": 24,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "VN": {
+      "asn_numbers": 1065,
+      "asn_records": 148,
+      "ipv4_addresses": 16504320,
+      "ipv4_records": 1669,
+      "ipv6_prefix_records": 975,
+      "ipv6_records": 975
+    },
+    "VU": {
+      "asn_numbers": 14,
+      "asn_records": 14,
+      "ipv4_addresses": 16960,
+      "ipv4_records": 22,
+      "ipv6_prefix_records": 12,
+      "ipv6_records": 12
+    },
+    "WF": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 3584,
+      "ipv4_records": 3,
+      "ipv6_prefix_records": 1,
+      "ipv6_records": 1
+    },
+    "WS": {
+      "asn_numbers": 11,
+      "asn_records": 11,
+      "ipv4_addresses": 19968,
+      "ipv4_records": 16,
+      "ipv6_prefix_records": 8,
+      "ipv6_records": 8
+    },
+    "YE": {
+      "asn_numbers": 6,
+      "asn_records": 6,
+      "ipv4_addresses": 233472,
+      "ipv4_records": 30,
+      "ipv6_prefix_records": 6,
+      "ipv6_records": 6
+    },
+    "YT": {
+      "asn_numbers": 1,
+      "asn_records": 1,
+      "ipv4_addresses": 1024,
+      "ipv4_records": 1
+    },
+    "ZA": {
+      "asn_numbers": 859,
+      "asn_records": 859,
+      "ipv4_addresses": 27183104,
+      "ipv4_records": 2132,
+      "ipv6_prefix_records": 551,
+      "ipv6_records": 551
+    },
+    "ZM": {
+      "asn_numbers": 25,
+      "asn_records": 25,
+      "ipv4_addresses": 1652992,
+      "ipv4_records": 44,
+      "ipv6_prefix_records": 15,
+      "ipv6_records": 15
+    },
+    "ZW": {
+      "asn_numbers": 33,
+      "asn_records": 33,
+      "ipv4_addresses": 105728,
+      "ipv4_records": 44,
+      "ipv6_prefix_records": 21,
+      "ipv6_records": 21
+    }
+  },
+  "registries": {
+    "afrinic": {
+      "asn_numbers": 2798,
+      "asn_records": 2798,
+      "ipv4_addresses": 116151808,
+      "ipv4_records": 5539,
+      "ipv6_prefix_records": 1695,
+      "ipv6_records": 1695
+    },
+    "apnic": {
+      "asn_numbers": 31554,
+      "asn_records": 14067,
+      "ipv4_addresses": 889101248,
+      "ipv4_records": 58502,
+      "ipv6_prefix_records": 17401,
+      "ipv6_records": 17401
+    },
+    "arin": {
+      "asn_numbers": 34395,
+      "asn_records": 32068,
+      "ipv4_addresses": 1644192000,
+      "ipv4_records": 77395,
+      "ipv6_prefix_records": 11674,
+      "ipv6_records": 11674
+    },
+    "lacnic": {
+      "asn_numbers": 14469,
+      "asn_records": 14469,
+      "ipv4_addresses": 181536000,
+      "ipv4_records": 20478,
+      "ipv6_prefix_records": 13643,
+      "ipv6_records": 13643
+    },
+    "ripencc": {
+      "asn_numbers": 40316,
+      "asn_records": 40316,
+      "ipv4_addresses": 856733088,
+      "ipv4_records": 101098,
+      "ipv6_prefix_records": 26883,
+      "ipv6_records": 26883
+    }
+  },
+  "scope": "Registration statistics only; counts of records/allocations, not unique routable space, physical location or IP-to-ASN mapping.",
+  "sha256": "85bafb32cabc48eee57fad4e9e49e3277e8c4926d908808a6e62fe68cccfb918",
+  "source": "https://ftp.ripe.net/pub/stats/ripencc/nro-stats/latest/nro-delegated-stats",
+  "status": "ok",
+  "unknown_registration": {
+    "ipv6_prefix_records": 1,
+    "ipv6_records": 1
+  }
+}

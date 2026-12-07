@@ -1,0 +1,20 @@
+[
+  "full:device.autopatch.microsoft.com",
+  "full:devicelistenerprod.microsoft.com",
+  "full:devicelistenprod.eudb.microsoft.com",
+  "full:emdl.ws.microsoft.com",
+  "full:mmdcustomer.microsoft.com",
+  "full:mmdls.microsoft.com",
+  "full:services.autopatch.microsoft.com",
+  "full:time.windows.com",
+  "full:tsfe.trafficshaping.dsp.mp.microsoft.com",
+  "full:v10.events.data.microsoft.com",
+  "full:watson.telemetry.microsoft.com",
+  "regexp:^.+\\.delivery\\.mp\\.microsoft\\.com$",
+  "regexp:^.+\\.dl\\.delivery\\.mp\\.microsoft\\.com$",
+  "regexp:^.+\\.do\\.dsp\\.mp\\.microsoft\\.com$",
+  "regexp:^.+\\.download\\.windowsupdate\\.com$",
+  "regexp:^.+\\.prod\\.do\\.dsp\\.mp\\.microsoft\\.com$",
+  "regexp:^.+\\.update\\.microsoft\\.com$",
+  "regexp:^.+\\.windowsupdate\\.com$"
+]

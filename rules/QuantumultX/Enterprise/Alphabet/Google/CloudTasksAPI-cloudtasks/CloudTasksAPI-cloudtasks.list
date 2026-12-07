@@ -1,0 +1,2 @@
+host,cloudtasks.googleapis.com,proxy
+host,cloudtasks.mtls.googleapis.com,proxy

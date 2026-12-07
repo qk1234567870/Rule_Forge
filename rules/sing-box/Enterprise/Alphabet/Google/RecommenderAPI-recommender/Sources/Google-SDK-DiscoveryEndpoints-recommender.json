@@ -1,0 +1,47 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "recommender.asia-south1.rep.googleapis.com",
+        "recommender.asia-south2.rep.googleapis.com",
+        "recommender.ca.rep.googleapis.com",
+        "recommender.ch.rep.googleapis.com",
+        "recommender.eu.rep.googleapis.com",
+        "recommender.europe-central2.rep.googleapis.com",
+        "recommender.europe-north1.rep.googleapis.com",
+        "recommender.europe-north2.rep.googleapis.com",
+        "recommender.europe-southwest1.rep.googleapis.com",
+        "recommender.europe-west1.rep.googleapis.com",
+        "recommender.europe-west10.rep.googleapis.com",
+        "recommender.europe-west12.rep.googleapis.com",
+        "recommender.europe-west3.rep.googleapis.com",
+        "recommender.europe-west4.rep.googleapis.com",
+        "recommender.europe-west5.rep.googleapis.com",
+        "recommender.europe-west6.rep.googleapis.com",
+        "recommender.europe-west8.rep.googleapis.com",
+        "recommender.europe-west9.rep.googleapis.com",
+        "recommender.googleapis.com",
+        "recommender.in.rep.googleapis.com",
+        "recommender.me-central2.rep.googleapis.com",
+        "recommender.mtls.googleapis.com",
+        "recommender.northamerica-northeast1.rep.googleapis.com",
+        "recommender.northamerica-northeast2.rep.googleapis.com",
+        "recommender.sa.rep.googleapis.com",
+        "recommender.us-central1.rep.googleapis.com",
+        "recommender.us-central2.rep.googleapis.com",
+        "recommender.us-east1.rep.googleapis.com",
+        "recommender.us-east4.rep.googleapis.com",
+        "recommender.us-east5.rep.googleapis.com",
+        "recommender.us-east7.rep.googleapis.com",
+        "recommender.us-south1.rep.googleapis.com",
+        "recommender.us-west1.rep.googleapis.com",
+        "recommender.us-west2.rep.googleapis.com",
+        "recommender.us-west3.rep.googleapis.com",
+        "recommender.us-west4.rep.googleapis.com",
+        "recommender.us-west8.rep.googleapis.com",
+        "recommender.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

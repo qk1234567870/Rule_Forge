@@ -1,0 +1,48 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "application-autoscaling.af-south-1.amazonaws.com",
+        "application-autoscaling.ap-east-1.amazonaws.com",
+        "application-autoscaling.ap-east-2.amazonaws.com",
+        "application-autoscaling.ap-northeast-1.amazonaws.com",
+        "application-autoscaling.ap-northeast-2.amazonaws.com",
+        "application-autoscaling.ap-northeast-3.amazonaws.com",
+        "application-autoscaling.ap-south-1.amazonaws.com",
+        "application-autoscaling.ap-south-2.amazonaws.com",
+        "application-autoscaling.ap-southeast-1.amazonaws.com",
+        "application-autoscaling.ap-southeast-2.amazonaws.com",
+        "application-autoscaling.ap-southeast-3.amazonaws.com",
+        "application-autoscaling.ap-southeast-4.amazonaws.com",
+        "application-autoscaling.ap-southeast-5.amazonaws.com",
+        "application-autoscaling.ap-southeast-6.amazonaws.com",
+        "application-autoscaling.ap-southeast-7.amazonaws.com",
+        "application-autoscaling.ca-central-1.amazonaws.com",
+        "application-autoscaling.ca-west-1.amazonaws.com",
+        "application-autoscaling.cn-north-1.amazonaws.com.cn",
+        "application-autoscaling.cn-northwest-1.amazonaws.com.cn",
+        "application-autoscaling.eu-central-1.amazonaws.com",
+        "application-autoscaling.eu-central-2.amazonaws.com",
+        "application-autoscaling.eu-north-1.amazonaws.com",
+        "application-autoscaling.eu-south-1.amazonaws.com",
+        "application-autoscaling.eu-south-2.amazonaws.com",
+        "application-autoscaling.eu-west-1.amazonaws.com",
+        "application-autoscaling.eu-west-2.amazonaws.com",
+        "application-autoscaling.eu-west-3.amazonaws.com",
+        "application-autoscaling.eusc-de-east-1.amazonaws.eu",
+        "application-autoscaling.il-central-1.amazonaws.com",
+        "application-autoscaling.me-central-1.amazonaws.com",
+        "application-autoscaling.me-south-1.amazonaws.com",
+        "application-autoscaling.mx-central-1.amazonaws.com",
+        "application-autoscaling.sa-east-1.amazonaws.com",
+        "application-autoscaling.us-east-1.amazonaws.com",
+        "application-autoscaling.us-east-2.amazonaws.com",
+        "application-autoscaling.us-gov-east-1.amazonaws.com",
+        "application-autoscaling.us-gov-west-1.amazonaws.com",
+        "application-autoscaling.us-west-1.amazonaws.com",
+        "application-autoscaling.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

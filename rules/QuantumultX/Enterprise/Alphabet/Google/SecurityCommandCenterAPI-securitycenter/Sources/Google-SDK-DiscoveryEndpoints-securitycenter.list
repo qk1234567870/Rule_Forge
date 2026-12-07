@@ -1,0 +1,5 @@
+host,securitycenter.eu.rep.googleapis.com,proxy
+host,securitycenter.googleapis.com,proxy
+host,securitycenter.me-central2.rep.googleapis.com,proxy
+host,securitycenter.mtls.googleapis.com,proxy
+host,securitycenter.us.rep.googleapis.com,proxy

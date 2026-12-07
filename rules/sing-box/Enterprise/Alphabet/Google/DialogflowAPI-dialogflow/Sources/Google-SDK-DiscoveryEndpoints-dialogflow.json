@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dialogflow.googleapis.com",
+        "dialogflow.mtls.googleapis.com",
+        "dialogflow.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudidentity.googleapis.com",
+        "cloudidentity.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

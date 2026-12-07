@@ -1,0 +1,1703 @@
+# ASN Core — China — 中國大陸已確認營運組織或用途
+# 平台中立；ASN 註冊國別不是 IP 實際地理位置。
+# 原生 ASN 必須先匹配 DNS；CIDR 已按已知 DNS 排除政策處理。
+# 網段狀態：available
+
+# ===== 中國大陸 =====
+# 營運組織：中國南方機車車輛工業公司（名稱直譯）
+IP-ASN,38380
+# 營運組織：中國國際廣播電台
+IP-ASN,55468
+# 營運組織：中國太平洋保險（集團）股份有限公司
+IP-ASN,139179
+# 營運組織：中國廣播電視網路有限公司
+IP-ASN,146788
+# 營運組織：中國廣電青海網路股份有限公司
+IP-ASN,137755
+# 營運組織：中國石油化工股份有限公司
+IP-ASN,137726
+# 營運組織：中國移動
+IP-ASN,9808
+IP-ASN,24400
+IP-ASN,24444
+IP-ASN,24445
+IP-ASN,24547
+IP-ASN,38019
+# 營運組織：中國聯通
+IP-ASN,137539
+IP-ASN,138421
+IP-ASN,140707
+IP-ASN,140716
+IP-ASN,140717
+IP-ASN,140726
+IP-ASN,140886
+IP-ASN,140979
+IP-ASN,152120
+# 營運組織：中國證券公司（名稱直譯）
+IP-ASN,63696
+IP-ASN,63697
+# 營運組織：中國電信
+IP-ASN,4809
+IP-ASN,58517
+IP-ASN,58518
+IP-ASN,131285
+IP-ASN,132225
+IP-ASN,132437
+IP-ASN,132536
+IP-ASN,132833
+IP-ASN,134425
+IP-ASN,134756
+IP-ASN,135089
+IP-ASN,137266
+IP-ASN,137702
+IP-ASN,138169
+IP-ASN,138570
+IP-ASN,138950
+IP-ASN,138982
+IP-ASN,138991
+IP-ASN,139018
+IP-ASN,139201
+IP-ASN,139203
+IP-ASN,139220
+IP-ASN,139462
+IP-ASN,139587
+IP-ASN,139721
+IP-ASN,139767
+IP-ASN,139887
+IP-ASN,140056
+IP-ASN,140061
+IP-ASN,140083
+IP-ASN,140292
+IP-ASN,140293
+IP-ASN,140308
+IP-ASN,140309
+IP-ASN,140311
+IP-ASN,140318
+IP-ASN,140319
+IP-ASN,140320
+IP-ASN,140329
+IP-ASN,140330
+IP-ASN,140345
+IP-ASN,140346
+IP-ASN,140347
+IP-ASN,140352
+IP-ASN,140373
+IP-ASN,140484
+IP-ASN,140485
+IP-ASN,140486
+IP-ASN,140494
+IP-ASN,140527
+IP-ASN,140553
+IP-ASN,140636
+IP-ASN,140638
+IP-ASN,140647
+IP-ASN,140903
+IP-ASN,141006
+IP-ASN,141025
+IP-ASN,141679
+IP-ASN,141739
+IP-ASN,141771
+IP-ASN,141998
+IP-ASN,142404
+IP-ASN,142608
+IP-ASN,146966
+IP-ASN,147038
+IP-ASN,148969
+IP-ASN,148981
+IP-ASN,149178
+IP-ASN,149464
+IP-ASN,149837
+IP-ASN,149979
+IP-ASN,150145
+IP-ASN,151058
+IP-ASN,151185
+IP-ASN,151397
+IP-ASN,151823
+# 營運組織：中國電信集團
+IP-ASN,4811
+IP-ASN,4812
+IP-ASN,4813
+IP-ASN,4816
+IP-ASN,4835
+# 營運組織：中文名稱待核實（原名：1 TianXianQiao BinHe Road,Chengdu,SiChuan）
+IP-ASN,24150
+# 營運組織：中文名稱待核實（原名：15F,Ideal Plaza No.58 Bei Si Huan Xi Road）
+IP-ASN,37936
+# 營運組織：中文名稱待核實（原名：17/FL, International Bank Center,）
+IP-ASN,23852
+# 營運組織：中文名稱待核實（原名：2-5/F,Tower 2 and 1-12/F,Tower 3,SZITIC Square）
+IP-ASN,45101
+# 營運組織：中文名稱待核實（原名：20/F.,Kuntai International Mansion,Buiding1 Yi No.12）
+IP-ASN,38367
+# 營運組織：中文名稱待核實（原名：21Vianet.Co.,Ltd）
+IP-ASN,17428
+# 營運組織：中文名稱待核實（原名：263 Shanghai Communications Ltd.）
+IP-ASN,24413
+# 營運組織：中文名稱待核實（原名：3 Fuxing Road, Beijing, China）
+IP-ASN,38358
+# 營運組織：中文名稱待核實（原名：3/F,Yi Qing Building,Hua Jing Xin Cheng,Guangzhou）
+IP-ASN,17490
+# 營運組織：中文名稱待核實（原名：3rd Floor, Wenbo Building, No.A2 Gaoyuan Street,）
+IP-ASN,37942
+# 營運組織：中文名稱待核實（原名：5/F, Zhujiang Yide Building, 362 Dongfeng Middle Road, Yuexiu District,）
+IP-ASN,137798
+# 營運組織：中文名稱待核實（原名：6/F, No.3 Huatian Road, New Technology Industry Area）
+IP-ASN,23841
+# 營運組織：中文名稱待核實（原名：A4, 5th Floor, Tower C, Triumph Plaza, Unit A, No 143,）
+IP-ASN,63614
+# 營運組織：中文名稱待核實（原名：Abitcool(China) Inc.）
+IP-ASN,9308
+# 營運組織：中文名稱待核實（原名：Accenture (China) Co.,Ltd）
+IP-ASN,63538
+# 營運組織：中文名稱待核實（原名：Agatha Network）
+IP-ASN,141429
+# 營運組織：中文名稱待核實（原名：AIPO Cloud (Guizhou) Technology Co., Ltd.）
+IP-ASN,137801
+# 營運組織：中文名稱待核實（原名：Airs Project Private Network Main）
+IP-ASN,142553
+# 營運組織：中文名稱待核實（原名：Aiyun (HK) Network）
+IP-ASN,152672
+# 營運組織：中文名稱待核實（原名：Aiyun Technology Co.,Ltd）
+IP-ASN,133492
+# 營運組織：中文名稱待核實（原名：Alibaba (US) Technology Co., Ltd.）
+IP-ASN,45102
+# 營運組織：中文名稱待核實（原名：Anhui Radio and Television Information Network Co.,Ltd.）
+IP-ASN,63607
+# 營運組織：中文名稱待核實（原名：Argsment Limited）
+IP-ASN,155102
+# 營運組織：中文名稱待核實（原名：AS137745-37 - China Internet Network Information Center）
+IP-ASN,137745
+# 營運組織：中文名稱待核實（原名：AS137746-38 - China Internet Network Information Center）
+IP-ASN,137746
+# 營運組織：中文名稱待核實（原名：AS142067-1 - China Education and Research Network (CERNET)）
+IP-ASN,142067
+# 營運組織：中文名稱待核實（原名：AS142068-2 - China Education and Research Network (CERNET)）
+IP-ASN,142068
+# 營運組織：中文名稱待核實（原名：AS142069-3 - China Education and Research Network (CERNET)）
+IP-ASN,142069
+# 營運組織：中文名稱待核實（原名：AS142070-4 - China Education and Research Network (CERNET)）
+IP-ASN,142070
+# 營運組織：中文名稱待核實（原名：AS142071-5 - China Education and Research Network (CERNET)）
+IP-ASN,142071
+# 營運組織：中文名稱待核實（原名：AS142072-6 - China Education and Research Network (CERNET)）
+IP-ASN,142072
+# 營運組織：中文名稱待核實（原名：AS142073-7 - China Education and Research Network (CERNET)）
+IP-ASN,142073
+# 營運組織：中文名稱待核實（原名：AS142074-8 - China Education and Research Network (CERNET)）
+IP-ASN,142074
+# 營運組織：中文名稱待核實（原名：AS142075-9 - China Education and Research Network (CERNET)）
+IP-ASN,142075
+# 營運組織：中文名稱待核實（原名：AS142076-10 - China Education and Research Network (CERNET)）
+IP-ASN,142076
+# 營運組織：中文名稱待核實（原名：AS142077-11 - China Education and Research Network (CERNET)）
+IP-ASN,142077
+# 營運組織：中文名稱待核實（原名：AS142078-12 - China Education and Research Network (CERNET)）
+IP-ASN,142078
+# 營運組織：中文名稱待核實（原名：AS142079-13 - China Education and Research Network (CERNET)）
+IP-ASN,142079
+# 營運組織：中文名稱待核實（原名：AS142080-14 - China Education and Research Network (CERNET)）
+IP-ASN,142080
+# 營運組織：中文名稱待核實（原名：AS142081-15 - China Education and Research Network (CERNET)）
+IP-ASN,142081
+# 營運組織：中文名稱待核實（原名：AS142082-16 - China Education and Research Network (CERNET)）
+IP-ASN,142082
+# 營運組織：中文名稱待核實（原名：AS142083-17 - China Education and Research Network (CERNET)）
+IP-ASN,142083
+# 營運組織：中文名稱待核實（原名：AS142084-18 - China Education and Research Network (CERNET)）
+IP-ASN,142084
+# 營運組織：中文名稱待核實（原名：AS142085-19 - China Education and Research Network (CERNET)）
+IP-ASN,142085
+# 營運組織：中文名稱待核實（原名：AS142086-20 - China Education and Research Network (CERNET)）
+IP-ASN,142086
+# 營運組織：中文名稱待核實（原名：AS142087-21 - China Education and Research Network (CERNET)）
+IP-ASN,142087
+# 營運組織：中文名稱待核實（原名：AS142088-22 - China Education and Research Network (CERNET)）
+IP-ASN,142088
+# 營運組織：中文名稱待核實（原名：AS142089-23 - China Education and Research Network (CERNET)）
+IP-ASN,142089
+# 營運組織：中文名稱待核實（原名：AS142090-24 - China Education and Research Network (CERNET)）
+IP-ASN,142090
+# 營運組織：中文名稱待核實（原名：AS142091-25 - China Education and Research Network (CERNET)）
+IP-ASN,142091
+# 營運組織：中文名稱待核實（原名：AS142092-26 - China Education and Research Network (CERNET)）
+IP-ASN,142092
+# 營運組織：中文名稱待核實（原名：AS142093-27 - China Education and Research Network (CERNET)）
+IP-ASN,142093
+# 營運組織：中文名稱待核實（原名：AS142094-28 - China Education and Research Network (CERNET)）
+IP-ASN,142094
+# 營運組織：中文名稱待核實（原名：AS142095-29 - China Education and Research Network (CERNET)）
+IP-ASN,142095
+# 營運組織：中文名稱待核實（原名：AS142096-30 - China Education and Research Network (CERNET)）
+IP-ASN,142096
+# 營運組織：中文名稱待核實（原名：AS142097-31 - China Education and Research Network (CERNET)）
+IP-ASN,142097
+# 營運組織：中文名稱待核實（原名：AS142098-32 - China Education and Research Network (CERNET)）
+IP-ASN,142098
+# 營運組織：中文名稱待核實（原名：AS142099-33 - China Education and Research Network (CERNET)）
+IP-ASN,142099
+# 營運組織：中文名稱待核實（原名：AS142100-34 - China Education and Research Network (CERNET)）
+IP-ASN,142100
+# 營運組織：中文名稱待核實（原名：AS142101-35 - China Education and Research Network (CERNET)）
+IP-ASN,142101
+# 營運組織：中文名稱待核實（原名：AS142102-36 - China Education and Research Network (CERNET)）
+IP-ASN,142102
+# 營運組織：中文名稱待核實（原名：AS142104-38 - China Education and Research Network (CERNET)）
+IP-ASN,142104
+# 營運組織：中文名稱待核實（原名：AS142105-39 - China Education and Research Network (CERNET)）
+IP-ASN,142105
+# 營運組織：中文名稱待核實（原名：AS142106-40 - China Education and Research Network (CERNET)）
+IP-ASN,142106
+# 營運組織：中文名稱待核實（原名：AS142664-15 - China Education and Research Network (CERNET)）
+IP-ASN,142664
+# 營運組織：中文名稱待核實（原名：AS142666-17 - China Education and Research Network (CERNET)）
+IP-ASN,142666
+# 營運組織：中文名稱待核實（原名：AS142690-41 - China Education and Research Network (CERNET)）
+IP-ASN,142690
+# 營運組織：中文名稱待核實（原名：AS143888-215 - China Education and Research Network (CERNET)）
+IP-ASN,143888
+# 營運組織：中文名稱待核實（原名：AS144405-220 - China Education and Research Network (CERNET)）
+IP-ASN,144405
+# 營運組織：中文名稱待核實（原名：AS151243-28 - China Internet Network Information Center）
+IP-ASN,151243
+# 營運組織：中文名稱待核實（原名：AS151284-69 - China Internet Network Information Center）
+IP-ASN,151284
+# 營運組織：中文名稱待核實（原名：AS151300-85 - China Internet Network Information Center）
+IP-ASN,151300
+# 營運組織：中文名稱待核實（原名：AS151423-1 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151423
+# 營運組織：中文名稱待核實（原名：AS151425-3 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151425
+# 營運組織：中文名稱待核實（原名：AS151426-4 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151426
+# 營運組織：中文名稱待核實（原名：AS151427-5 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151427
+# 營運組織：中文名稱待核實（原名：AS151428-6 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151428
+# 營運組織：中文名稱待核實（原名：AS151429-7 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151429
+# 營運組織：中文名稱待核實（原名：AS151430-8 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151430
+# 營運組織：中文名稱待核實（原名：AS151431-9 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151431
+# 營運組織：中文名稱待核實（原名：AS151432-10 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151432
+# 營運組織：中文名稱待核實（原名：AS151433-11 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151433
+# 營運組織：中文名稱待核實（原名：AS151434-12 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151434
+# 營運組織：中文名稱待核實（原名：AS151435-13 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151435
+# 營運組織：中文名稱待核實（原名：AS151436-14 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151436
+# 營運組織：中文名稱待核實（原名：AS151437-15 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151437
+# 營運組織：中文名稱待核實（原名：AS151438-16 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151438
+# 營運組織：中文名稱待核實（原名：AS151439-17 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151439
+# 營運組織：中文名稱待核實（原名：AS151440-18 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151440
+# 營運組織：中文名稱待核實（原名：AS151441-19 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151441
+# 營運組織：中文名稱待核實（原名：AS151442-20 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151442
+# 營運組織：中文名稱待核實（原名：AS151443-21 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151443
+# 營運組織：中文名稱待核實（原名：AS151444-22 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151444
+# 營運組織：中文名稱待核實（原名：AS151445-23 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151445
+# 營運組織：中文名稱待核實（原名：AS151446-24 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151446
+# 營運組織：中文名稱待核實（原名：AS151447-25 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151447
+# 營運組織：中文名稱待核實（原名：AS151448-26 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151448
+# 營運組織：中文名稱待核實（原名：AS151450-28 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151450
+# 營運組織：中文名稱待核實（原名：AS151451-29 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151451
+# 營運組織：中文名稱待核實（原名：AS151452-30 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151452
+# 營運組織：中文名稱待核實（原名：AS151453-31 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151453
+# 營運組織：中文名稱待核實（原名：AS151454-32 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151454
+# 營運組織：中文名稱待核實（原名：AS151456-34 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151456
+# 營運組織：中文名稱待核實（原名：AS151457-35 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151457
+# 營運組織：中文名稱待核實（原名：AS151458-36 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151458
+# 營運組織：中文名稱待核實（原名：AS151459-37 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151459
+# 營運組織：中文名稱待核實（原名：AS151460-38 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151460
+# 營運組織：中文名稱待核實（原名：AS151461-39 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151461
+# 營運組織：中文名稱待核實（原名：AS151462-40 - Future Internet Technology Infrastructure (FITI)）
+IP-ASN,151462
+# 營運組織：中文名稱待核實（原名：AS55991-36 - CNNIC ASN block）
+IP-ASN,55991
+# 營運組織：中文名稱待核實（原名：AS63570-41 - China Internet Network Information Center）
+IP-ASN,63570
+# 營運組織：中文名稱待核實（原名：asn for Heilongjiang Provincial Net of CT）
+IP-ASN,17897
+# 營運組織：中文名稱待核實（原名：asn for Liaoning Provincial Net of CT）
+IP-ASN,17799
+# 營運組織：中文名稱待核實（原名：ASN for Shandong Provincial Net of CT）
+IP-ASN,17633
+# 營運組織：中文名稱待核實（原名：ASN for TIANJIN Provincial Net of CT）
+IP-ASN,17638
+# 營運組織：中文名稱待核實（原名：Atelier-Miku）
+IP-ASN,219016
+# 營運組織：中文名稱待核實（原名：Atonal System）
+IP-ASN,142642
+# 營運組織：中文名稱待核實（原名：Bank of China Limited）
+IP-ASN,59073
+# 營運組織：中文名稱待核實（原名：Baoshuo Network）
+IP-ASN,141776
+# 營運組織：中文名稱待核實（原名：Bei Jing Cloud Times Technology Co.,Ltd）
+IP-ASN,59048
+# 營運組織：中文名稱待核實（原名：Beihai）
+IP-ASN,134419
+# 營運組織：中文名稱待核實（原名：Beijing Autohome imformation technology Co.,Ltd）
+IP-ASN,63629
+# 營運組織：中文名稱待核實（原名：Beijing Baidu Netcom Science and Technology Co., Ltd.）
+IP-ASN,38365
+IP-ASN,55967
+# 營運組織：中文名稱待核實（原名：Beijing Beilong Yunhai Network Data Technology Corporation）
+IP-ASN,63555
+# 營運組織：中文名稱待核實（原名：BEIJING CBD TELECOM CO,.LTD）
+IP-ASN,24147
+# 營運組織：中文名稱待核實（原名：Beijing Chenxun Technology Co., Ltd.）
+IP-ASN,131511
+# 營運組織：中文名稱待核實（原名：Beijing CNISP Technology Co., Ltd.）
+IP-ASN,55641
+IP-ASN,56019
+# 營運組織：中文名稱待核實（原名：Beijing Dajia Internet Information Technology Co., Ltd.）
+IP-ASN,139799
+# 營運組織：中文名稱待核實（原名：Beijing Dian-Xin-Tong Network Technologies Co., Ltd.）
+IP-ASN,17964
+# 營運組織：中文名稱待核實（原名：Beijing FibrLINK Networks Co.,Ltd.）
+IP-ASN,9814
+# 營運組織：中文名稱待核實（原名：Beijing Foreign Studies University）
+IP-ASN,131578
+# 營運組織：中文名稱待核實（原名：BEIJING GEHUA CATV NETWORK CO.LTD）
+IP-ASN,17429
+# 營運組織：中文名稱待核實（原名：Beijing Gong Gong Fa Technology Co Ltd）
+IP-ASN,152598
+# 營運組織：中文名稱待核實（原名：Beijing GongGongFa Technology Co., Ltd.）
+IP-ASN,206574
+# 營運組織：中文名稱待核實（原名：Beijing Gu Xiang Information Technology Co.,Ltd.）
+IP-ASN,24424
+# 營運組織：中文名稱待核實（原名：Beijing Guanghuan Xinwang Digital）
+IP-ASN,23844
+IP-ASN,55960
+# 營運組織：中文名稱待核實（原名：Beijing Haiyu Technology Co. Ltd..）
+IP-ASN,131574
+# 營運組織：中文名稱待核實（原名：Beijing Internet Harbor Technology Co., Ltd）
+IP-ASN,56282
+# 營運組織：中文名稱待核實（原名：Beijing IQIYI Science & Technology Co., Ltd.）
+IP-ASN,133865
+# 營運組織：中文名稱待核實（原名：Beijing Jingdong 360 Degree E-commerce Co., Ltd.）
+IP-ASN,131486
+# 營運組織：中文名稱待核實（原名：Beijing Jingdong Shangke Information Technology Co. Ltd.）
+IP-ASN,137753
+IP-ASN,137787
+# 營運組織：中文名稱待核實（原名：Beijing Jingxun Public Information Technology Co., Ltd）
+IP-ASN,9803
+# 營運組織：中文名稱待核實（原名：Beijing Kingsoft Cloud Internet Technology Co., Ltd）
+IP-ASN,59019
+# 營運組織：中文名稱待核實（原名：BEIJING MARINE COMMUNICATION AND NAVIGATION CO.）
+IP-ASN,56002
+# 營運組織：中文名稱待核實（原名：BEIJING MUNICIPAL ADMINISTRATION COMMUNICATION CARD CO..LTD）
+IP-ASN,139122
+# 營運組織：中文名稱待核實（原名：Beijing nine cloud infinite network technology co., LTD）
+IP-ASN,131495
+# 營運組織：中文名稱待核實（原名：Beijing Qihu Technology Company Limited）
+IP-ASN,55992
+# 營運組織：中文名稱待核實（原名：Beijing Ruihao Kai Yuan Technology Co., Ltd）
+IP-ASN,219278
+# 營運組織：中文名稱待核實（原名：Beijing Sanwang Fusion Technology Co., Ltd）
+IP-ASN,151253
+# 營運組織：中文名稱待核實（原名：BEIJING SHENZHOU GREATWALL COMMUNICATION）
+IP-ASN,9389
+# 營運組織：中文名稱待核實（原名：Beijing Tian Wei Xin Tong technology corp. limited.）
+IP-ASN,45110
+# 營運組織：中文名稱待核實（原名：Beijing Tiantexin Tech. Co., Ltd.）
+IP-ASN,136180
+# 營運組織：中文名稱待核實（原名：Beijing Times Netstar Technology Co.,Ltd）
+IP-ASN,9810
+# 營運組織：中文名稱待核實（原名：Beijing Volcano Engine Technology Co., Ltd.）
+IP-ASN,137718
+# 營運組織：中文名稱待核實（原名：Beijing WangJu Interworking Information Technology Co. LTD）
+IP-ASN,63647
+# 營運組織：中文名稱待核實（原名：BeiJing Wish Network Technology CO.,LTD.）
+IP-ASN,59034
+# 營運組織：中文名稱待核實（原名：Beijing WuYuYunLian Network Technology Co., Ltd.）
+IP-ASN,150370
+# 營運組織：中文名稱待核實（原名：Beijing Xiaoju Science and Technology Co., Ltd.）
+IP-ASN,63646
+IP-ASN,63648
+# 營運組織：中文名稱待核實（原名：Beijing Youkai Technology Co.Ltd）
+IP-ASN,137764
+# 營運組織：中文名稱待核實（原名：Beijing Yovole Cloud Computing Technology Company Limited）
+IP-ASN,131522
+# 營運組織：中文名稱待核實（原名：Beijing Yu Jia Heng Tong Communications and Information Co., Ltd.）
+IP-ASN,139189
+# 營運組織：中文名稱待核實（原名：Beijing Yunlian Interactive Technology Co., Ltd.）
+IP-ASN,146806
+# 營運組織：中文名稱待核實（原名：Beijing Yunlin Network Technology Co.,Ltd.）
+IP-ASN,59011
+# 營運組織：中文名稱待核實（原名：BEIJING ZHONGGUANCUN SOFTWARE PARK DEVELOPMENT CO.,Ltd.）
+IP-ASN,45064
+# 營運組織：中文名稱待核實（原名：Benli Zhong）
+IP-ASN,209556
+# 營運組織：中文名稱待核實（原名：Big Data Center Of Shandong Province）
+IP-ASN,139154
+# 營運組織：中文名稱待核實（原名：Bijie Qiulin Information Technology）
+IP-ASN,148982
+# 營運組織：中文名稱待核實（原名：BILIBILI HK LIMITED）
+IP-ASN,140633
+# 營運組織：中文名稱待核實（原名：Bingxin Liu）
+IP-ASN,214933
+# 營運組織：中文名稱待核實（原名：Bloomberg Financial Information (Beijing) Co Ltd）
+IP-ASN,58850
+# 營運組織：中文名稱待核實（原名：BMW Brilliance Automotive Ltd.）
+IP-ASN,139100
+# 營運組織：中文名稱待核實（原名：Bosch (China) Investment Ltd.）
+IP-ASN,38378
+# 營運組織：中文名稱待核實（原名：BOZHAN LIANG）
+IP-ASN,215007
+# 營運組織：中文名稱待核實（原名：CatIO Network）
+IP-ASN,137256
+# 營運組織：中文名稱待核實（原名：CCB Fintech Co., Ltd.）
+IP-ASN,146771
+# 營運組織：中文名稱待核實（原名：CERNET Internet Data Center）
+IP-ASN,38587
+# 營運組織：中文名稱待核實（原名：CERNET New Technology Co., Ltd）
+IP-ASN,133111
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Beijing University of Aeronautics and Astronautics）
+IP-ASN,24351
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Beijing University of Posts and Telecommunications）
+IP-ASN,24350
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Central South University）
+IP-ASN,24359
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Chongqing University）
+IP-ASN,24356
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Dalian University of Technology）
+IP-ASN,24370
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Fudan University）
+IP-ASN,24365
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Harbin Institute of Technology）
+IP-ASN,24372
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Huazhong University of Science and Technology）
+IP-ASN,24358
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Jilin University）
+IP-ASN,24371
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Northeast University）
+IP-ASN,24369
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Peking University）
+IP-ASN,24349
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Shandong University）
+IP-ASN,24363
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Shanghai Jiaotong University）
+IP-ASN,24364
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at South China University of Technology）
+IP-ASN,24357
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Southeast University）
+IP-ASN,24361
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Tianjin University）
+IP-ASN,24352
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Tongji University）
+IP-ASN,24366
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Tsinghua University）
+IP-ASN,24348
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at University of Electronic Science and Technology of China）
+IP-ASN,24355
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at University of Science and Technology of China）
+IP-ASN,24362
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Xi'an Jiaotong University）
+IP-ASN,24353
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Xiamen University）
+IP-ASN,24368
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Zhejiang University）
+IP-ASN,24367
+# 營運組織：中文名稱待核實（原名：CERNET2 IX at Zhengzhou University）
+IP-ASN,24360
+# 營運組織：中文名稱待核實（原名：CERNEWTECH (Beijing) co.,LTD）
+IP-ASN,134169
+# 營運組織：中文名稱待核實（原名：Chang Xin）
+IP-ASN,213782
+# 營運組織：中文名稱待核實（原名：Changgong Zhang）
+IP-ASN,212237
+# 營運組織：中文名稱待核實（原名：Changhong IT information Products CO.,LTD.）
+IP-ASN,55982
+# 營運組織：中文名稱待核實（原名：ChangZhou Bitcomm Software Technology Co., Limited）
+IP-ASN,18257
+# 營運組織：中文名稱待核實（原名：Changzhou Jieyun Network Technology Co. Ltd.）
+IP-ASN,151296
+# 營運組織：中文名稱待核實（原名：Chen Chi）
+IP-ASN,150184
+# 營運組織：中文名稱待核實（原名：Chen Jitong）
+IP-ASN,136725
+# 營運組織：中文名稱待核實（原名：Chen Wei）
+IP-ASN,153331
+# 營運組織：中文名稱待核實（原名：Chen Xinyu）
+IP-ASN,151673
+# 營運組織：中文名稱待核實（原名：Chen Xi）
+IP-ASN,201235
+# 營運組織：中文名稱待核實（原名：CHENG JIZHONG）
+IP-ASN,219078
+# 營運組織：中文名稱待核實（原名：Cheng Yijia）
+IP-ASN,151674
+# 營運組織：中文名稱待核實（原名：Chengdu Information Harbor Co., Ltd）
+IP-ASN,18242
+# 營運組織：中文名稱待核實（原名：Chengjie Guo）
+IP-ASN,200936
+# 營運組織：中文名稱待核實（原名：Chenran MU）
+IP-ASN,211968
+# 營運組織：中文名稱待核實（原名：China Academy of Information and Communications Technology）
+IP-ASN,138457
+# 營運組織：中文名稱待核實（原名：China Broadcast Henan Network Co., Ltd）
+IP-ASN,59016
+# 營運組織：中文名稱待核實（原名：China Broadcast Network International Co.,Ltd）
+IP-ASN,151277
+# 營運組織：中文名稱待核實（原名：China Broadcasting Network Yunnan Co.,Ltd）
+IP-ASN,146802
+# 營運組織：中文名稱待核實（原名：China Broadcasting TV Net）
+IP-ASN,7641
+IP-ASN,146838
+# 營運組織：中文名稱待核實（原名：China Central Depository & Clearing Co., Ltd.）
+IP-ASN,139184
+# 營運組織：中文名稱待核實（原名：China Central Television）
+IP-ASN,45075
+# 營運組織：中文名稱待核實（原名：China Construction Bank）
+IP-ASN,137735
+# 營運組織：中文名稱待核實（原名：China Education and Research Network (CERNET)）
+IP-ASN,9425
+IP-ASN,24302
+IP-ASN,38255
+IP-ASN,38272
+IP-ASN,138182
+IP-ASN,138369
+IP-ASN,138370
+IP-ASN,138371
+IP-ASN,138374
+IP-ASN,138381
+IP-ASN,138393
+IP-ASN,138438
+# 營運組織：中文名稱待核實（原名：China Education and Research Network Center）
+IP-ASN,4538
+# 營運組織：中文名稱待核實（原名：China eGovNet Information Center）
+IP-ASN,37937
+# 營運組織：中文名稱待核實（原名：China Electronics Technology Cyber Security Co.,LTD）
+IP-ASN,63561
+# 營運組織：中文名稱待核實（原名：China Enterprise ICT Solutions Limited）
+IP-ASN,10212
+IP-ASN,17776
+# 營運組織：中文名稱待核實（原名：China Financial Certification Authority）
+IP-ASN,58866
+# 營運組織：中文名稱待核實（原名：China Grain Reserves Group LTD.Company）
+IP-ASN,59012
+# 營運組織：中文名稱待核實（原名：China International Trust & Investment Corporation Management Information Cente）
+IP-ASN,7640
+# 營運組織：中文名稱待核實（原名：China Internet Network Infomation Center）
+IP-ASN,24151
+IP-ASN,24406
+IP-ASN,24409
+IP-ASN,58858
+# 營運組織：中文名稱待核實（原名：China Mobile Communications Corporation）
+IP-ASN,56040
+IP-ASN,56041
+IP-ASN,56042
+IP-ASN,56044
+IP-ASN,56045
+IP-ASN,56046
+IP-ASN,56047
+IP-ASN,56048
+IP-ASN,132510
+IP-ASN,132525
+IP-ASN,134810
+IP-ASN,135054
+IP-ASN,138407
+IP-ASN,139080
+IP-ASN,140105
+IP-ASN,141425
+# 營運組織：中文名稱待核實（原名：China Networks Inter-Exchange）
+IP-ASN,4847
+# 營運組織：中文名稱待核實（原名：China Next Generation Internet Beijing IX）
+IP-ASN,23911
+# 營運組織：中文名稱待核實（原名：China Next Generation Internet CERNET2）
+IP-ASN,23910
+# 營運組織：中文名稱待核實（原名：China Novartis Institutes for Bio-Medical Research Co., Ltd.）
+IP-ASN,63580
+# 營運組織：中文名稱待核實（原名：China telecom ? China Next Generation Internet）
+IP-ASN,59265
+# 營運組織：中文名稱待核實（原名：CHINA TIETONG SHANGHAI）
+IP-ASN,45057
+# 營運組織：中文名稱待核實（原名：China TieTong Telecommunications Corporation）
+IP-ASN,9394
+IP-ASN,24138
+# 營運組織：中文名稱待核實（原名：China Unicom Beijing Province Network）
+IP-ASN,4808
+# 營運組織：中文名稱待核實（原名：CHINA UNICOM China169 Backbone）
+IP-ASN,4837
+# 營運組織：中文名稱待核實（原名：China Unicom Guangdong IP network）
+IP-ASN,134543
+IP-ASN,135061
+IP-ASN,136958
+IP-ASN,136959
+# 營運組織：中文名稱待核實（原名：China Unicom Guangzhou network）
+IP-ASN,17622
+# 營運組織：中文名稱待核實（原名：CHINA UNICOM Industrial Internet Backbone）
+IP-ASN,9929
+# 營運組織：中文名稱待核實（原名：China Unicom IP network China169 Guangdong province）
+IP-ASN,17816
+# 營運組織：中文名稱待核實（原名：China Unicom IP network）
+IP-ASN,133118
+IP-ASN,133119
+IP-ASN,134542
+# 營運組織：中文名稱待核實（原名：China Unicom Shanghai network）
+IP-ASN,17621
+# 營運組織：中文名稱待核實（原名：China Unicom Shenzen network）
+IP-ASN,17623
+# 營運組織：中文名稱待核實（原名：China Unicom Zhongwei Cloud）
+IP-ASN,10206
+# 營運組織：中文名稱待核實（原名：China UNICOM, Beijing Branch）
+IP-ASN,45083
+# 營運組織：中文名稱待核實（原名：China UnionPay Co., Ltd）
+IP-ASN,139148
+# 營運組織：中文名稱待核實（原名：ChinaDataCom Corporation Limited）
+IP-ASN,146842
+# 營運組織：中文名稱待核實（原名：CHINANET Fujian province Fuzhou IDC network）
+IP-ASN,58772
+# 營運組織：中文名稱待核實（原名：CHINANET Guangdong province Dongguan MAN network）
+IP-ASN,134772
+# 營運組織：中文名稱待核實（原名：CHINANET Guangdong province Foshan MAN network）
+IP-ASN,136200
+# 營運組織：中文名稱待核實（原名：CHINANET Guangdong province Guangzhou MAN network）
+IP-ASN,134773
+# 營運組織：中文名稱待核實（原名：CHINANET Guangdong province network）
+IP-ASN,58466
+IP-ASN,134763
+IP-ASN,134764
+# 營運組織：中文名稱待核實（原名：CHINANET Guangdong province Shenzhen MAN network）
+IP-ASN,134774
+# 營運組織：中文名稱待核實（原名：CHINANET Guangdong province Yuedong MAN network）
+IP-ASN,136199
+# 營運組織：中文名稱待核實（原名：CHINANET Guangdong province Yuexi MAN network）
+IP-ASN,136198
+# 營運組織：中文名稱待核實（原名：CHINANET Guizhou province network）
+IP-ASN,58571
+# 營運組織：中文名稱待核實（原名：CHINANET Hubei province network）
+IP-ASN,58563
+# 營運組織：中文名稱待核實（原名：ChinaNet Jiangsu Changzhou Liyang IDC network）
+IP-ASN,134769
+# 營運組織：中文名稱待核實（原名：CHINANET Jiangsu province Suzhou taihu IDC network）
+IP-ASN,134770
+# 營運組織：中文名稱待核實（原名：Chinanet Jiangsu）
+IP-ASN,23650
+# 營運組織：中文名稱待核實（原名：CHINANET Jiangx province IDC network）
+IP-ASN,134238
+# 營運組織：中文名稱待核實（原名：CHINANET Liaoning province Dalian MAN network）
+IP-ASN,134762
+# 營運組織：中文名稱待核實（原名：CHINANET NINGXIA province ZHONGWEI IDC network）
+IP-ASN,134761
+# 營運組織：中文名稱待核實（原名：CHINANET Qinghai province IDC network）
+IP-ASN,59223
+# 營運組織：中文名稱待核實（原名：CHINANET SHAANXI province Cloud Base network）
+IP-ASN,134768
+# 營運組織：中文名稱待核實（原名：CHINANET Sichuan province Chengdu MAN network）
+IP-ASN,134767
+# 營運組織：中文名稱待核實（原名：CHINANET SiChuan Telecom Internet Data Center）
+IP-ASN,38283
+# 營運組織：中文名稱待核實（原名：CHINANET Yunnan province IDC1 network）
+IP-ASN,134765
+# 營運組織：中文名稱待核實（原名：CHINANET Yunnan province IDC2 network）
+IP-ASN,134766
+# 營運組織：中文名稱待核實（原名：Chinanet）
+IP-ASN,4134
+IP-ASN,58461
+# 營運組織：中文名稱待核實（原名：ChinaTelecom Cybersecurity Tech）
+IP-ASN,58777
+# 營運組織：中文名稱待核實（原名：CHINATELECOM Guangxi Nanning IDC networkdescr: Nanning , Guangxi Province, P.R.）
+IP-ASN,137693
+# 營運組織：中文名稱待核實（原名：CHINATELECOM JIANGSU province NANTONG MAN network）
+IP-ASN,131325
+# 營運組織：中文名稱待核實（原名：CHINATELECOM Jiangsu Suqian IDC network）
+IP-ASN,137699
+# 營運組織：中文名稱待核實（原名：CHINATELECOM JiangSu YangZhou IDC networkdescr: YangZhou , Jiangsu Province, P.）
+IP-ASN,137697
+# 營運組織：中文名稱待核實（原名：CHINATELECOM Liaoning Benxi MAN）
+IP-ASN,137688
+# 營運組織：中文名稱待核實（原名：CHINATELECOM Xinjiang Kezhou MAN network）
+IP-ASN,137694
+# 營運組織：中文名稱待核實（原名：CHINATELECOM Xinjiang Wulumuqi MAN network）
+IP-ASN,137695
+# 營運組織：中文名稱待核實（原名：Chinese Academy of Social Sciences）
+IP-ASN,55971
+# 營運組織：中文名稱待核實（原名：ChongQing Broadcast & TV Broadband IP MAN）
+IP-ASN,38355
+# 營運組織：中文名稱待核實（原名：ChongQing Broadcast & TV Transfer Network Co. Ltd）
+IP-ASN,17969
+# 營運組織：中文名稱待核實（原名：CHONGQING CNC BROADBAND NETWORKS CO.,LTD）
+IP-ASN,23851
+# 營運組織：中文名稱待核實（原名：Chongqing Fuxuan Information Technology Co., Limited）
+IP-ASN,135363
+# 營運組織：中文名稱待核實（原名：Chongqing Telecom）
+IP-ASN,134420
+# 營運組織：中文名稱待核實（原名：CITIC Networks Management Co.,Ltd.）
+IP-ASN,18118
+# 營運組織：中文名稱待核實（原名：Cloud Computing Corporation）
+IP-ASN,58519
+# 營運組織：中文名稱待核實（原名：Cloud Union (HuBei) Network Technology Co., Ltd）
+IP-ASN,63539
+# 營運組織：中文名稱待核實（原名：CNCGROUP IP network of ShangHai IDC）
+IP-ASN,17789
+# 營運組織：中文名稱待核實（原名：CNIC-CAS）
+IP-ASN,7497
+# 營運組織：中文名稱待核實（原名：CNISP-Union Technology (Beijing) Co., Ltd）
+IP-ASN,24404
+# 營運組織：中文名稱待核實（原名：CNNIC member）
+IP-ASN,4611
+# 營運組織：中文名稱待核實（原名：CNNIC）
+IP-ASN,18245
+# 營運組織：中文名稱待核實（原名：CONAC (China Organizational Name Administration Center)）
+IP-ASN,58448
+IP-ASN,58536
+IP-ASN,58811
+# 營運組織：中文名稱待核實（原名：Cong Pengbo）
+IP-ASN,137436
+# 營運組織：中文名稱待核實（原名：Connections Hub Technology (Shanghai) Ltd. Company）
+IP-ASN,133194
+# 營運組織：中文名稱待核實（原名：CTJ's Global Network）
+IP-ASN,134488
+# 營運組織：中文名稱待核實（原名：Cui Hongtao）
+IP-ASN,153170
+# 營運組織：中文名稱待核實（原名：Curious Universe (Chongqing) Technology Co., Ltd）
+IP-ASN,214575
+# 營運組織：中文名稱待核實（原名：CYPRESS TELECOM (CHINA) LIMITED）
+IP-ASN,55996
+# 營運組織：中文名稱待核實（原名：DAQIAN HUANG）
+IP-ASN,215750
+# 營運組織：中文名稱待核實（原名：Daqing zhongji petroleum telecommunication construction limited cpmpany）
+IP-ASN,17968
+# 營運組織：中文名稱待核實（原名：Data Management Centre National Bureau of Statistics of China）
+IP-ASN,9807
+IP-ASN,45074
+# 營運組織：中文名稱待核實（原名：DATAWAVE GLOBAL LLC）
+IP-ASN,142433
+# 營運組織：中文名稱待核實（原名：Dell (China) Co.,Ltd）
+IP-ASN,38057
+# 營運組織：中文名稱待核實（原名：Deutsche Bank (China) Co., Ltd. Shanghai Branch）
+IP-ASN,146812
+# 營運組織：中文名稱待核實（原名：Development & Research Center of State Council Net.）
+IP-ASN,9811
+# 營運組織：中文名稱待核實（原名：DOORPOST Limited）
+IP-ASN,133555
+# 營運組織：中文名稱待核實（原名：Dr.Peng BigData co.LTD）
+IP-ASN,139128
+# 營運組織：中文名稱待核實（原名：Duke Kunshan University）
+IP-ASN,133465
+# 營運組織：中文名稱待核實（原名：DYXNET of Shenzhen Communication Co., Ltd.）
+IP-ASN,9939
+# 營運組織：中文名稱待核實（原名：Earth network technology (Shanghai) Co., Ltd）
+IP-ASN,132019
+# 營運組織：中文名稱待核實（原名：Educational Solutions LLC）
+IP-ASN,10981
+# 營運組織：中文名稱待核實（原名：Esun Technology(Shanghai) Co.,Ltd）
+IP-ASN,63689
+# 營運組織：中文名稱待核實（原名：Fan Zhang）
+IP-ASN,209294
+# 營運組織：中文名稱待核實（原名：Fantasy Sky Internet eXchange）
+IP-ASN,139073
+# 營運組織：中文名稱待核實（原名：Floor 9,Hua Sheng Building No.1 Lane 519 Ao Men Road,Shanghai）
+IP-ASN,37970
+# 營運組織：中文名稱待核實（原名：Fnetlink International Co., Ltd.）
+IP-ASN,131567
+# 營運組織：中文名稱待核實（原名：Freecomm Corporation）
+IP-ASN,24427
+# 營運組織：中文名稱待核實（原名：Fu Jiechun）
+IP-ASN,153333
+# 營運組織：中文名稱待核實（原名：Fuzhou）
+IP-ASN,133774
+# 營運組織：中文名稱待核實（原名：Gansu Province Radio and Television Network Co., Ltd.）
+IP-ASN,63719
+# 營運組織：中文名稱待核實（原名：Gao Yuheng）
+IP-ASN,199353
+# 營運組織：中文名稱待核實（原名：GaonIT）
+IP-ASN,151490
+# 營運組織：中文名稱待核實（原名：GDS CHANGAN SERVICES Ltd.）
+IP-ASN,45079
+# 營運組織：中文名稱待核實（原名：Golden-Bridge Netcom communication Co.,LTD.）
+IP-ASN,45058
+# 營運組織：中文名稱待核實（原名：GOOGLE CHINA INFOTECH OU）
+IP-ASN,151231
+# 營運組織：中文名稱待核實（原名：Gopay Information Technology Co.,Ltd）
+IP-ASN,139138
+# 營運組織：中文名稱待核實（原名：GSGH security LLC）
+IP-ASN,38375
+# 營運組織：中文名稱待核實（原名：GSS China）
+IP-ASN,63603
+# 營運組織：中文名稱待核實（原名：GTJA Securities）
+IP-ASN,137715
+# 營運組織：中文名稱待核實（原名：Guangdong Cable Corporation Limited）
+IP-ASN,58834
+# 營運組織：中文名稱待核實（原名：Guangdong Cloudbase Technology Co., Ltd.）
+IP-ASN,63631
+# 營運組織：中文名稱待核實（原名：Guangdong Huayun Century Technology Co., Ltd.）
+IP-ASN,137731
+# 營運組織：中文名稱待核實（原名：Guangdong LITONG Network Technology Limited）
+IP-ASN,63708
+# 營運組織：中文名稱待核實（原名：GUANGDONG RURAL CREDIT UNION）
+IP-ASN,58828
+# 營運組織：中文名稱待核實（原名：Guangdong Tongri Network Technology Co., Ltd.）
+IP-ASN,151230
+# 營運組織：中文名稱待核實（原名：Guangdong Yunjie Communication Co., Ltd.）
+IP-ASN,139726
+# 營運組織：中文名稱待核實（原名：Guangdong）
+IP-ASN,58543
+# 營運組織：中文名稱待核實（原名：GUANGXI RADIO & TELEVISION INFORMATION NETWORK CO.,LTD.）
+IP-ASN,63581
+# 營運組織：中文名稱待核實（原名：Guangzhou Bigao Network Technology Co., Ltd.）
+IP-ASN,213116
+# 營運組織：中文名稱待核實（原名：Guangzhou Fengyun Information Technology Co., Ltd.）
+IP-ASN,136769
+# 營運組織：中文名稱待核實（原名：GUANGZHOU HOTWON COMPUTER TECHNOLOGY CO.,LTD.）
+IP-ASN,63633
+# 營運組織：中文名稱待核實（原名：Guangzhou LanDong Information technology co., LTD）
+IP-ASN,59043
+# 營運組織：中文名稱待核實（原名：Guangzhou Leidianyun Technology Co Ltd）
+IP-ASN,154315
+# 營運組織：中文名稱待核實（原名：Guangzhou LinSeek Network Technology Co.Ltd）
+IP-ASN,139769
+# 營運組織：中文名稱待核實（原名：Guangzhou navigation information technology co., LTD）
+IP-ASN,59045
+# 營運組織：中文名稱待核實（原名：Guangzhou Shujie Suyuan Culture Communication Co., Ltd.）
+IP-ASN,138979
+# 營運組織：中文名稱待核實（原名：Guangzhou Tiansui Information Technology Co., Ltd.）
+IP-ASN,139266
+# 營運組織：中文名稱待核實（原名：GUI JIANG）
+IP-ASN,211265
+# 營運組織：中文名稱待核實（原名：Guizhou provincial radio and television information Network Inc）
+IP-ASN,58852
+IP-ASN,63704
+# 營運組織：中文名稱待核實（原名：Guo Chuang Xin Xing (Beijing) Technology Co Ltd）
+IP-ASN,151814
+# 營運組織：中文名稱待核實（原名：Guozhen Liu）
+IP-ASN,216173
+# 營運組織：中文名稱待核實（原名：Haerbing , Heilongjiang Province, P.R.China.）
+IP-ASN,137698
+# 營運組織：中文名稱待核實（原名：Haihan Chen）
+IP-ASN,200268
+# 營運組織：中文名稱待核實（原名：Hainan Jinzhao Biotechnology Co. Ltd.）
+IP-ASN,203991
+# 營運組織：中文名稱待核實（原名：Han Dai）
+IP-ASN,205152
+# 營運組織：中文名稱待核實（原名：Han Jiajun）
+IP-ASN,153171
+# 營運組織：中文名稱待核實（原名：Hangzhou Alibaba Advertising Co.,Ltd.）
+IP-ASN,37963
+# 營運組織：中文名稱待核實（原名：Hangzhou Aron Teconology Co.,Ltd.）
+IP-ASN,131482
+# 營運組織：中文名稱待核實（原名：Hangzhou Sulian Information Technology Co.,ltd）
+IP-ASN,137795
+# 營運組織：中文名稱待核實（原名：Hangzhou Tungsten Cloud Technology Co., Ltd.）
+IP-ASN,198588
+# 營運組織：中文名稱待核實（原名：Hangzhou Woodnn Technology Co., Ltd.）
+IP-ASN,139172
+# 營運組織：中文名稱待核實（原名：Hangzhou Yingyun Network Technology Co., Ltd.）
+IP-ASN,204211
+# 營運組織：中文名稱待核實（原名：Hangzhou YouYun Technology Co., Ltd.）
+IP-ASN,63718
+# 營運組織：中文名稱待核實（原名：Hao Qiao）
+IP-ASN,205651
+# 營運組織：中文名稱待核實（原名：Haohao Zhang）
+IP-ASN,219283
+# 營運組織：中文名稱待核實（原名：Haolin Li）
+IP-ASN,198527
+# 營運組織：中文名稱待核實（原名：Haoran Liu）
+IP-ASN,201944
+IP-ASN,213605
+# 營運組織：中文名稱待核實（原名：Haoyi Xiang）
+IP-ASN,210176
+# 營運組織：中文名稱待核實（原名：HaoYu Deng）
+IP-ASN,209481
+# 營運組織：中文名稱待核實（原名：Haruzakura Cloud）
+IP-ASN,153458
+# 營運組織：中文名稱待核實（原名：Hebei Broadcasting&TV Network）
+IP-ASN,63590
+# 營運組織：中文名稱待核實（原名：Hebei Sea Whale Technology Co. Ltd.）
+IP-ASN,151302
+# 營運組織：中文名稱待核實（原名：Heilongjiang Province, P.R.China.）
+IP-ASN,137691
+# 營運組織：中文名稱待核實（原名：HEILONGJIANG RADIO & TV NETWORK CO.,LTD）
+IP-ASN,131506
+# 營運組織：中文名稱待核實（原名：Henan Angran Cloud Computing Technology Co. Ltd）
+IP-ASN,152092
+# 營運組織：中文名稱待核實（原名：Hengyang）
+IP-ASN,63838
+# 營運組織：中文名稱待核實（原名：HERBALIFE(SHANGHAI)MANAGEMENT CO.,LTD.）
+IP-ASN,56000
+# 營運組織：中文名稱待核實（原名：HEXIE Information technology Co., Ltd.）
+IP-ASN,38341
+# 營運組織：中文名稱待核實（原名：HeyTap PTE.LTD.）
+IP-ASN,63593
+# 營運組織：中文名稱待核實（原名：Hisense）
+IP-ASN,131519
+# 營運組織：中文名稱待核實（原名：HLJONE NETWORK LTD）
+IP-ASN,198135
+# 營運組織：中文名稱待核實（原名：Hodo Telecom Co,Ltd.）
+IP-ASN,63722
+# 營運組織：中文名稱待核實（原名：Hong Kong University of Science and Technology, Dongchung Town,）
+IP-ASN,146814
+# 營運組織：中文名稱待核實（原名：HSBC Software Development (Guangdong) Limited Shanghai Branch）
+IP-ASN,151247
+# 營運組織：中文名稱待核實（原名：Huang Zhijie）
+IP-ASN,208698
+# 營運組織：中文名稱待核實（原名：Huangshi, Hubei Province, P.R.China.）
+IP-ASN,136194
+# 營運組織：中文名稱待核實（原名：Huanjie Zhu）
+IP-ASN,205610
+# 營運組織：中文名稱待核實（原名：Huashu media&Network Limited）
+IP-ASN,24139
+# 營運組織：中文名稱待核實（原名：Huawei Cloud Service data center）
+IP-ASN,55990
+# 營運組織：中文名稱待核實（原名：Huawei）
+IP-ASN,63727
+# 營運組織：中文名稱待核實（原名：Hubei Feixun Network Co., Ltd）
+IP-ASN,146817
+# 營運組織：中文名稱待核實（原名：Huizhan street, Renqiu city, Hebei, P. R. CHINA）
+IP-ASN,24422
+# 營運組織：中文名稱待核實（原名：Huizhou HuiGu CloudTech Co., Ltd.）
+IP-ASN,212371
+# 營運組織：中文名稱待核實（原名：HUNAN CATV Network Group CO.,LTD.）
+IP-ASN,131562
+# 營運組織：中文名稱待核實（原名：Hunan Moming Network Technology Co., Ltd.）
+IP-ASN,155103
+# 營運組織：中文名稱待核實（原名：IDC, China Telecommunications Corporation）
+IP-ASN,23724
+# 營運組織：中文名稱待核實（原名：IMLONGHAO）
+IP-ASN,133846
+# 營運組織：中文名稱待核實（原名：Industrial and Commercial Bank of China Limited,ICBC）
+IP-ASN,137758
+# 營運組織：中文名稱待核實（原名：Information Center, Ministry of Sci and Tech）
+IP-ASN,38027
+# 營運組織：中文名稱待核實（原名：INNER MONGOLIA BROADCAST&TV NETWORK GROUP CORPORATION）
+IP-ASN,131565
+# 營運組織：中文名稱待核實（原名：InnoCloud Services LLC）
+IP-ASN,153332
+# 營運組織：中文名稱待核實（原名：Internet Domain Name System Beijing Engineering Resrarch Center Ltd.）
+IP-ASN,24149
+IP-ASN,38345
+# 營運組織：中文名稱待核實（原名：Internet Finance Laboratory）
+IP-ASN,9818
+# 營運組織：中文名稱待核實（原名：Internet Service Provider in China）
+IP-ASN,17442
+# 營運組織：中文名稱待核實（原名：IOT Guangdong network, Chinatelecom, P.R.China.）
+IP-ASN,137692
+# 營運組織：中文名稱待核實（原名：IOT Jiangsu network, Chinatelecom, P.R.China.）
+IP-ASN,137689
+# 營運組織：中文名稱待核實（原名：Jangsu Bangrun Network Technology Co.,Ltd.）
+IP-ASN,63658
+# 營運組織：中文名稱待核實（原名：Jia No.8, North Lishi Road, Xicheng Dist.Beijing, China）
+IP-ASN,24430
+# 營運組織：中文名稱待核實（原名：Jianfeng Ren）
+IP-ASN,200890
+# 營運組織：中文名稱待核實（原名：Jiang Men Shi Tian Da Cloud Co. Ltd）
+IP-ASN,150374
+# 營運組織：中文名稱待核實（原名：Jiang Songyang）
+IP-ASN,219289
+# 營運組織：中文名稱待核實（原名：JIANGSU BROADCASTING DATA NETWORK CORPORATION LIMITED）
+IP-ASN,45106
+# 營運組織：中文名稱待核實（原名：Jiangsu Dongyun Cloud computing co., LTD）
+IP-ASN,131483
+# 營運組織：中文名稱待核實（原名：Jiangsu Yinsuyun Network Technology Co. , Ltd.）
+IP-ASN,151295
+# 營運組織：中文名稱待核實（原名：Jiangxi Broadcasting and TV information Network）
+IP-ASN,24415
+# 營運組織：中文名稱待核實（原名：Jiaxian He）
+IP-ASN,212164
+# 營運組織：中文名稱待核實（原名：JiaYang Li）
+IP-ASN,219519
+# 營運組織：中文名稱待核實（原名：Jie Zheng）
+IP-ASN,62230
+# 營運組織：中文名稱待核實（原名：Jikai Ren）
+IP-ASN,206843
+# 營運組織：中文名稱待核實（原名：Jilin Province Brick Business Service Limited）
+IP-ASN,153376
+# 營運組織：中文名稱待核實（原名：Jin Han Shen trading as Yinyun Network Technology Studio）
+IP-ASN,199406
+# 營運組織：中文名稱待核實（原名：Jin Shaohai）
+IP-ASN,209306
+# 營運組織：中文名稱待核實（原名：Jinan Xiangyun Tianhai Information Technology Co., Ltd）
+IP-ASN,209484
+# 營運組織：中文名稱待核實（原名：Jinan,250000）
+IP-ASN,58540
+# 營運組織：中文名稱待核實（原名：Jingqiu Xu）
+IP-ASN,216056
+# 營運組織：中文名稱待核實（原名：Jinhua Weian InfoTech Co., Ltd）
+IP-ASN,131516
+# 營運組織：中文名稱待核實（原名：JINHUA, ZHEJIANG Province, P.R.China.）
+IP-ASN,136190
+# 營運組織：中文名稱待核實（原名：Jinquan Zeng）
+IP-ASN,198681
+# 營運組織：中文名稱待核實（原名：JINZE YANG）
+IP-ASN,205794
+# 營運組織：中文名稱待核實（原名：Jiping Yu）
+IP-ASN,214871
+# 營運組織：中文名稱待核實（原名：Jishi Media Co ., Ltd.）
+IP-ASN,63701
+# 營運組織：中文名稱待核實（原名：Jixian Zeng）
+IP-ASN,209645
+# 營運組織：中文名稱待核實（原名：Jun CAO）
+IP-ASN,211158
+# 營運組織：中文名稱待核實（原名：junlin chen）
+IP-ASN,214660
+# 營運組織：中文名稱待核實（原名：Junqi Huang）
+IP-ASN,205008
+# 營運組織：中文名稱待核實（原名：Juzhi technology co., ltd）
+IP-ASN,151263
+# 營運組織：中文名稱待核實（原名：Kai Liu）
+IP-ASN,39753
+# 營運組織：中文名稱待核實（原名：Kaixiang Nie）
+IP-ASN,218834
+# 營運組織：中文名稱待核實（原名：Kaopu Cloud）
+IP-ASN,58854
+# 營運組織：中文名稱待核實（原名：Kasumi Networks Inc）
+IP-ASN,142438
+# 營運組織：中文名稱待核實（原名：KMNIX LLC）
+IP-ASN,134413
+# 營運組織：中文名稱待核實（原名：KuanggongLu, Pingdingshan, Henan, China）
+IP-ASN,24137
+# 營運組織：中文名稱待核實（原名：lai gao）
+IP-ASN,203643
+# 營運組織：中文名稱待核實（原名：Langfang Wopai Communications Co Ltd）
+IP-ASN,139791
+# 營運組織：中文名稱待核實（原名：Langfang,Hebei province, P.R.China）
+IP-ASN,58539
+# 營運組織：中文名稱待核實（原名：LEKAI ZHAO）
+IP-ASN,214759
+# 營運組織：中文名稱待核實（原名：LENOVO (BEIJING) Co.ltd）
+IP-ASN,63548
+# 營運組織：中文名稱待核實（原名：Lenovo Mobile Communication Technology (Beijing) Ltd）
+IP-ASN,139110
+# 營運組織：中文名稱待核實（原名：LGNET China）
+IP-ASN,56012
+# 營運組織：中文名稱待核實（原名：Li Ruizhi）
+IP-ASN,153057
+# 營運組織：中文名稱待核實（原名：LI YIRAN）
+IP-ASN,205369
+# 營運組織：中文名稱待核實（原名：Liang Zhu）
+IP-ASN,210426
+# 營運組織：中文名稱待核實（原名：Liangyi Ma）
+IP-ASN,203309
+# 營運組織：中文名稱待核實（原名：Licheng MAO）
+IP-ASN,210041
+# 營運組織：中文名稱待核實（原名：Lin Siqi）
+IP-ASN,137908
+# 營運組織：中文名稱待核實（原名：Lin Xiangliang）
+IP-ASN,152930
+# 營運組織：中文名稱待核實（原名：Liu HaoRan）
+IP-ASN,154185
+# 營運組織：中文名稱待核實（原名：Liu Jiarong）
+IP-ASN,152892
+# 營運組織：中文名稱待核實（原名：Liu Quanhao）
+IP-ASN,200545
+# 營運組織：中文名稱待核實（原名：Liu Zhen）
+IP-ASN,213891
+# 營運組織：中文名稱待核實（原名：Liuyang Zhang）
+IP-ASN,213903
+# 營運組織：中文名稱待核實（原名：Lu Bin）
+IP-ASN,153168
+# 營運組織：中文名稱待核實（原名：Lu Wang）
+IP-ASN,212982
+# 營運組織：中文名稱待核實（原名：Luginbash AS）
+IP-ASN,135646
+# 營運組織：中文名稱待核實（原名：Luoyang, Henan Province, P.R.China.）
+IP-ASN,137687
+# 營運組織：中文名稱待核實（原名：Magna Automotive Technology and Service(Shanghai)Co.,Ltd）
+IP-ASN,55956
+# 營運組織：中文名稱待核實（原名：MAOQUN QIU）
+IP-ASN,219208
+# 營運組織：中文名稱待核實（原名：McKinsey & Consulting Company Inc. Shanghai）
+IP-ASN,63617
+# 營運組織：中文名稱待核實（原名：Mega Vantage Information Consulting Co., Ltd.）
+IP-ASN,63641
+# 營運組織：中文名稱待核實（原名：Meifeng Advertising Co., Ltd.）
+IP-ASN,38323
+# 營運組織：中文名稱待核實（原名：Melspectrum Technology Co., Ltd.）
+IP-ASN,218883
+# 營運組織：中文名稱待核實（原名：Microsoft (China) Co., Ltd.）
+IP-ASN,58862
+# 營運組織：中文名稱待核實（原名：Microsoft Mobile Alliance Internet Services Co., Ltd）
+IP-ASN,59067
+# 營運組織：中文名稱待核實（原名：Mingjie Wu）
+IP-ASN,212985
+# 營運組織：中文名稱待核實（原名：Mingyang Shen）
+IP-ASN,203236
+# 營運組織：中文名稱待核實（原名：Mintel Holding Limited）
+IP-ASN,152186
+# 營運組織：中文名稱待核實（原名：Mobius Wireless Solutions Ltd）
+IP-ASN,55786
+# 營運組織：中文名稱待核實（原名：Morgan Stanley Management Service (Shanghai) Limited）
+IP-ASN,7609
+IP-ASN,7653
+# 營運組織：中文名稱待核實（原名：MTS SYSTEM (China) Co.,Ltd）
+IP-ASN,137759
+# 營運組織：中文名稱待核實（原名：Nanjing Tiankai Information Technology Co.Ltd.）
+IP-ASN,211843
+# 營運組織：中文名稱待核實（原名：Nanjing）
+IP-ASN,134417
+# 營運組織：中文名稱待核實（原名：Nanning Huifa Technology Co Ltd）
+IP-ASN,152697
+# 營運組織：中文名稱待核實（原名：Nanning Huifa Technology Co., Ltd.）
+IP-ASN,214203
+# 營運組織：中文名稱待核實（原名：NATIONAL(SHANGHAI) NEW-TYPE INTERNET EXCHANGE POINT）
+IP-ASN,146762
+# 營運組織：中文名稱待核實（原名：Net God Information Technology (Beijing) Co., Ltd.）
+IP-ASN,137710
+# 營運組織：中文名稱待核實（原名：Net-Glyph Data Center）
+IP-ASN,24310
+# 營運組織：中文名稱待核實（原名：NetEase Building No.16 Ke Yun Road,）
+IP-ASN,45062
+# 營運組織：中文名稱待核實（原名：New Oriental Education & Technology Group Ltd.）
+IP-ASN,139177
+# 營運組織：中文名稱待核實（原名：New York University）
+IP-ASN,133475
+# 營運組織：中文名稱待核實（原名：NewMedia Express Pte Ltd）
+IP-ASN,133219
+# 營運組織：中文名稱待核實（原名：Ningbo Dahuamao Information Technology Co Ltd）
+IP-ASN,139317
+# 營運組織：中文名稱待核實（原名：Ningbo Nanbian Tuoluo Xinxi Jishu Co., Ltd）
+IP-ASN,138538
+# 營運組織：中文名稱待核實（原名：NINGBO, ZHEJIANG Province, P.R.China.）
+IP-ASN,136188
+# 營運組織：中文名稱待核實（原名：NINGXIA BROADCAST&TV NETWORK CO.,LTD）
+IP-ASN,63621
+# 營運組織：中文名稱待核實（原名：Ningxia West Cloud Data Technology Co.Ltd.）
+IP-ASN,135629
+# 營運組織：中文名稱待核實（原名：No. 207 Hualin Road, Fuzhou, Fujian, China）
+IP-ASN,24423
+# 營運組織：中文名稱待核實（原名：NO.11 Xi San Huan Zhong Road,Beijing）
+IP-ASN,18239
+# 營運組織：中文名稱待核實（原名：NO.18 Building University of Technology）
+IP-ASN,59089
+# 營運組織：中文名稱待核實（原名：No.293,Wanbao Avenue）
+IP-ASN,63835
+# 營運組織：中文名稱待核實（原名：No.3,Shu-Ma Road）
+IP-ASN,132147
+IP-ASN,132153
+# 營運組織：中文名稱待核實（原名：No.8 Xing Guang 5th Street, Opto-Mechatronics Industrial Park）
+IP-ASN,45071
+# 營運組織：中文名稱待核實（原名：Northern Lights Technologies LLC）
+IP-ASN,153330
+# 營運組織：中文名稱待核實（原名：NVIDIA）
+IP-ASN,38564
+IP-ASN,38834
+# 營運組織：中文名稱待核實（原名：Opera Software Technology (Beijing) Co., Ltd.）
+IP-ASN,136189
+# 營運組織：中文名稱待核實（原名：Oriental Cable Network Co., Ltd.）
+IP-ASN,9812
+# 營運組織：中文名稱待核實（原名：Pacific Insurance Technology Co., Ltd）
+IP-ASN,151313
+# 營運組織：中文名稱待核實（原名：Pacnet Business Solutions LTD）
+IP-ASN,37965
+# 營運組織：中文名稱待核實（原名：Peng Chen）
+IP-ASN,210738
+# 營運組織：中文名稱待核實（原名：Peng Wang）
+IP-ASN,215786
+# 營運組織：中文名稱待核實（原名：People.Cn CO.,LTD）
+IP-ASN,59029
+# 營運組織：中文名稱待核實（原名：PoloCloud Computing (Hong Kong) Limited）
+IP-ASN,150173
+# 營運組織：中文名稱待核實（原名：Poly facility (Beijing) Technology Co., Ltd.）
+IP-ASN,45097
+# 營運組織：中文名稱待核實（原名：Post Savings Bank of China Tower A, No.3）
+IP-ASN,55966
+# 營運組織：中文名稱待核實（原名：Priority of Fashion(Beijing)Information Technology Co.,Ltd）
+IP-ASN,58851
+# 營運組織：中文名稱待核實（原名：Puhe You）
+IP-ASN,214963
+# 營運組織：中文名稱待核實（原名：Qiankai Lin）
+IP-ASN,204142
+# 營運組織：中文名稱待核實（原名：Qiao Jiang）
+IP-ASN,209261
+# 營運組織：中文名稱待核實（原名：Qin Cloud Networks）
+IP-ASN,7721
+# 營運組織：中文名稱待核實（原名：Qingdao Cable TV Network Center）
+IP-ASN,24143
+# 營運組織：中文名稱待核實（原名：QingDao WangXin Telcom Corp. Limited）
+IP-ASN,59009
+# 營運組織：中文名稱待核實（原名：Qingdao Weidong Big Data Technology Co., Ltd）
+IP-ASN,137719
+# 營運組織：中文名稱待核實（原名：Qingdao, Shandong Province, P.R.China.）
+IP-ASN,136195
+# 營運組織：中文名稱待核實（原名：Qingdao,266000）
+IP-ASN,58541
+# 營運組織：中文名稱待核實（原名：Qiyu Huang）
+IP-ASN,218167
+# 營運組織：中文名稱待核實（原名：Qiyuan Chen）
+IP-ASN,213876
+# 營運組織：中文名稱待核實（原名：Quanzhou）
+IP-ASN,133776
+# 營運組織：中文名稱待核實（原名：QUN LIN）
+IP-ASN,200809
+# 營運組織：中文名稱待核實（原名：Rang Yang Bai Shi Chuang Yun Co., Limited）
+IP-ASN,137571
+# 營運組織：中文名稱待核實（原名：RBB InfoTech）
+IP-ASN,135671
+# 營運組織：中文名稱待核實（原名：RM 1706,Block A,Ocean Express,No.66）
+IP-ASN,38364
+# 營運組織：中文名稱待核實（原名：ROBLOX (SHENZHEN) DIGITAL SCIENCE AND TECHNOLOGY CO., LTD）
+IP-ASN,136766
+# 營運組織：中文名稱待核實（原名：RongHua Road No.11, Beijing Economy Technology Development Area, 100176）
+IP-ASN,9306
+# 營運組織：中文名稱待核實（原名：Rui Feng）
+IP-ASN,211575
+# 營運組織：中文名稱待核實（原名：Rui Li）
+IP-ASN,216100
+# 營運組織：中文名稱待核實（原名：RUNNAN WEN）
+IP-ASN,214040
+# 營運組織：中文名稱待核實（原名：Rural Credit Banks Funds Clearing Center）
+IP-ASN,139178
+# 營運組織：中文名稱待核實（原名：SAMSUNG SDS CHINA）
+IP-ASN,56013
+# 營運組織：中文名稱待核實（原名：Shandong Cloud Comb Culture CO.LTD）
+IP-ASN,63540
+# 營運組織：中文名稱待核實（原名：Shandong eshinton Network Technology Co., Ltd.）
+IP-ASN,139180
+# 營運組織：中文名稱待核實（原名：Shang Xu）
+IP-ASN,153033
+# 營運組織：中文名稱待核實（原名：Shanghai Blue Cloud Technology Co.,Ltd）
+IP-ASN,58593
+# 營運組織：中文名稱待核實（原名：Shanghai Data Solution Co., Ltd.）
+IP-ASN,23853
+# 營運組織：中文名稱待核實（原名：Shanghai DMT Information Network cor.,LTD.）
+IP-ASN,24141
+# 營運組織：中文名稱待核實（原名：Shanghai Great Wall Broadband Network Service Co., Ltd.）
+IP-ASN,131536
+# 營運組織：中文名稱待核實（原名：Shanghai Hewlett-Packard Co. Ltd. Dalian Branch）
+IP-ASN,146810
+# 營運組織：中文名稱待核實（原名：Shanghai Huiduan Technology Co., LTD.）
+IP-ASN,153726
+# 營運組織：中文名稱待核實（原名：Shanghai Information Network Co.,Ltd.）
+IP-ASN,45061
+# 營運組織：中文名稱待核實（原名：Shanghai Kuanhui Tech. Co.,ltd）
+IP-ASN,59083
+# 營運組織：中文名稱待核實（原名：Shanghai Luogu Network Technology Co., Ltd.）
+IP-ASN,151464
+# 營運組織：中文名稱待核實（原名：Shanghai Online Information Network Co.,Ltd）
+IP-ASN,56004
+# 營運組織：中文名稱待核實（原名：Shanghai Pudong Development Bank Co.,Ltd.）
+IP-ASN,56006
+IP-ASN,59068
+# 營運組織：中文名稱待核實（原名：Shanghai pujv Communication Technology co., Ltd.）
+IP-ASN,131524
+# 營運組織：中文名稱待核實（原名：Shanghai Qnet Networking Technology Co.,Ltd）
+IP-ASN,139112
+# 營運組織：中文名稱待核實（原名：Shanghai Rugu Info&Tech Co.,Ltd.）
+IP-ASN,139118
+# 營運組織：中文名稱待核實（原名：Shanghai ruisu Network Technology Co.,Ltd）
+IP-ASN,55994
+# 營運組織：中文名稱待核實（原名：Shanghai Sakura Communications Co., Ltd.,）
+IP-ASN,55999
+# 營運組織：中文名稱待核實（原名：shanghai science and technology network communication limited company）
+IP-ASN,17775
+# 營運組織：中文名稱待核實（原名：ShangHai Sensetime Technology Development Co., Ltd.）
+IP-ASN,146758
+# 營運組織：中文名稱待核實（原名：Shanghai Shuangyu Communication Technology co.,Ltd.）
+IP-ASN,136237
+# 營運組織：中文名稱待核實（原名：Shanghai Suiji Networks Tech. Co. Ltd.）
+IP-ASN,146813
+# 營運組織：中文名稱待核實（原名：Shanghai Telecom Haplink Network Co Ltd (Haplink)）
+IP-ASN,17739
+# 營運組織：中文名稱待核實（原名：Shanghai UCloud Information Technology Company Limited）
+IP-ASN,59077
+# 營運組織：中文名稱待核實（原名：Shanghai Yovole Networks Inc.）
+IP-ASN,45086
+# 營運組織：中文名稱待核實（原名：Shanghai Yuelungu Network Technology Co., Ltd）
+IP-ASN,151245
+# 營運組織：中文名稱待核實（原名：Shanxi Beacon Cloudscape）
+IP-ASN,137788
+# 營運組織：中文名稱待核實（原名：SHANXI CABLE&BROADCASTING INFORMATION NETWORK）
+IP-ASN,59084
+# 營運組織：中文名稱待核實（原名：Shanxi Datong Coal Group Communication Co., Ltd）
+IP-ASN,45113
+# 營運組織：中文名稱待核實（原名：Shen Jiale）
+IP-ASN,151187
+# 營運組織：中文名稱待核實（原名：Shen Zhen Hu Lian Xian Feng Technology Co., Limited）
+IP-ASN,138029
+# 營運組織：中文名稱待核實（原名：Shenfeng Chen）
+IP-ASN,218515
+# 營運組織：中文名稱待核實（原名：Shenyang Aerospace University）
+IP-ASN,151229
+# 營運組織：中文名稱待核實（原名：Shenyang Agricultural University）
+IP-ASN,139139
+# 營運組織：中文名稱待核實（原名：Shenzhen cyberlink Century Investment Co., Ltd.）
+IP-ASN,63571
+# 營運組織：中文名稱待核實（原名：Shenzhen Dianjiang Technology Co Ltd）
+IP-ASN,147008
+# 營運組織：中文名稱待核實（原名：Shenzhen FredCloud Computing Technology Co., Ltd.）
+IP-ASN,154402
+# 營運組織：中文名稱待核實（原名：ShenZhen HuaBo Technology Develop Co., Ltd.）
+IP-ASN,63620
+# 營運組織：中文名稱待核實（原名：Shenzhen Humeng Technology Co., Ltd）
+IP-ASN,151311
+# 營運組織：中文名稱待核實（原名：Shenzhen Information and Network Center）
+IP-ASN,23842
+# 營運組織：中文名稱待核實（原名：Shenzhen lesuyun Network Technology Co., Ltd）
+IP-ASN,151951
+# 營運組織：中文名稱待核實（原名：Shenzhen Moesys Computer System Co Ltd）
+IP-ASN,152118
+# 營運組織：中文名稱待核實（原名：SHENZHEN NOVA TECHNOLOGIES DEVELOPMENT.,LTD.）
+IP-ASN,9809
+# 營運組織：中文名稱待核實（原名：Shenzhen Pengcheng communication network Co., Ltd）
+IP-ASN,146772
+# 營運組織：中文名稱待核實（原名：Shenzhen Ping An Communication Technology Co.,Ltd）
+IP-ASN,23848
+# 營運組織：中文名稱待核實（原名：Shenzhen Qiyi Network Technology Co., Ltd.）
+IP-ASN,149304
+# 營運組織：中文名稱待核實（原名：Shenzhen Tencent Computer Systems Company Limited）
+IP-ASN,45090
+IP-ASN,132203
+# 營運組織：中文名稱待核實（原名：ShenZhen Topway Video Communication Co. Ltd）
+IP-ASN,17962
+# 營運組織：中文名稱待核實（原名：Shenzhenshi Zhongyun Shujujishu Youxiangongsi）
+IP-ASN,146822
+# 營運組織：中文名稱待核實（原名：SHI Li Li）
+IP-ASN,50922
+# 營運組織：中文名稱待核實（原名：SHICHAO TANG）
+IP-ASN,218381
+# 營運組織：中文名稱待核實（原名：Shijiazhuang IDC network, CHINANET Hebei province）
+IP-ASN,134760
+# 營運組織：中文名稱待核實（原名：Shiyu Zhou）
+IP-ASN,204518
+# 營運組織：中文名稱待核實（原名：SHIZHE XU）
+IP-ASN,51928
+# 營運組織：中文名稱待核實（原名：SHIZHENG NIE）
+IP-ASN,199392
+# 營運組織：中文名稱待核實（原名：shuai wang）
+IP-ASN,219480
+# 營運組織：中文名稱待核實（原名：Shuangyu Communications Technology Co., Limited）
+IP-ASN,137995
+# 營運組織：中文名稱待核實（原名：Shucheng Li）
+IP-ASN,206315
+# 營運組織：中文名稱待核實（原名：Sichuan Giraffe Technology Co., Ltd.）
+IP-ASN,57330
+# 營運組織：中文名稱待核實（原名：Sichuan Ruisu Technology Co., LTD）
+IP-ASN,151232
+# 營運組織：中文名稱待核實（原名：SiChuan XunYou Network Technologe Limit, co）
+IP-ASN,146834
+# 營運組織：中文名稱待核實（原名：SIEMENS LTD. CHINA）
+IP-ASN,9805
+# 營運組織：中文名稱待核實（原名：Sora You）
+IP-ASN,151331
+# 營運組織：中文名稱待核實（原名：State Power Information Net）
+IP-ASN,18241
+# 營運組織：中文名稱待核實（原名：Suqian Pugongying Network Service Co.,Ltd）
+IP-ASN,63567
+# 營運組織：中文名稱待核實（原名：Suzhou Honoka Technology Co Ltd）
+IP-ASN,151202
+# 營運組織：中文名稱待核實（原名：Suzhou Yesong Information Technology Co., Ltd.）
+IP-ASN,210634
+IP-ASN,213404
+# 營運組織：中文名稱待核實（原名：Suzhou Yesong Information Technology Co., Ltd）
+IP-ASN,154155
+# 營運組織：中文名稱待核實（原名：SXBCTV ,Internet Service Provider,）
+IP-ASN,23771
+# 營運組織：中文名稱待核實（原名：SY ICT）
+IP-ASN,152911
+# 營運組織：中文名稱待核實（原名：TAIKANG INSURANCE GROUP CO.,LTD.）
+IP-ASN,59074
+# 營運組織：中文名稱待核實（原名：TEDA Cable Television Network Co.,Ltd）
+IP-ASN,23840
+# 營運組織：中文名稱待核實（原名：TemasekTech.com）
+IP-ASN,139859
+# 營運組織：中文名稱待核實（原名：Tenonet (Hangzhou) Co Ltd）
+IP-ASN,153725
+# 營運組織：中文名稱待核實（原名：TermRat Network Limited）
+IP-ASN,154648
+# 營運組織：中文名稱待核實（原名：Test platform Service Center）
+IP-ASN,9405
+# 營運組織：中文名稱待核實（原名：The New Development Bank）
+IP-ASN,150166
+# 營運組織：中文名稱待核實（原名：The North United Cable Network.Inc）
+IP-ASN,59064
+# 營運組織：中文名稱待核實（原名：The State Information Center of P.R.China）
+IP-ASN,4859
+# 營運組織：中文名稱待核實（原名：Thomson Reuters (Beijing) Technology Development Co. Ltd）
+IP-ASN,139183
+# 營運組織：中文名稱待核實（原名：Tianhai InfoTech）
+IP-ASN,4842
+IP-ASN,139216
+# 營運組織：中文名稱待核實（原名：Tianhang Yuan）
+IP-ASN,205779
+# 營運組織：中文名稱待核實（原名：Tianjij,300000）
+IP-ASN,58542
+# 營運組織：中文名稱待核實（原名：Tianjin GiantDC Data Technology Co.Ltd）
+IP-ASN,146841
+# 營運組織：中文名稱待核實（原名：Tianjin Tianzhan Technology Co., Ltd.）
+IP-ASN,216224
+# 營運組織：中文名稱待核實（原名：Tiefu Chen）
+IP-ASN,207317
+# 營運組織：中文名稱待核實（原名：TOHU Public Internet）
+IP-ASN,140731
+# 營運組織：中文名稱待核實（原名：Trans-Eurasia Information Network (TEIN2) - North）
+IP-ASN,24489
+# 營運組織：中文名稱待核實（原名：Trans-Eurasia Information Network (TEIN2) - SG）
+IP-ASN,24490
+# 營運組織：中文名稱待核實（原名：Tsinghua University）
+IP-ASN,45576
+# 營運組織：中文名稱待核實（原名：TupleTech Corporation）
+IP-ASN,138211
+IP-ASN,138401
+# 營運組織：中文名稱待核實（原名：TWD2 Education and Research Network）
+IP-ASN,24239
+# 營運組織：中文名稱待核實（原名：UNICOM InnerMongolia province network）
+IP-ASN,139007
+# 營運組織：中文名稱待核實（原名：UNION FU WAH DIGITAL TECHNOLOGY LIMITED）
+IP-ASN,134578
+# 營運組織：中文名稱待核實（原名：University Of Chinese Academy Of Social Sciences）
+IP-ASN,146782
+# 營運組織：中文名稱待核實（原名：Vincent Yang）
+IP-ASN,206729
+# 營運組織：中文名稱待核實（原名：Visa Information Technology Beijing Co. Ltd.）
+IP-ASN,135432
+# 營運組織：中文名稱待核實（原名：Volkswagen (China) Investment Co., LTD）
+IP-ASN,131497
+# 營運組織：中文名稱待核實（原名：Wal-mart (China) Investment Co., Ltd.）
+IP-ASN,59049
+IP-ASN,131558
+# 營運組織：中文名稱待核實（原名：Wang Dehong）
+IP-ASN,153185
+# 營運組織：中文名稱待核實（原名：Wang Gongrui）
+IP-ASN,153172
+# 營運組織：中文名稱待核實（原名：Wang Jiacheng）
+IP-ASN,150141
+# 營運組織：中文名稱待核實（原名：Wang Jianwei）
+IP-ASN,153189
+# 營運組織：中文名稱待核實（原名：Wang Lei）
+IP-ASN,213545
+# 營運組織：中文名稱待核實（原名：Wang Lin）
+IP-ASN,153034
+# 營運組織：中文名稱待核實（原名：Wei Tang）
+IP-ASN,211992
+# 營運組織：中文名稱待核實（原名：Wei Teng LIn）
+IP-ASN,200789
+# 營運組織：中文名稱待核實（原名：Weikang Zeng）
+IP-ASN,214955
+# 營運組織：中文名稱待核實（原名：WeiYi Network Technology Co., Ltd）
+IP-ASN,63695
+# 營運組織：中文名稱待核實（原名：Wen ZhangYu）
+IP-ASN,201674
+# 營運組織：中文名稱待核實（原名：Wende Tan）
+IP-ASN,209300
+# 營運組織：中文名稱待核實（原名：WENZHOU, ZHEJIANG Province, P.R.China.）
+IP-ASN,134771
+# 營運組織：中文名稱待核實（原名：west wing no.157,dongsi west street Dongcheng, Beijing, China）
+IP-ASN,38381
+# 營運組織：中文名稱待核實（原名：Wingmark Matrix (Wuhan) Computer Systems Co Ltd）
+IP-ASN,137264
+# 營運組織：中文名稱待核實（原名：WJY (Shanghai) Technology Co., Ltd.）
+IP-ASN,142207
+# 營運組織：中文名稱待核實（原名：WMGS Consulting (Shenzhen) Co.Ltd）
+IP-ASN,137806
+# 營運組織：中文名稱待核實（原名：Wu Chunyu）
+IP-ASN,153187
+# 營運組織：中文名稱待核實（原名：Wu Qi）
+IP-ASN,138535
+# 營運組織：中文名稱待核實（原名：Wu Zhiyuan）
+IP-ASN,209650
+# 營運組織：中文名稱待核實（原名：Wu'an Chihong Network Technology Co., Ltd.）
+IP-ASN,139874
+# 營運組織：中文名稱待核實（原名：Wuhan LSHIY Network Technology Co., Ltd.）
+IP-ASN,24144
+# 營運組織：中文名稱待核實（原名：Wuxi Education Information Management Service Center）
+IP-ASN,139090
+# 營運組織：中文名稱待核實（原名：XI WU）
+IP-ASN,213582
+# 營運組織：中文名稱待核實（原名：Xi'an WeiShiJi Network Technology LTD）
+IP-ASN,154010
+# 營運組織：中文名稱待核實（原名：Xiamen Jiufu Network Co., Ltd.）
+IP-ASN,58026
+# 營運組織：中文名稱待核實（原名：Xiamen）
+IP-ASN,133775
+# 營運組織：中文名稱待核實（原名：Xiang Zhou）
+IP-ASN,219332
+# 營運組織：中文名稱待核實（原名：Xiangyang, Hubei Province, P.R.China.）
+IP-ASN,136192
+# 營運組織：中文名稱待核實（原名：Xiao Tan）
+IP-ASN,209574
+# 營運組織：中文名稱待核實（原名：XIAO YANG WEN RUI）
+IP-ASN,212532
+# 營運組織：中文名稱待核實（原名：xiao yuqing）
+IP-ASN,200472
+# 營運組織：中文名稱待核實（原名：Xiaodong Qi）
+IP-ASN,49904
+# 營運組織：中文名稱待核實（原名：Xilin Xie）
+IP-ASN,207303
+# 營運組織：中文名稱待核實（原名：XIN BING XIAN）
+IP-ASN,199310
+# 營運組織：中文名稱待核實（原名：Xing Qingyu）
+IP-ASN,215502
+# 營運組織：中文名稱待核實（原名：XingRui Li）
+IP-ASN,208754
+# 營運組織：中文名稱待核實（原名：XINHUA NEWS AGENCY）
+IP-ASN,17781
+# 營運組織：中文名稱待核實（原名：XINJIANG BROADCAST NETWORK CO.,LTD）
+IP-ASN,131526
+# 營運組織：中文名稱待核實（原名：Xinjiang Rural Credit Union）
+IP-ASN,139161
+# 營運組織：中文名稱待核實（原名：Xinrun Li）
+IP-ASN,201705
+# 營運組織：中文名稱待核實（原名：Xinyu Wei）
+IP-ASN,205603
+# 營運組織：中文名稱待核實（原名：XINYU ZHANG）
+IP-ASN,207615
+# 營運組織：中文名稱待核實（原名：Xiong'an, Hebei Province, P.R.China.）
+IP-ASN,136197
+# 營運組織：中文名稱待核實（原名：Xiwei Ye）
+IP-ASN,212793
+# 營運組織：中文名稱待核實（原名：Xu Jiayou）
+IP-ASN,153186
+# 營運組織：中文名稱待核實（原名：XU YINUO）
+IP-ASN,218668
+# 營運組織：中文名稱待核實（原名：XU ZIYAO）
+IP-ASN,197626
+# 營運組織：中文名稱待核實（原名：XUAN ZHU）
+IP-ASN,200103
+# 營運組織：中文名稱待核實（原名：Xuanchen Xiang）
+IP-ASN,204244
+# 營運組織：中文名稱待核實（原名：Xue Desen）
+IP-ASN,132479
+# 營運組織：中文名稱待核實（原名：Xuluo Chen）
+IP-ASN,213625
+# 營運組織：中文名稱待核實（原名：XUXX-AS）
+IP-ASN,218380
+# 營運組織：中文名稱待核實（原名：Xyhelper Inc）
+IP-ASN,152631
+# 營運組織：中文名稱待核實（原名：Yahoo-Inc）
+IP-ASN,24376
+# 營運組織：中文名稱待核實（原名：Yan Xiangdong）
+IP-ASN,219300
+# 營運組織：中文名稱待核實（原名：YANG HAOJING）
+IP-ASN,207292
+# 營運組織：中文名稱待核實（原名：Yang Liuchang）
+IP-ASN,216299
+# 營運組織：中文名稱待核實（原名：Yang Mengqi）
+IP-ASN,136535
+# 營運組織：中文名稱待核實（原名：Yang Qi）
+IP-ASN,209218
+# 營運組織：中文名稱待核實（原名：Yang Xuyao）
+IP-ASN,140682
+# 營運組織：中文名稱待核實（原名：Yangyu Chen）
+IP-ASN,208618
+# 營運組織：中文名稱待核實（原名：Yaoheng Digital (Shanghai) Technology Co., Ltd.）
+IP-ASN,202782
+# 營運組織：中文名稱待核實（原名：Yaoxuan Chen）
+IP-ASN,200959
+# 營運組織：中文名稱待核實（原名：YBY Technology (Shanghai) Co., Ltd.）
+IP-ASN,137785
+# 營運組織：中文名稱待核實（原名：Ye Liliang）
+IP-ASN,214899
+# 營運組織：中文名稱待核實（原名：YICHANG, Hubei Province, P.R.China.）
+IP-ASN,136191
+# 營運組織：中文名稱待核實（原名：Yichen Shi）
+IP-ASN,200720
+# 營運組織：中文名稱待核實（原名：Yifan Li）
+IP-ASN,200853
+# 營運組織：中文名稱待核實（原名：Yifu Yu）
+IP-ASN,44421
+# 營運組織：中文名稱待核實（原名：Yijia Xu）
+IP-ASN,210352
+# 營運組織：中文名稱待核實（原名：YIKAI-ZHAO）
+IP-ASN,208679
+# 營運組織：中文名稱待核實（原名：Yisong Wang）
+IP-ASN,214921
+# 營運組織：中文名稱待核實（原名：YIYUAN CHEN）
+IP-ASN,219207
+# 營運組織：中文名稱待核實（原名：Yu Dong）
+IP-ASN,152921
+# 營運組織：中文名稱待核實（原名：YU WANG）
+IP-ASN,218985
+# 營運組織：中文名稱待核實（原名：Yuan Xue）
+IP-ASN,44446
+# 營運組織：中文名稱待核實（原名：Yuchen Ma）
+IP-ASN,204185
+# 營運組織：中文名稱待核實（原名：Yujie Zhao）
+IP-ASN,210773
+# 營運組織：中文名稱待核實（原名：Yunify Technologies Inc.）
+IP-ASN,59078
+# 營運組織：中文名稱待核實（原名：Yunnan Telecom）
+IP-ASN,134421
+# 營運組織：中文名稱待核實（原名：Yunsheng Deng）
+IP-ASN,218796
+# 營運組織：中文名稱待核實（原名：Yusys Financial Cloud）
+IP-ASN,139141
+# 營運組織：中文名稱待核實（原名：Zaozhuang,Shandong Province, P.R.China.）
+IP-ASN,137690
+# 營運組織：中文名稱待核實（原名：Zeng Yukai）
+IP-ASN,202396
+# 營運組織：中文名稱待核實（原名：Zeofast Network）
+IP-ASN,10111
+# 營運組織：中文名稱待核實（原名：Zero Cirrus Cloud Computing (Shanghai) Co., Ltd.）
+IP-ASN,138545
+# 營運組織：中文名稱待核實（原名：Zero）
+IP-ASN,139231
+# 營運組織：中文名稱待核實（原名：Zhang Chong）
+IP-ASN,153190
+# 營運組織：中文名稱待核實（原名：Zhang Fuyu）
+IP-ASN,152922
+# 營運組織：中文名稱待核實（原名：ZHANG XIYUAN）
+IP-ASN,219378
+# 營運組織：中文名稱待核實（原名：Zhang Zongyu）
+IP-ASN,207338
+# 營運組織：中文名稱待核實（原名：Zhanrui Tian）
+IP-ASN,202335
+# 營運組織：中文名稱待核實（原名：Zhao Chenglin）
+IP-ASN,152920
+# 營運組織：中文名稱待核實（原名：Zhejiang Aiyun Network Technology Co Ltd）
+IP-ASN,142111
+# 營運組織：中文名稱待核實（原名：Zhejiang Geely Holding Group）
+IP-ASN,139099
+# 營運組織：中文名稱待核實（原名：ZHEJIANG PROVINCE NEW-TYPE INTERNET EXCHANGE POINT CO.,LTD.）
+IP-ASN,139136
+# 營運組織：中文名稱待核實（原名：Zhejiang Ruili Information Technology Co., Ltd）
+IP-ASN,59037
+# 營運組織：中文名稱待核實（原名：Zhejiang Taobao Network Co.,Ltd）
+IP-ASN,24429
+# 營運組織：中文名稱待核實（原名：Zhejiang WuLian Network Technology Co.,Ltd.）
+IP-ASN,37969
+# 營運組織：中文名稱待核實（原名：Zhengda Li）
+IP-ASN,219489
+# 營運組織：中文名稱待核實（原名：Zhengzhou Fastidc Technology Co.,Ltd.）
+IP-ASN,56005
+# 營運組織：中文名稱待核實（原名：Zhengzhou longling technology ltd.）
+IP-ASN,133952
+# 營運組織：中文名稱待核實（原名：Zhijiang Zangque Trading Co., Ltd.）
+IP-ASN,207299
+# 營運組織：中文名稱待核實（原名：zhiwensun）
+IP-ASN,203655
+# 營運組織：中文名稱待核實（原名：ZhongShanShi QiYi HuDong WangLuoKeJi Ltd）
+IP-ASN,136250
+# 營運組織：中文名稱待核實（原名：Zhou Yang）
+IP-ASN,151785
+# 營運組織：中文名稱待核實（原名：Zhuhai Xiyun Cloud Technology Co Ltd）
+IP-ASN,142586
+# 營運組織：中文名稱待核實（原名：Zhuhai Xiyun Cloud Technology Co., Ltd.）
+IP-ASN,214439
+# 營運組織：中文名稱待核實（原名：Zichao Heng）
+IP-ASN,205532
+# 營運組織：中文名稱待核實（原名：ZiMo Wang）
+IP-ASN,219210
+# 營運組織：中文名稱待核實（原名：Zoro Limited）
+IP-ASN,152134
+# 營運組織：中文名稱待核實（原名：ZTE Corporation）
+IP-ASN,135426
+# 營運組織：中金支付有限公司
+IP-ASN,63634
+# 營運組織：騰訊雲計算（北京）有限責任公司
+IP-ASN,133478

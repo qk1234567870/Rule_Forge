@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.xeonbd.com",
+        "mirrors.hostever.com"
+      ]
+    }
+  ]
+}

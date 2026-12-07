@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cloudtasks.googleapis.com"
+  - "DOMAIN,cloudtasks.mtls.googleapis.com"

@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,walletobjects.googleapis.com"
+  - "DOMAIN,walletobjects.mtls.googleapis.com"

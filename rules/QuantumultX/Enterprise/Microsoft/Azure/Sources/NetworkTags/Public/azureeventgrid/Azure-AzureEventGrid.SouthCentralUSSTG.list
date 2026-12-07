@@ -1,0 +1,4 @@
+ip-cidr,20.45.113.0/25,proxy
+ip-cidr,57.152.162.0/23,proxy
+ip-cidr,57.152.164.0/22,proxy
+ip-cidr,57.152.168.0/23,proxy
