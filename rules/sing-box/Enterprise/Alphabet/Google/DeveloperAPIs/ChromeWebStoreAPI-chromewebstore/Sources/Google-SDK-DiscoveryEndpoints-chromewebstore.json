@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "chromewebstore.googleapis.com",
+        "chromewebstore.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

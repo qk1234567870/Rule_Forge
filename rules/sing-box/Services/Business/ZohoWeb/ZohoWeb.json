@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "catalyst.zoho.com",
+        "www.zoho.com",
+        "www.zohowebstatic.com"
+      ]
+    }
+  ]
+}

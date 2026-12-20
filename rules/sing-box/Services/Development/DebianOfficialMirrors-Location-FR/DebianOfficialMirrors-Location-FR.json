@@ -1,0 +1,31 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "apt.tetaneutral.net",
+        "deb-mir1.naitways.net",
+        "deb.syxpi.fr",
+        "debian.apt-mirror.de",
+        "debian.mirrors.ovh.net",
+        "debian.obspm.fr",
+        "debian.polytech-lille.fr",
+        "debian.proxad.net",
+        "ftp.crifo.org",
+        "ftp.ec-m.fr",
+        "ftp.fr.debian.org",
+        "ftp.lip6.fr",
+        "ftp.u-picardie.fr",
+        "ftp.u-strasbg.fr",
+        "miroir.univ-lorraine.fr",
+        "mirror.abaclouda.net",
+        "mirror.apio-sys.fr",
+        "mirror.debian.ikoula.com",
+        "mirror.gitoyen.net",
+        "mirror.ibcp.fr",
+        "mirror.johnnybegood.fr",
+        "mirrors.ircam.fr"
+      ]
+    }
+  ]
+}

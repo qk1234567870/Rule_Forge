@@ -1,0 +1,12 @@
+host,runtime-v2-lex.af-south-1.amazonaws.com,proxy
+host,runtime-v2-lex.ap-northeast-1.amazonaws.com,proxy
+host,runtime-v2-lex.ap-northeast-2.amazonaws.com,proxy
+host,runtime-v2-lex.ap-southeast-1.amazonaws.com,proxy
+host,runtime-v2-lex.ap-southeast-2.amazonaws.com,proxy
+host,runtime-v2-lex.ca-central-1.amazonaws.com,proxy
+host,runtime-v2-lex.eu-central-1.amazonaws.com,proxy
+host,runtime-v2-lex.eu-west-1.amazonaws.com,proxy
+host,runtime-v2-lex.eu-west-2.amazonaws.com,proxy
+host,runtime-v2-lex.us-east-1.amazonaws.com,proxy
+host,runtime-v2-lex.us-gov-west-1.amazonaws.com,proxy
+host,runtime-v2-lex.us-west-2.amazonaws.com,proxy

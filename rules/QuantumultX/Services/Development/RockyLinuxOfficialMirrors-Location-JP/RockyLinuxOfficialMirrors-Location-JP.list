@@ -1,0 +1,5 @@
+host,ftp.iij.ad.jp,proxy
+host,ftp.jaist.ac.jp,proxy
+host,ftp.yz.yamagata-u.ac.jp,proxy
+host,rocky-linux-asia-northeast1.production.gcp.mirrors.ctrliq.cloud,proxy
+host,rocky-linux-asia-northeast2.production.gcp.mirrors.ctrliq.cloud,proxy

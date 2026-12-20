@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cloudresourcemanager.googleapis.com"
+  - "DOMAIN,cloudresourcemanager.mtls.googleapis.com"

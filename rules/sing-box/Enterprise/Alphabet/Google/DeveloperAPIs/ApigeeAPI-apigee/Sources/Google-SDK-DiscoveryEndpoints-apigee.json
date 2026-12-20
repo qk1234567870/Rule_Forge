@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "apigee.ch.rep.googleapis.com",
+        "apigee.eu.rep.googleapis.com",
+        "apigee.googleapis.com",
+        "apigee.in.rep.googleapis.com",
+        "apigee.mtls.googleapis.com",
+        "apigee.sa.rep.googleapis.com",
+        "apigee.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

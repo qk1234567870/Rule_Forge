@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api-au.zoom.us",
+        "api-ca.zoom.us",
+        "api-eu.zoom.us",
+        "api-in.zoom.us",
+        "api-sa.zoom.us",
+        "api-sg.zoom.us",
+        "api-uk.zoom.us",
+        "api-us.zoom.us",
+        "api.zoom.us"
+      ]
+    }
+  ]
+}

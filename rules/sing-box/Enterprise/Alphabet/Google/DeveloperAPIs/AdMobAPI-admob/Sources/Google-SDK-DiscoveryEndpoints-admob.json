@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "admob.googleapis.com",
+        "admob.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

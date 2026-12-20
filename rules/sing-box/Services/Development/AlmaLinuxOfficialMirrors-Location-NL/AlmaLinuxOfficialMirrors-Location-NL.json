@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mirror.liteserver.nl",
+        "almalinux.mirror.wearetriple.com",
+        "mirror.bitency.nl",
+        "mirror.lyrahosting.com",
+        "mirror.maple-hosting.com",
+        "mirror.nforce.com",
+        "mirror.nl.leaseweb.net",
+        "mirror.previder.nl",
+        "mirror.spectraip.net",
+        "mirror.transip.net",
+        "mirror.wd6.net",
+        "mirrors.hostiserver.com",
+        "mirrors.mvps.net",
+        "mirrors.xtom.nl",
+        "nl.mirror.flokinet.net"
+      ]
+    }
+  ]
+}

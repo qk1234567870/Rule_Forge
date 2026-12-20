@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gb.mirrors.cicku.me",
+        "mirror.freethought.uk",
+        "mirrors.melbourne.co.uk",
+        "rocky-linux-europe-west2.production.gcp.mirrors.ctrliq.cloud",
+        "rockylinux.mirrorservice.org"
+      ]
+    }
+  ]
+}

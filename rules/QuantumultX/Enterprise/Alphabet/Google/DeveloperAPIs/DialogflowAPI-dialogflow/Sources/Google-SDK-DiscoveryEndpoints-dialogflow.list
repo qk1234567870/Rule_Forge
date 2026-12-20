@@ -1,0 +1,3 @@
+host,dialogflow.googleapis.com,proxy
+host,dialogflow.mtls.googleapis.com,proxy
+host,dialogflow.us.rep.googleapis.com,proxy

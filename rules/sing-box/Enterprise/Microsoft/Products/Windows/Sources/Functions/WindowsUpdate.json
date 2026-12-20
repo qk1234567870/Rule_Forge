@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "emdl.ws.microsoft.com",
+        "tsfe.trafficshaping.dsp.mp.microsoft.com"
+      ]
+    }
+  ]
+}

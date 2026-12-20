@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.archlinux.si",
+        "mirror.tux.si",
+        "www.sooftware.com"
+      ]
+    }
+  ]
+}

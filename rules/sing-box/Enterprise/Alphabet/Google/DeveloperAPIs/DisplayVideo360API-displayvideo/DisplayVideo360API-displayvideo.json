@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "displayvideo.googleapis.com",
+        "displayvideo.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

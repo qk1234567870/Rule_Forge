@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ask4.mm.fcix.net",
+        "b4sh.mm.fcix.net",
+        "divergentnetworks.mm.fcix.net",
+        "fedora.mirrorservice.org",
+        "gb.mirrors.cicku.me",
+        "mirror.cov.ukservers.com",
+        "mirrors.20i.com"
+      ]
+    }
+  ]
+}

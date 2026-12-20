@@ -1,0 +1,6 @@
+[
+  "full:route53-fips.amazonaws.com",
+  "full:route53.amazonaws.com",
+  "full:route53.amazonaws.com.cn",
+  "full:route53.us-gov.amazonaws.com"
+]

@@ -1,0 +1,3 @@
+host,debian.web.trex.fi,proxy
+host,ftp.fi.debian.org,proxy
+host,mirror.5i.fi,proxy

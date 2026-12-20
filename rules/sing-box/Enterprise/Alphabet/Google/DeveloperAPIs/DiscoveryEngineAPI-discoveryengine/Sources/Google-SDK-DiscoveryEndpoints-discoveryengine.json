@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "discoveryengine.googleapis.com",
+        "discoveryengine.mtls.googleapis.com",
+        "discoveryengine.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "braket.eu-north-1.amazonaws.com",
+        "braket.eu-north-1.api.aws",
+        "braket.eu-west-2.amazonaws.com",
+        "braket.eu-west-2.api.aws",
+        "braket.us-east-1.amazonaws.com",
+        "braket.us-east-1.api.aws",
+        "braket.us-west-1.amazonaws.com",
+        "braket.us-west-1.api.aws",
+        "braket.us-west-2.amazonaws.com",
+        "braket.us-west-2.api.aws"
+      ]
+    }
+  ]
+}

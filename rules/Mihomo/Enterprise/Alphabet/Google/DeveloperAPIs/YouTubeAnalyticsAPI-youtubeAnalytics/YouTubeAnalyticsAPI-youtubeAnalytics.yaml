@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,youtubeanalytics.googleapis.com"
+  - "DOMAIN,youtubeanalytics.mtls.googleapis.com"

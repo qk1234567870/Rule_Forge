@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "marketingplatformadmin.googleapis.com",
+        "marketingplatformadmin.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

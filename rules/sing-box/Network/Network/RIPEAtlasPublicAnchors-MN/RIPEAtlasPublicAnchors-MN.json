@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mn-uln-as45204.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

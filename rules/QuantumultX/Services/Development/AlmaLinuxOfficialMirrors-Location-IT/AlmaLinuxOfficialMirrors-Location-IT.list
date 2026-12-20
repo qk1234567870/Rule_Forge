@@ -1,0 +1,4 @@
+host,almalinux.mirror.garr.it,proxy
+host,it1.mirror.vhosting-it.com,proxy
+host,it2.mirror.vhosting-it.com,proxy
+host,mirror-it-01.monovm.com,proxy

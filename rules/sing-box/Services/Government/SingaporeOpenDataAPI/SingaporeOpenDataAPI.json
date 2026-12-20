@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api-open.data.gov.sg"
+      ]
+    }
+  ]
+}

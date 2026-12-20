@@ -1,0 +1,7 @@
+host,bugs.python.org,proxy
+host,docs.python.org,proxy
+host,files.pythonhosted.org,proxy
+host,mail.python.org,proxy
+host,pypi.org,proxy
+host,python.org,proxy
+host,wiki.python.org,proxy

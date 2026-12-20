@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "www.rappi.cl",
+        "www.rappi.co.cr",
+        "www.rappi.com.ar",
+        "www.rappi.com.br",
+        "www.rappi.com.co",
+        "www.rappi.com.ec",
+        "www.rappi.com.mx",
+        "www.rappi.com.pe",
+        "www.rappi.com.uy"
+      ]
+    }
+  ]
+}

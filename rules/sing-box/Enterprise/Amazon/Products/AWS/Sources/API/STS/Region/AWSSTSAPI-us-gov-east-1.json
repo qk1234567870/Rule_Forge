@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sts.us-gov-east-1.amazonaws.com",
+        "sts.us-gov-east-1.api.aws"
+      ]
+    }
+  ]
+}

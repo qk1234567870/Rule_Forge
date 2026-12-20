@@ -1,0 +1,4 @@
+host,admin-remotebuildexecution.googleapis.com,proxy
+host,admin-remotebuildexecution.mtls.googleapis.com,proxy
+host,remotebuildexecution.googleapis.com,proxy
+host,remotebuildexecution.mtls.googleapis.com,proxy

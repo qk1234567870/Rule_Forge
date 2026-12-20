@@ -1,0 +1,7 @@
+host,apigee.ch.rep.googleapis.com,proxy
+host,apigee.eu.rep.googleapis.com,proxy
+host,apigee.googleapis.com,proxy
+host,apigee.in.rep.googleapis.com,proxy
+host,apigee.mtls.googleapis.com,proxy
+host,apigee.sa.rep.googleapis.com,proxy
+host,apigee.us.rep.googleapis.com,proxy

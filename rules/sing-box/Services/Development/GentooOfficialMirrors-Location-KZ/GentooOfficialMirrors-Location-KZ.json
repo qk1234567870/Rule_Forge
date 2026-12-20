@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.ps.kz",
+        "rhea.kz.ext.planetunix.net"
+      ]
+    }
+  ]
+}

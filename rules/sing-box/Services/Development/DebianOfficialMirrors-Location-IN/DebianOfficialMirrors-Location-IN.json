@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.mirror.net.in",
+        "mirror.nitc.ac.in"
+      ]
+    }
+  ]
+}

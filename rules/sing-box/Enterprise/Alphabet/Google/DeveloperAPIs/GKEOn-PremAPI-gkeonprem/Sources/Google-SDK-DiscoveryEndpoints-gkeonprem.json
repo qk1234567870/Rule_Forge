@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gkeonprem.googleapis.com",
+        "gkeonprem.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

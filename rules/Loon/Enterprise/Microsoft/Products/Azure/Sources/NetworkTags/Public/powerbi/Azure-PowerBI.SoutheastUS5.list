@@ -1,0 +1,5 @@
+IP-CIDR,74.7.188.74/31,no-resolve
+IP-CIDR,74.7.188.112/30,no-resolve
+IP-CIDR,74.7.188.120/29,no-resolve
+IP-CIDR6,2603:1030:1502:2::3c0/122,no-resolve
+IP-CIDR6,2603:1030:1502:2::500/123,no-resolve

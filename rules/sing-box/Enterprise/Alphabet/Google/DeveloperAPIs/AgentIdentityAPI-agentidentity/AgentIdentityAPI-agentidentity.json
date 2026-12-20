@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "agentidentity.eu.rep.googleapis.com",
+        "agentidentity.googleapis.com",
+        "agentidentity.mtls.googleapis.com",
+        "agentidentity.us-central1.rep.googleapis.com",
+        "agentidentity.us-east1.rep.googleapis.com",
+        "agentidentity.us-east4.rep.googleapis.com",
+        "agentidentity.us-east7.rep.googleapis.com",
+        "agentidentity.us-west1.rep.googleapis.com",
+        "agentidentity.us-west8.rep.googleapis.com",
+        "agentidentity.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

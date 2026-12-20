@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kartolo.sby.datautama.net.id",
+        "mirror.unair.ac.id"
+      ]
+    }
+  ]
+}

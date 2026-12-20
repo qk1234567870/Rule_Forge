@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fm-pni-as139759.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

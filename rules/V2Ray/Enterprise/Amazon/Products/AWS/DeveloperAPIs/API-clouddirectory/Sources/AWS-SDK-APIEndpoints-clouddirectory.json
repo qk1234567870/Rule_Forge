@@ -1,0 +1,12 @@
+[
+  "full:clouddirectory.ap-southeast-1.amazonaws.com",
+  "full:clouddirectory.ap-southeast-2.amazonaws.com",
+  "full:clouddirectory.ca-central-1.amazonaws.com",
+  "full:clouddirectory.eu-central-1.amazonaws.com",
+  "full:clouddirectory.eu-west-1.amazonaws.com",
+  "full:clouddirectory.eu-west-2.amazonaws.com",
+  "full:clouddirectory.us-east-1.amazonaws.com",
+  "full:clouddirectory.us-east-2.amazonaws.com",
+  "full:clouddirectory.us-gov-west-1.amazonaws.com",
+  "full:clouddirectory.us-west-2.amazonaws.com"
+]

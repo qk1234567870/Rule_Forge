@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "orgpolicy.googleapis.com",
+        "orgpolicy.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

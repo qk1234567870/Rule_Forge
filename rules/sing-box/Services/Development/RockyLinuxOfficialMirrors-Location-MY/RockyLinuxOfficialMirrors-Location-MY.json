@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirrors.ipserverone.com",
+        "rocky.mirror.thegigabit.com"
+      ]
+    }
+  ]
+}

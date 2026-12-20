@@ -1,0 +1,9 @@
+host,speech.europe-west1.rep.googleapis.com,proxy
+host,speech.europe-west2.rep.googleapis.com,proxy
+host,speech.europe-west3.rep.googleapis.com,proxy
+host,speech.europe-west4.rep.googleapis.com,proxy
+host,speech.googleapis.com,proxy
+host,speech.me-west1.rep.googleapis.com,proxy
+host,speech.mtls.googleapis.com,proxy
+host,speech.us-central1.rep.googleapis.com,proxy
+host,speech.us-west1.rep.googleapis.com,proxy

@@ -1,0 +1,7 @@
+ip-cidr,51.107.154.0/30,proxy
+ip-cidr,51.107.250.44/30,proxy
+ip-cidr,51.107.251.104/29,proxy
+ip6-cidr,2603:1020:b04::2a0/125,proxy
+ip6-cidr,2603:1020:b04:2::5a8/125,proxy
+ip6-cidr,2603:1020:b04:2::5b0/126,proxy
+ip6-cidr,2603:1020:b04:402::80/125,proxy

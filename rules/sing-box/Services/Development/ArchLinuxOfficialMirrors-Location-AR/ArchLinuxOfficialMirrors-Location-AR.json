@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "arch.s-levi.com",
+        "archlinux.juancho.com.ar"
+      ]
+    }
+  ]
+}

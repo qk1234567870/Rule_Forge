@@ -1,0 +1,2 @@
+host,storagebatchoperations.googleapis.com,proxy
+host,storagebatchoperations.mtls.googleapis.com,proxy

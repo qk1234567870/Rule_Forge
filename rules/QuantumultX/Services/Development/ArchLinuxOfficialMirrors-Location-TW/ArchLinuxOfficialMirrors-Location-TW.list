@@ -1,0 +1,6 @@
+host,archlinux.ccns.ncku.edu.tw,proxy
+host,archlinux.cs.nycu.edu.tw,proxy
+host,mirror.archlinux.tw,proxy
+host,mirror.twds.com.tw,proxy
+host,taipei.mirror.pkgbuild.com,proxy
+host,tw.mirrors.cicku.me,proxy

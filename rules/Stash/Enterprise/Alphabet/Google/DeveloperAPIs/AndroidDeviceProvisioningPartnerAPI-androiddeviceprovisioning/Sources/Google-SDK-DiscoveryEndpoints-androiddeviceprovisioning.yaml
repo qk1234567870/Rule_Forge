@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,androiddeviceprovisioning.googleapis.com"
+  - "DOMAIN,androiddeviceprovisioning.mtls.googleapis.com"

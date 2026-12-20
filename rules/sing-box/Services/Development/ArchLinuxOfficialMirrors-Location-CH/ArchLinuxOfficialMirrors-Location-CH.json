@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.lan.brgn.ch",
+        "ch.mirrors.cicku.me",
+        "mirror.arch-linux.ch",
+        "mirror.hb9hil.org",
+        "mirror.init7.net",
+        "mirror.metanet.ch",
+        "mirror.puzzle.ch",
+        "mirror.ungleich.ch",
+        "pkg.adfinis-on-exoscale.ch",
+        "theswissbay.ch"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "servicenetworking.googleapis.com",
+        "servicenetworking.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

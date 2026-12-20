@@ -1,0 +1,8 @@
+host,batch.chinacloudapi.cn,proxy
+host,gallery.chinacloudapi.cn,proxy
+host,graph.chinacloudapi.cn,proxy
+host,login.chinacloudapi.cn,proxy
+host,management.chinacloudapi.cn,proxy
+host,management.core.chinacloudapi.cn,proxy
+host,portal.azure.cn,proxy
+host,rest.media.chinacloudapi.cn,proxy

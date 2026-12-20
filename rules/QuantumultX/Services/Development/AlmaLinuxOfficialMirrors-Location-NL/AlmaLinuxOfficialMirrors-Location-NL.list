@@ -1,0 +1,15 @@
+host,almalinux.mirror.liteserver.nl,proxy
+host,almalinux.mirror.wearetriple.com,proxy
+host,mirror.bitency.nl,proxy
+host,mirror.lyrahosting.com,proxy
+host,mirror.maple-hosting.com,proxy
+host,mirror.nforce.com,proxy
+host,mirror.nl.leaseweb.net,proxy
+host,mirror.previder.nl,proxy
+host,mirror.spectraip.net,proxy
+host,mirror.transip.net,proxy
+host,mirror.wd6.net,proxy
+host,mirrors.hostiserver.com,proxy
+host,mirrors.mvps.net,proxy
+host,mirrors.xtom.nl,proxy
+host,nl.mirror.flokinet.net,proxy

@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "apigtwb2c.us.dell.com",
+        "coresvcs.amds.dell.com",
+        "raas.dell.com",
+        "sacommercial.apis.dell.com",
+        "saservices.dell.com"
+      ]
+    }
+  ]
+}

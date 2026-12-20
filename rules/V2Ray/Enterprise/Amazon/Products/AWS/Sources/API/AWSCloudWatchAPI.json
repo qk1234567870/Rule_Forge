@@ -1,0 +1,10 @@
+[
+  "full:monitoring-fips.us-east-1.amazonaws.com",
+  "full:monitoring-fips.us-east-2.amazonaws.com",
+  "full:monitoring-fips.us-east-2.api.aws",
+  "full:monitoring-fips.us-west-1.amazonaws.com",
+  "full:monitoring-fips.us-west-2.amazonaws.com",
+  "full:monitoring.ap-east-2.amazonaws.com",
+  "full:monitoring.us-east-2.amazonaws.com",
+  "full:monitoring.us-east-2.api.aws"
+]

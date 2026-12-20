@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cw-wil-as272996.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

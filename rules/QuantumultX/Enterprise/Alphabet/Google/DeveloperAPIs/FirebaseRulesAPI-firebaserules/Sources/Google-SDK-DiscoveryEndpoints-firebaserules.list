@@ -1,0 +1,2 @@
+host,firebaserules.googleapis.com,proxy
+host,firebaserules.mtls.googleapis.com,proxy

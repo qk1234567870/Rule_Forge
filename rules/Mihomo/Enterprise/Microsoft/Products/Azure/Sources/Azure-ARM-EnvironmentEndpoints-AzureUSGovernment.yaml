@@ -1,0 +1,9 @@
+payload:
+  - "DOMAIN,batch.core.usgovcloudapi.net"
+  - "DOMAIN,gallery.usgovcloudapi.net"
+  - "DOMAIN,graph.windows.net"
+  - "DOMAIN,login.microsoftonline.us"
+  - "DOMAIN,management.core.usgovcloudapi.net"
+  - "DOMAIN,management.usgovcloudapi.net"
+  - "DOMAIN,portal.azure.us"
+  - "DOMAIN,rest.media.usgovcloudapi.net"

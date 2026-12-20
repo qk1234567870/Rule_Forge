@@ -1,0 +1,16 @@
+host,cdn.netbsd.org,proxy
+host,ftp.allbsd.org,proxy
+host,ftp.fsn.hu,proxy
+host,ftp.iij.ad.jp,proxy
+host,ftp.jaist.ac.jp,proxy
+host,ftp.kaist.ac.kr,proxy
+host,ftp.netbsd.org,proxy
+host,ftp.nluug.nl,proxy
+host,ftp.uni-erlangen.de,proxy
+host,mirror.isoc.org.il,proxy
+host,mirror.planetunix.net,proxy
+host,mirrors.up.pt,proxy
+host,mirrorservice.org,proxy
+host,netbsd.mirror-services.net,proxy
+host,nyftp.netbsd.org,proxy
+host,www.nic.funet.fi,proxy

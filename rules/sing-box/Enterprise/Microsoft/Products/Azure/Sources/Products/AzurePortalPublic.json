@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gallery.azure.com",
+        "portal.azure.com"
+      ]
+    }
+  ]
+}

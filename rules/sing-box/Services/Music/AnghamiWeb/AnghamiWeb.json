@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "artwork.anghcdn.co",
+        "phoenix.anghcdn.co",
+        "www.anghami.com"
+      ]
+    }
+  ]
+}

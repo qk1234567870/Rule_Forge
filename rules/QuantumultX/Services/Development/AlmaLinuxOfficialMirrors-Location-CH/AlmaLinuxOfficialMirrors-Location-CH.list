@@ -1,0 +1,4 @@
+host,linuxsoft.cern.ch,proxy
+host,mirror.bf-net.ch,proxy
+host,mirror.init7.net,proxy
+host,pkg.adfinis-on-exoscale.ch,proxy

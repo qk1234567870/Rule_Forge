@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "metadata.geo-fips.us-gov-west-1.amazonaws.com",
+        "metadata.geo.ap-northeast-1.amazonaws.com",
+        "metadata.geo.ap-south-1.amazonaws.com",
+        "metadata.geo.ap-southeast-1.amazonaws.com",
+        "metadata.geo.ap-southeast-2.amazonaws.com",
+        "metadata.geo.ap-southeast-5.amazonaws.com",
+        "metadata.geo.ca-central-1.amazonaws.com",
+        "metadata.geo.eu-central-1.amazonaws.com",
+        "metadata.geo.eu-north-1.amazonaws.com",
+        "metadata.geo.eu-south-2.amazonaws.com",
+        "metadata.geo.eu-west-1.amazonaws.com",
+        "metadata.geo.eu-west-2.amazonaws.com",
+        "metadata.geo.sa-east-1.amazonaws.com",
+        "metadata.geo.us-east-1.amazonaws.com",
+        "metadata.geo.us-east-2.amazonaws.com",
+        "metadata.geo.us-gov-west-1.amazonaws.com",
+        "metadata.geo.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

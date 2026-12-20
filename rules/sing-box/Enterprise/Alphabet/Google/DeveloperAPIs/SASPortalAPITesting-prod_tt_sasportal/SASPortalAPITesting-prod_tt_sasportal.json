@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "prod-tt-sasportal.googleapis.com",
+        "prod-tt-sasportal.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

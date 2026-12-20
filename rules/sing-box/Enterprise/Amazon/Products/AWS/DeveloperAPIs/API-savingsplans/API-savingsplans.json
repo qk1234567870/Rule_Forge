@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "savingsplans.amazonaws.com",
+        "savingsplans.cn-north-1.amazonaws.com.cn",
+        "savingsplans.cn-northwest-1.amazonaws.com.cn"
+      ]
+    }
+  ]
+}

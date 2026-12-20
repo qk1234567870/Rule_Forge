@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "voiceid-fips.ca-central-1.amazonaws.com",
+        "voiceid-fips.us-east-1.amazonaws.com",
+        "voiceid-fips.us-west-2.amazonaws.com",
+        "voiceid.ap-northeast-1.amazonaws.com",
+        "voiceid.ap-southeast-1.amazonaws.com",
+        "voiceid.ap-southeast-2.amazonaws.com",
+        "voiceid.ca-central-1.amazonaws.com",
+        "voiceid.eu-central-1.amazonaws.com",
+        "voiceid.eu-west-2.amazonaws.com",
+        "voiceid.us-east-1.amazonaws.com",
+        "voiceid.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

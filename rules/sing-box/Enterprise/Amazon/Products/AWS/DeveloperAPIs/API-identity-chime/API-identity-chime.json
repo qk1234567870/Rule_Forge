@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "identity-chime-fips.us-east-1.amazonaws.com",
+        "identity-chime.eu-central-1.amazonaws.com",
+        "identity-chime.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

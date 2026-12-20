@@ -1,0 +1,5 @@
+host,api.diagnostics.office.com,proxy
+host,apibasic.diagnostics.office.com,proxy
+host,autodiscover-s.outlook.com,proxy
+host,autodiscover.outlook.com,proxy
+host,officecdn.microsoft.com,proxy

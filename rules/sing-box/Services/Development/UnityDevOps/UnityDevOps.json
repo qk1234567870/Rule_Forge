@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "asiaeast1-00-cloud.plasticscm.com",
+        "asianortheast1-00-cloud.plasticscm.com",
+        "euwest4-00-cloud.plasticscm.com",
+        "prd-azure-eastjp-01-cloud.plasticscm.com",
+        "prd-azure-eastus-01-cloud.plasticscm.com",
+        "prd-azure-seasia-01-cloud.plasticscm.com",
+        "prd-azure-westeu-01-cloud.plasticscm.com",
+        "useast4-00-cloud.plasticscm.com"
+      ]
+    }
+  ]
+}

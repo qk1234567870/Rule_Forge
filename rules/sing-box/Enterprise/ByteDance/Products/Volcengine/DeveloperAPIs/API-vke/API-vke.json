@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "vke.ap-southeast-1.volcengineapi.com",
+        "vke.ap-southeast-3.volcengineapi.com",
+        "vke.cn-beijing.volcengineapi.com",
+        "vke.cn-guangzhou.volcengineapi.com",
+        "vke.cn-hongkong.volcengineapi.com",
+        "vke.cn-shanghai.volcengineapi.com"
+      ]
+    }
+  ]
+}

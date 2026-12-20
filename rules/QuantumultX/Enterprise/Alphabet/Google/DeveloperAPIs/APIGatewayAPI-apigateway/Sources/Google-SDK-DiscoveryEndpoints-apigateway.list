@@ -1,0 +1,2 @@
+host,apigateway.googleapis.com,proxy
+host,apigateway.mtls.googleapis.com,proxy

@@ -1,0 +1,8 @@
+host,monitoring-fips.us-east-1.amazonaws.com,proxy
+host,monitoring-fips.us-east-2.amazonaws.com,proxy
+host,monitoring-fips.us-east-2.api.aws,proxy
+host,monitoring-fips.us-west-1.amazonaws.com,proxy
+host,monitoring-fips.us-west-2.amazonaws.com,proxy
+host,monitoring.ap-east-2.amazonaws.com,proxy
+host,monitoring.us-east-2.amazonaws.com,proxy
+host,monitoring.us-east-2.api.aws,proxy

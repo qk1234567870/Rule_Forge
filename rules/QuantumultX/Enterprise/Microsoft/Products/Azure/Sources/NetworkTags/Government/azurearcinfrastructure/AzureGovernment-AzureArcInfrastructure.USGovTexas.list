@@ -1,0 +1,8 @@
+ip-cidr,20.140.57.112/30,proxy
+ip-cidr,20.140.60.116/30,proxy
+ip-cidr,20.140.138.0/29,proxy
+ip-cidr,52.127.34.194/31,proxy
+ip-cidr,52.127.38.196/30,proxy
+ip-cidr,52.243.243.40/29,proxy
+ip-cidr,52.243.243.48/31,proxy
+ip6-cidr,2001:489a:3403:6::5d0/124,proxy

@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mnl.aws.repo.almalinux.org"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+IP-CIDR,52.131.22.0/24,no-resolve
+IP-CIDR,52.131.27.64/26,no-resolve
+IP-CIDR,159.27.195.64/26,no-resolve
+IP-CIDR,159.27.203.64/26,no-resolve
+IP-CIDR6,2406:e500:2602:1::300/120,no-resolve

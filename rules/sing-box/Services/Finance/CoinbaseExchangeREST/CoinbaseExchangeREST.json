@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.exchange.coinbase.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cloudshell.googleapis.com"
+  - "DOMAIN,cloudshell.mtls.googleapis.com"

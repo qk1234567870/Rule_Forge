@@ -1,0 +1,12 @@
+[
+  "full:cloudscheduler.googleapis.com",
+  "full:cloudscheduler.mtls.googleapis.com",
+  "full:cloudscheduler.us-central1.rep.googleapis.com",
+  "full:cloudscheduler.us-east1.rep.googleapis.com",
+  "full:cloudscheduler.us-east4.rep.googleapis.com",
+  "full:cloudscheduler.us-south1.rep.googleapis.com",
+  "full:cloudscheduler.us-west1.rep.googleapis.com",
+  "full:cloudscheduler.us-west2.rep.googleapis.com",
+  "full:cloudscheduler.us-west3.rep.googleapis.com",
+  "full:cloudscheduler.us-west4.rep.googleapis.com"
+]

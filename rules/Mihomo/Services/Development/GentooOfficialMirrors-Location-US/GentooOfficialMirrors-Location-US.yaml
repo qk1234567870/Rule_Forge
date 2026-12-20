@@ -1,0 +1,13 @@
+payload:
+  - "DOMAIN,gentoo.osuosl.org"
+  - "DOMAIN,mirror.clarkson.edu"
+  - "DOMAIN,mirror.cs.odu.edu"
+  - "DOMAIN,mirror.leaseweb.com"
+  - "DOMAIN,mirror.planetunix.net"
+  - "DOMAIN,mirror.rackspace.com"
+  - "DOMAIN,mirror.servaxnet.com"
+  - "DOMAIN,mirror.umd.edu"
+  - "DOMAIN,mirrors.kernel.org"
+  - "DOMAIN,mirrors.mit.edu"
+  - "DOMAIN,mirrors.rit.edu"
+  - "DOMAIN,us.mirrors.cicku.me"

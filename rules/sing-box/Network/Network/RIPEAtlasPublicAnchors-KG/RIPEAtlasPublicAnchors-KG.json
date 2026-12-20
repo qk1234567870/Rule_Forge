@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kg-fru-as207369.anchors.atlas.ripe.net",
+        "kg-fru-as61399.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

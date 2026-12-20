@@ -1,0 +1,4 @@
+host,sts-fips.ca-west-1.amazonaws.com,proxy
+host,sts-fips.ca-west-1.api.aws,proxy
+host,sts.ca-west-1.amazonaws.com,proxy
+host,sts.ca-west-1.api.aws,proxy

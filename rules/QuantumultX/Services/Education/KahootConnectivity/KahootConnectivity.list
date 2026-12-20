@@ -1,0 +1,12 @@
+host,access-2.kahoot.com,proxy
+host,apis.kahoot.it,proxy
+host,assets-cdn.kahoot.it,proxy
+host,captcha.kahoot.it,proxy
+host,create.kahoot.it,proxy
+host,game.kahoot.it,proxy
+host,kahoot.com,proxy
+host,kahoot.it,proxy
+host,media.kahoot.it,proxy
+host,new-game.kahoot.it,proxy
+host,play.kahoot.it,proxy
+host,test.kahoot.it,proxy

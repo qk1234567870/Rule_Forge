@@ -1,0 +1,4 @@
+ip-cidr,96.0.94.0/23,proxy
+ip-cidr,96.0.108.0/24,proxy
+ip-cidr,96.0.112.0/21,proxy
+ip-cidr,96.0.176.0/22,proxy

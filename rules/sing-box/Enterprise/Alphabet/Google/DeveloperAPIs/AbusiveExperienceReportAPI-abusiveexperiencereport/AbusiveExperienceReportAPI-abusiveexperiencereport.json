@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "abusiveexperiencereport.googleapis.com",
+        "abusiveexperiencereport.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

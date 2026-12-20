@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.pau.edu.tr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "pk-lhe-as152605.anchors.atlas.ripe.net",
+        "pk-lhe-as17557-client.anchors.atlas.ripe.net",
+        "pk-lyp-as138910.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

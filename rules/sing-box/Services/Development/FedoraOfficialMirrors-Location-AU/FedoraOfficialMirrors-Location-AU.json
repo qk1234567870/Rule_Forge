@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gsl-syd.mm.fcix.net",
+        "lchs.mm.fcix.net",
+        "mirror.aarnet.edu.au",
+        "syd.mirror.rackspace.com"
+      ]
+    }
+  ]
+}

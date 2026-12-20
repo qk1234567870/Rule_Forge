@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "frauddetector.ap-southeast-1.amazonaws.com",
+        "frauddetector.ap-southeast-2.amazonaws.com",
+        "frauddetector.eu-west-1.amazonaws.com",
+        "frauddetector.us-east-1.amazonaws.com",
+        "frauddetector.us-east-2.amazonaws.com",
+        "frauddetector.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

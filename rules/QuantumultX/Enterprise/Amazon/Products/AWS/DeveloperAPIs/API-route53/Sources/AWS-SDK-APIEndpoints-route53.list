@@ -1,0 +1,4 @@
+host,route53-fips.amazonaws.com,proxy
+host,route53.amazonaws.com,proxy
+host,route53.amazonaws.com.cn,proxy
+host,route53.us-gov.amazonaws.com,proxy

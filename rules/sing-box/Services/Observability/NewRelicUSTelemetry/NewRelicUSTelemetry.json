@@ -1,0 +1,43 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "aws-api.dualstack.nr-data.net",
+        "aws-api.newrelic.com",
+        "bam-cell.nr-data.net",
+        "bam.dualstack.nr-data.net",
+        "bam.nr-data.net",
+        "cloud-collector.dualstack.nr-data.net",
+        "cloud-collector.newrelic.com",
+        "collector.dualstack.nr-data.net",
+        "collector.newrelic.com",
+        "csec.nr-data.net",
+        "identity-api.dualstack.newrelic.com",
+        "identity-api.newrelic.com",
+        "infra-api.dualstack.nr-data.net",
+        "infra-api.newrelic.com",
+        "infrastructure-command-api.dualstack.newrelic.com",
+        "infrastructure-command-api.newrelic.com",
+        "insights-collector.dualstack.nr-data.net",
+        "insights-collector.newrelic.com",
+        "log-api.dualstack.nr-data.net",
+        "log-api.newrelic.com",
+        "metric-api.dualstack.nr-data.net",
+        "metric-api.newrelic.com",
+        "mobile-collector.dualstack.nr-data.net",
+        "mobile-collector.newrelic.com",
+        "mobile-crash.dualstack.nr-data.net",
+        "mobile-crash.newrelic.com",
+        "mobile-symbol-upload.newrelic.com",
+        "nrql-lookup.service.newrelic.com",
+        "opamp.service.newrelic.com",
+        "otlp.dualstack.nr-data.net",
+        "otlp.nr-data.net",
+        "system-identity-oauth.service.newrelic.com",
+        "trace-api.dualstack.nr-data.net",
+        "trace-api.newrelic.com"
+      ]
+    }
+  ]
+}

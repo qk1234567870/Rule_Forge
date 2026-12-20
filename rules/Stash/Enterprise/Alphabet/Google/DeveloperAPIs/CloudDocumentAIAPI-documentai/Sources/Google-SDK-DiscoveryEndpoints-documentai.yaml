@@ -1,0 +1,11 @@
+payload:
+  - "DOMAIN,documentai.asia-south1.rep.googleapis.com"
+  - "DOMAIN,documentai.asia-southeast1.rep.googleapis.com"
+  - "DOMAIN,documentai.australia-southeast1.rep.googleapis.com"
+  - "DOMAIN,documentai.eu.rep.googleapis.com"
+  - "DOMAIN,documentai.europe-west2.rep.googleapis.com"
+  - "DOMAIN,documentai.europe-west3.rep.googleapis.com"
+  - "DOMAIN,documentai.googleapis.com"
+  - "DOMAIN,documentai.mtls.googleapis.com"
+  - "DOMAIN,documentai.northamerica-northeast1.rep.googleapis.com"
+  - "DOMAIN,documentai.us.rep.googleapis.com"

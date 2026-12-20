@@ -1,0 +1,51 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "codepipeline-fips.ca-central-1.amazonaws.com",
+        "codepipeline-fips.us-east-1.amazonaws.com",
+        "codepipeline-fips.us-east-2.amazonaws.com",
+        "codepipeline-fips.us-gov-east-1.amazonaws.com",
+        "codepipeline-fips.us-gov-west-1.amazonaws.com",
+        "codepipeline-fips.us-west-1.amazonaws.com",
+        "codepipeline-fips.us-west-2.amazonaws.com",
+        "codepipeline.af-south-1.amazonaws.com",
+        "codepipeline.ap-east-1.amazonaws.com",
+        "codepipeline.ap-northeast-1.amazonaws.com",
+        "codepipeline.ap-northeast-2.amazonaws.com",
+        "codepipeline.ap-northeast-3.amazonaws.com",
+        "codepipeline.ap-south-1.amazonaws.com",
+        "codepipeline.ap-south-2.amazonaws.com",
+        "codepipeline.ap-southeast-1.amazonaws.com",
+        "codepipeline.ap-southeast-2.amazonaws.com",
+        "codepipeline.ap-southeast-3.amazonaws.com",
+        "codepipeline.ap-southeast-4.amazonaws.com",
+        "codepipeline.ap-southeast-5.amazonaws.com",
+        "codepipeline.ap-southeast-6.amazonaws.com",
+        "codepipeline.ca-central-1.amazonaws.com",
+        "codepipeline.cn-north-1.amazonaws.com.cn",
+        "codepipeline.cn-northwest-1.amazonaws.com.cn",
+        "codepipeline.eu-central-1.amazonaws.com",
+        "codepipeline.eu-central-2.amazonaws.com",
+        "codepipeline.eu-north-1.amazonaws.com",
+        "codepipeline.eu-south-1.amazonaws.com",
+        "codepipeline.eu-south-2.amazonaws.com",
+        "codepipeline.eu-west-1.amazonaws.com",
+        "codepipeline.eu-west-2.amazonaws.com",
+        "codepipeline.eu-west-3.amazonaws.com",
+        "codepipeline.eusc-de-east-1.amazonaws.eu",
+        "codepipeline.il-central-1.amazonaws.com",
+        "codepipeline.me-central-1.amazonaws.com",
+        "codepipeline.me-south-1.amazonaws.com",
+        "codepipeline.sa-east-1.amazonaws.com",
+        "codepipeline.us-east-1.amazonaws.com",
+        "codepipeline.us-east-2.amazonaws.com",
+        "codepipeline.us-gov-east-1.amazonaws.com",
+        "codepipeline.us-gov-west-1.amazonaws.com",
+        "codepipeline.us-west-1.amazonaws.com",
+        "codepipeline.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirrors.chroot.ro",
+        "mirrors.pidginhost.com"
+      ]
+    }
+  ]
+}

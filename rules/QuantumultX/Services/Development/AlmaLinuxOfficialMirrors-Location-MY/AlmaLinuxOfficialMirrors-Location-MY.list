@@ -1,0 +1,5 @@
+host,almalinux.mirror.thegigabit.com,proxy
+host,mirror.serverfreak.com,proxy
+host,mirrors.gbnetwork.com,proxy
+host,mirrors.ipserverone.com,proxy
+host,repo.shinjiru.com,proxy

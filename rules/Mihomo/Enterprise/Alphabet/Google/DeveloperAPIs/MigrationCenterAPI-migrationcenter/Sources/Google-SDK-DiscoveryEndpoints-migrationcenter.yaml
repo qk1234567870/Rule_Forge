@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,migrationcenter.googleapis.com"
+  - "DOMAIN,migrationcenter.mtls.googleapis.com"

@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "corp.vcdn.vn",
+        "ir.vng.com.vn",
+        "vng.com.vn"
+      ]
+    }
+  ]
+}

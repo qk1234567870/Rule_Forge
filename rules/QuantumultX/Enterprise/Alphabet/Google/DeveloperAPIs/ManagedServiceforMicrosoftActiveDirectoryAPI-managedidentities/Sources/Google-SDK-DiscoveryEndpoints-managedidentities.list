@@ -1,0 +1,2 @@
+host,managedidentities.googleapis.com,proxy
+host,managedidentities.mtls.googleapis.com,proxy

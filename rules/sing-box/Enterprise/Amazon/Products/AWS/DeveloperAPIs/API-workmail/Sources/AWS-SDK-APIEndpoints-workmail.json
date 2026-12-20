@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "workmail.eu-west-1.amazonaws.com",
+        "workmail.us-east-1.amazonaws.com",
+        "workmail.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

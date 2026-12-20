@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.agh.edu.pl",
+        "ftp.pl.debian.org",
+        "ftp.psnc.pl",
+        "ftp.task.gda.pl"
+      ]
+    }
+  ]
+}

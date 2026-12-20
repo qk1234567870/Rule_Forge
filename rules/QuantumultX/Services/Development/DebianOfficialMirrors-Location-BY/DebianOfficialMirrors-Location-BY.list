@@ -1,0 +1,3 @@
+host,ftp.by.debian.org,proxy
+host,ftp.byfly.by,proxy
+host,mirror.datacenter.by,proxy

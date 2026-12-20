@@ -1,0 +1,3 @@
+host,index.golang.org,proxy
+host,proxy.golang.org,proxy
+host,sum.golang.org,proxy

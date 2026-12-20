@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,policysimulator.googleapis.com"
+  - "DOMAIN,policysimulator.mtls.googleapis.com"

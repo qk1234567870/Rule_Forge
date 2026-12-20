@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "privateca.googleapis.com",
+        "privateca.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

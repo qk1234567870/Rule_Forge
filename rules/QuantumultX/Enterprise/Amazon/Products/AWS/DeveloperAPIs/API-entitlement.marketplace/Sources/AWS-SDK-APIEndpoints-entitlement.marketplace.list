@@ -1,0 +1,5 @@
+host,entitlement-marketplace.cn-northwest-1.amazonaws.com.cn,proxy
+host,entitlement-marketplace.cn-northwest-1.api.amazonwebservices.com.cn,proxy
+host,entitlement-marketplace.us-east-1.api.aws,proxy
+host,entitlement.marketplace.eusc-de-east-1.amazonaws.eu,proxy
+host,entitlement.marketplace.us-east-1.amazonaws.com,proxy

@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "downloadmirror.intel.com",
+        "dsadata.intel.com",
+        "www.intel.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+host,cloudfunctions.googleapis.com,proxy
+host,cloudfunctions.mtls.googleapis.com,proxy

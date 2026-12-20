@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "am-avr-as212183.anchors.atlas.ripe.net",
+        "am-evn-as51225.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

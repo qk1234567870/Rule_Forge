@@ -1,0 +1,8 @@
+IP-CIDR,40.74.146.40/29,no-resolve
+IP-CIDR,40.75.34.24/29,no-resolve
+IP-CIDR,52.138.90.24/29,no-resolve
+IP-CIDR,68.220.82.64/29,no-resolve
+IP-CIDR6,2603:1030:40b:400::888/125,no-resolve
+IP-CIDR6,2603:1030:40b:800::88/125,no-resolve
+IP-CIDR6,2603:1030:40b:c00::88/125,no-resolve
+IP-CIDR6,2603:1030:40b:1000::/125,no-resolve

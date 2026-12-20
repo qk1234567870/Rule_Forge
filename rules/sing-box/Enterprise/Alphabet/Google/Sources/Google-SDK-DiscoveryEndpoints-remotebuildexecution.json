@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "admin-remotebuildexecution.googleapis.com",
+        "admin-remotebuildexecution.mtls.googleapis.com",
+        "remotebuildexecution.googleapis.com",
+        "remotebuildexecution.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

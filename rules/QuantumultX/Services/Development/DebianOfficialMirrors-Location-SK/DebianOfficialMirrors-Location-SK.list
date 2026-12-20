@@ -1,0 +1,4 @@
+host,deb.bbxnet.sk,proxy
+host,ftp.antik.sk,proxy
+host,ftp.debian.sk,proxy
+host,ftp.sk.debian.org,proxy

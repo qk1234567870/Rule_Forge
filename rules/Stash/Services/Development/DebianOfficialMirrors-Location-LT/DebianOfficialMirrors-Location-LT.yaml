@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,debian.balt.net"
+  - "DOMAIN,debian.mirror.vu.lt"
+  - "DOMAIN,ftp.lt.debian.org"
+  - "DOMAIN,mirror.litnet.lt"

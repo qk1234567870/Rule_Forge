@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "agent.api.astra.dell.com",
+        "api.agent.dcca.dell.com",
+        "csgdtm-svc-agent.dell.com",
+        "hb.apis.dell.com"
+      ]
+    }
+  ]
+}

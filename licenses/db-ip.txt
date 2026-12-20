@@ -1,0 +1,5 @@
+IP geolocation and ASN data by DB-IP (https://db-ip.com/).
+DB-IP Lite, Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Country.mmdb and ASN.mmdb: decompressed originals; country.dat: converted from DB-IP Country Lite CSV to V2Ray GeoIP protobuf.
+Data has reduced accuracy compared with commercial DB-IP. No endorsement.

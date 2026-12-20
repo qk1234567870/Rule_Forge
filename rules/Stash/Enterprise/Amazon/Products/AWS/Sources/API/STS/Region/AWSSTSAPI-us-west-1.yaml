@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,sts-fips.us-west-1.amazonaws.com"
+  - "DOMAIN,sts-fips.us-west-1.api.aws"
+  - "DOMAIN,sts.us-west-1.amazonaws.com"
+  - "DOMAIN,sts.us-west-1.api.aws"

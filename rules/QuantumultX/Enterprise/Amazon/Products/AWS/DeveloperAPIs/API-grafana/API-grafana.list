@@ -1,0 +1,12 @@
+host,grafana.ap-northeast-1.amazonaws.com,proxy
+host,grafana.ap-northeast-2.amazonaws.com,proxy
+host,grafana.ap-southeast-1.amazonaws.com,proxy
+host,grafana.ap-southeast-2.amazonaws.com,proxy
+host,grafana.eu-central-1.amazonaws.com,proxy
+host,grafana.eu-west-1.amazonaws.com,proxy
+host,grafana.eu-west-2.amazonaws.com,proxy
+host,grafana.us-east-1.amazonaws.com,proxy
+host,grafana.us-east-2.amazonaws.com,proxy
+host,grafana.us-gov-east-1.amazonaws.com,proxy
+host,grafana.us-gov-west-1.amazonaws.com,proxy
+host,grafana.us-west-2.amazonaws.com,proxy

@@ -1,0 +1,5 @@
+host,zdmapi.zoom.us,proxy
+host,zoom.us,proxy
+host-suffix,zoom.com,proxy
+host-suffix,zoom.com.cn,proxy
+host-suffix,zoom.us,proxy

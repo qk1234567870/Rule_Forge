@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "brieger.esalq.usp.br",
+        "cran-r.c3sl.ufpr.br",
+        "vps.fmvz.usp.br"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "prod.otel.kaizen.nvidia.com"
+      ]
+    }
+  ]
+}

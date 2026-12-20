@@ -1,0 +1,2 @@
+host,bigqueryconnection.googleapis.com,proxy
+host,bigqueryconnection.mtls.googleapis.com,proxy

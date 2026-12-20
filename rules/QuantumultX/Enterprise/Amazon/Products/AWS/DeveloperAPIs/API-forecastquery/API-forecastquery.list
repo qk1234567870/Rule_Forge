@@ -1,0 +1,13 @@
+host,forecastquery-fips.us-east-1.amazonaws.com,proxy
+host,forecastquery-fips.us-east-2.amazonaws.com,proxy
+host,forecastquery-fips.us-west-2.amazonaws.com,proxy
+host,forecastquery.ap-northeast-1.amazonaws.com,proxy
+host,forecastquery.ap-northeast-2.amazonaws.com,proxy
+host,forecastquery.ap-south-1.amazonaws.com,proxy
+host,forecastquery.ap-southeast-1.amazonaws.com,proxy
+host,forecastquery.ap-southeast-2.amazonaws.com,proxy
+host,forecastquery.eu-central-1.amazonaws.com,proxy
+host,forecastquery.eu-west-1.amazonaws.com,proxy
+host,forecastquery.us-east-1.amazonaws.com,proxy
+host,forecastquery.us-east-2.amazonaws.com,proxy
+host,forecastquery.us-west-2.amazonaws.com,proxy

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.ek-cer.hu",
+        "hu.mirror.frigyes.dev"
+      ]
+    }
+  ]
+}

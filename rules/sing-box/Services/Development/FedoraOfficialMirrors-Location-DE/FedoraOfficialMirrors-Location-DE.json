@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "de.mirrors.cicku.me",
+        "ftp-stud.hs-esslingen.de",
+        "ftp.agdsn.de",
+        "ftp.fau.de",
+        "ftp.uni-stuttgart.de",
+        "mirror.23m.com",
+        "mirror.dogado.de",
+        "mirror.imt-systems.com",
+        "mirror.netzwerge.de",
+        "mirror.plusline.net",
+        "mirror.rabisu.com",
+        "mirror.stadtwerke-soest.de",
+        "mirror.vsm.sh",
+        "mirrors.n-ix.net",
+        "mirrors.xtom.de"
+      ]
+    }
+  ]
+}

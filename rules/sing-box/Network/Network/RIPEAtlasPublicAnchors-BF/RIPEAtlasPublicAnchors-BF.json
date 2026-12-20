@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "bf-oua-as328010.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

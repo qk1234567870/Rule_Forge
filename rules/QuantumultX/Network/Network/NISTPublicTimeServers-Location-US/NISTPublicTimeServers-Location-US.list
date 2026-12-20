@@ -1,0 +1,17 @@
+host,time-a-b.nist.gov,proxy
+host,time-a-g.nist.gov,proxy
+host,time-a-wwv.nist.gov,proxy
+host,time-b-b.nist.gov,proxy
+host,time-b-g.nist.gov,proxy
+host,time-b-wwv.nist.gov,proxy
+host,time-c-b.nist.gov,proxy
+host,time-c-g.nist.gov,proxy
+host,time-c-wwv.nist.gov,proxy
+host,time-d-b.nist.gov,proxy
+host,time-d-g.nist.gov,proxy
+host,time-d-wwv.nist.gov,proxy
+host,time-e-b.nist.gov,proxy
+host,time-e-g.nist.gov,proxy
+host,time-e-wwv.nist.gov,proxy
+host,time-f-g.nist.gov,proxy
+host,time.nist.gov,proxy

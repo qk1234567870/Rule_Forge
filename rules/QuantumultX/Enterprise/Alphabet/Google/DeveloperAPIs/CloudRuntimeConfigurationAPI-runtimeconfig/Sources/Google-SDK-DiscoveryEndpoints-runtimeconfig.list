@@ -1,0 +1,2 @@
+host,runtimeconfig.googleapis.com,proxy
+host,runtimeconfig.mtls.googleapis.com,proxy

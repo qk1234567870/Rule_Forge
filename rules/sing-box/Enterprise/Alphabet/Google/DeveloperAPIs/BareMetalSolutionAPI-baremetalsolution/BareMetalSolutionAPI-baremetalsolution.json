@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "baremetalsolution.googleapis.com",
+        "baremetalsolution.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

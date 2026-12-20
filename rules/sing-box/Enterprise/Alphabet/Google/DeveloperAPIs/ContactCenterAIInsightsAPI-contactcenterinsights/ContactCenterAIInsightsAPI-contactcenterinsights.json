@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "contactcenterinsights.googleapis.com",
+        "contactcenterinsights.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

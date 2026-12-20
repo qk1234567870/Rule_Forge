@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mobile.mercadopago.com.ar",
+        "www.mercadopago.com.ar",
+        "www.mercadopago.com.co"
+      ]
+    }
+  ]
+}

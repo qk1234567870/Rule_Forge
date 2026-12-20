@@ -1,0 +1,16 @@
+[
+  "full:networksecurity.googleapis.com",
+  "full:networksecurity.mtls.googleapis.com",
+  "full:networksecurity.us-central1.rep.googleapis.com",
+  "full:networksecurity.us-central2.rep.googleapis.com",
+  "full:networksecurity.us-east1.rep.googleapis.com",
+  "full:networksecurity.us-east4.rep.googleapis.com",
+  "full:networksecurity.us-east5.rep.googleapis.com",
+  "full:networksecurity.us-east7.rep.googleapis.com",
+  "full:networksecurity.us-south1.rep.googleapis.com",
+  "full:networksecurity.us-west1.rep.googleapis.com",
+  "full:networksecurity.us-west2.rep.googleapis.com",
+  "full:networksecurity.us-west3.rep.googleapis.com",
+  "full:networksecurity.us-west4.rep.googleapis.com",
+  "full:networksecurity.us-west8.rep.googleapis.com"
+]

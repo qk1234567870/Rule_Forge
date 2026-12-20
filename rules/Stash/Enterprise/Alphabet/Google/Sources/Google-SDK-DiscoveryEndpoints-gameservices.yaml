@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,gameservices.googleapis.com"
+  - "DOMAIN,gameservices.mtls.googleapis.com"

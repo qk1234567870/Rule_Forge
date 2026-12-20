@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ca.mirrors.cicku.me",
+        "mirror.cpsc.ucalgary.ca",
+        "mirror.dst.ca",
+        "mirror.reenigne.net",
+        "rocky-linux-northamerica-northeast1.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-northamerica-northeast2.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

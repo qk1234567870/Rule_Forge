@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mediapackage-vod.ap-northeast-1.amazonaws.com",
+        "mediapackage-vod.ap-northeast-2.amazonaws.com",
+        "mediapackage-vod.ap-northeast-3.amazonaws.com",
+        "mediapackage-vod.ap-south-1.amazonaws.com",
+        "mediapackage-vod.ap-south-2.amazonaws.com",
+        "mediapackage-vod.ap-southeast-1.amazonaws.com",
+        "mediapackage-vod.ap-southeast-2.amazonaws.com",
+        "mediapackage-vod.ap-southeast-4.amazonaws.com",
+        "mediapackage-vod.ca-central-1.amazonaws.com",
+        "mediapackage-vod.eu-central-1.amazonaws.com",
+        "mediapackage-vod.eu-north-1.amazonaws.com",
+        "mediapackage-vod.eu-west-1.amazonaws.com",
+        "mediapackage-vod.eu-west-2.amazonaws.com",
+        "mediapackage-vod.eu-west-3.amazonaws.com",
+        "mediapackage-vod.me-central-1.amazonaws.com",
+        "mediapackage-vod.sa-east-1.amazonaws.com",
+        "mediapackage-vod.us-east-1.amazonaws.com",
+        "mediapackage-vod.us-east-2.amazonaws.com",
+        "mediapackage-vod.us-west-1.amazonaws.com",
+        "mediapackage-vod.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

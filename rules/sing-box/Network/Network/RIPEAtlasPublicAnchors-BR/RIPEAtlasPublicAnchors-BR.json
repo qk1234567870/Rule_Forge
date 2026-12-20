@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "br-bhz-as271354-client.anchors.atlas.ripe.net",
+        "br-cci-as61618.anchors.atlas.ripe.net",
+        "br-fec-as264479.anchors.atlas.ripe.net",
+        "br-for-as37468.anchors.atlas.ripe.net",
+        "br-pgz-as53046.anchors.atlas.ripe.net",
+        "br-pil-as52564.anchors.atlas.ripe.net",
+        "br-poa-as19200.anchors.atlas.ripe.net",
+        "br-qoc-as14907.anchors.atlas.ripe.net",
+        "br-sao-as12008.anchors.atlas.ripe.net",
+        "br-sao-as199524.anchors.atlas.ripe.net",
+        "br-sao-as22548.anchors.atlas.ripe.net",
+        "br-sao-as36236.anchors.atlas.ripe.net",
+        "br-sao-as401612.anchors.atlas.ripe.net",
+        "br-sao-as47583.anchors.atlas.ripe.net",
+        "br-sao-as52863.anchors.atlas.ripe.net",
+        "br-sao-as57695.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  "full:activation.sls.microsoft.com",
+  "full:collector.azure.cn",
+  "full:crl.microsoft.com",
+  "full:login.microsoftonline.com",
+  "full:login.partner.microsoftonline.cn",
+  "full:loki.office365.cn",
+  "full:microsoftgraph.chinacloudapi.cn",
+  "full:odc.officeapps.live.com",
+  "full:officecdn.microsoft.com",
+  "full:officeclient.microsoft.com",
+  "full:portal.partner.microsoftonline.cdnsvc.com",
+  "full:r4.partner.outlook.cn",
+  "full:shellprod.msocdn.com"
+]

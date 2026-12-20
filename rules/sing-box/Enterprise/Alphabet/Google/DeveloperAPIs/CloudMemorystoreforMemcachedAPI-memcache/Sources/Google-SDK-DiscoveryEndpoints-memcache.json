@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "memcache.googleapis.com",
+        "memcache.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

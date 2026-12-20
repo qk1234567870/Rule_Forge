@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "slides.googleapis.com",
+        "slides.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

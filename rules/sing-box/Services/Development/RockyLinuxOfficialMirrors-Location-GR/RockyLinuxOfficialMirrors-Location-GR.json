@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fosszone.csd.auth.gr",
+        "ftp.cc.uoc.gr"
+      ]
+    }
+  ]
+}

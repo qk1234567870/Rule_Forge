@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian-cd.mirror.web4u.cz",
+        "debian.mirror.web4u.cz",
+        "debian.nic.cz",
+        "debian.superhosting.cz",
+        "ftp.cvut.cz",
+        "ftp.cz.debian.org",
+        "ftp.debian.cz",
+        "ftp.sh.cvut.cz",
+        "ftp.zcu.cz",
+        "merlin.fit.vutbr.cz",
+        "mirror.dkm.cz",
+        "mirror.it4i.cz"
+      ]
+    }
+  ]
+}

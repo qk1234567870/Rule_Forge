@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "deb.nextgen.ch",
+        "debian.ethz.ch",
+        "ftp.ch.debian.org",
+        "linuxsoft.cern.ch",
+        "mirror.init7.net",
+        "mirror.iway.ch",
+        "mirror.sinavps.ch",
+        "mirror1.infomaniak.com",
+        "mirror2.infomaniak.com",
+        "pkg.adfinis-on-exoscale.ch"
+      ]
+    }
+  ]
+}

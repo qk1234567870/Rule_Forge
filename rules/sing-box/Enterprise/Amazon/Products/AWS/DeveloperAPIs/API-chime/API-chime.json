@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "chime.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "threatintelligence.googleapis.com",
+        "threatintelligence.mtls.googleapis.com",
+        "threatintelligence.us-central1.rep.googleapis.com"
+      ]
+    }
+  ]
+}

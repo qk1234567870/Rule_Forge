@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "tr-bni-as3188.anchors.atlas.ripe.net",
+        "tr-btz-as48678.anchors.atlas.ripe.net",
+        "tr-ist-as199524.anchors.atlas.ripe.net",
+        "tr-ist-as205961.anchors.atlas.ripe.net",
+        "tr-ist-as208972.anchors.atlas.ripe.net",
+        "tr-ist-as213301.anchors.atlas.ripe.net",
+        "tr-ist-as25145.anchors.atlas.ripe.net",
+        "tr-ist-as42216.anchors.atlas.ripe.net",
+        "tr-ist-as48292.anchors.atlas.ripe.net",
+        "tr-izm-as43391.anchors.atlas.ripe.net",
+        "tr-kfz-as202536.anchors.atlas.ripe.net",
+        "tr-kya-as208972.anchors.atlas.ripe.net",
+        "tr-kya-as213274.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

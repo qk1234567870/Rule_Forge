@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.no.debian.org",
+        "ftp.uio.no"
+      ]
+    }
+  ]
+}

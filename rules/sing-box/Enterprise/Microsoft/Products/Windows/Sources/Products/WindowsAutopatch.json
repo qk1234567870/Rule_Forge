@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "device.autopatch.microsoft.com",
+        "devicelistenerprod.microsoft.com",
+        "devicelistenprod.eudb.microsoft.com",
+        "mmdcustomer.microsoft.com",
+        "mmdls.microsoft.com",
+        "services.autopatch.microsoft.com"
+      ]
+    }
+  ]
+}

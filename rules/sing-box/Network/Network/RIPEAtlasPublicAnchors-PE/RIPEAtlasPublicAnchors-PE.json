@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "pe-aqp-as263189.anchors.atlas.ripe.net",
+        "pe-lim-as7195.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

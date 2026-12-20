@@ -1,0 +1,51 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dataform.africa-south1.rep.googleapis.com",
+        "dataform.asia-east1.rep.googleapis.com",
+        "dataform.asia-east2.rep.googleapis.com",
+        "dataform.asia-northeast1.rep.googleapis.com",
+        "dataform.asia-northeast2.rep.googleapis.com",
+        "dataform.asia-northeast3.rep.googleapis.com",
+        "dataform.asia-south1.rep.googleapis.com",
+        "dataform.asia-south2.rep.googleapis.com",
+        "dataform.asia-southeast1.rep.googleapis.com",
+        "dataform.asia-southeast2.rep.googleapis.com",
+        "dataform.australia-southeast1.rep.googleapis.com",
+        "dataform.australia-southeast2.rep.googleapis.com",
+        "dataform.europe-central2.rep.googleapis.com",
+        "dataform.europe-north1.rep.googleapis.com",
+        "dataform.europe-southwest1.rep.googleapis.com",
+        "dataform.europe-west1.rep.googleapis.com",
+        "dataform.europe-west10.rep.googleapis.com",
+        "dataform.europe-west12.rep.googleapis.com",
+        "dataform.europe-west2.rep.googleapis.com",
+        "dataform.europe-west3.rep.googleapis.com",
+        "dataform.europe-west4.rep.googleapis.com",
+        "dataform.europe-west6.rep.googleapis.com",
+        "dataform.europe-west8.rep.googleapis.com",
+        "dataform.europe-west9.rep.googleapis.com",
+        "dataform.googleapis.com",
+        "dataform.me-central1.rep.googleapis.com",
+        "dataform.me-central2.rep.googleapis.com",
+        "dataform.me-west1.rep.googleapis.com",
+        "dataform.mtls.googleapis.com",
+        "dataform.northamerica-northeast1.rep.googleapis.com",
+        "dataform.northamerica-northeast2.rep.googleapis.com",
+        "dataform.southamerica-east1.rep.googleapis.com",
+        "dataform.southamerica-west1.rep.googleapis.com",
+        "dataform.us-central1.rep.googleapis.com",
+        "dataform.us-east1.rep.googleapis.com",
+        "dataform.us-east4.rep.googleapis.com",
+        "dataform.us-east5.rep.googleapis.com",
+        "dataform.us-south1.rep.googleapis.com",
+        "dataform.us-west1.rep.googleapis.com",
+        "dataform.us-west2.rep.googleapis.com",
+        "dataform.us-west3.rep.googleapis.com",
+        "dataform.us-west4.rep.googleapis.com"
+      ]
+    }
+  ]
+}

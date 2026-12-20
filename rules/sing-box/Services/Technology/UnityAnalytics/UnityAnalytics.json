@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "analytics.cloud.unity3d.com",
+        "cdp.cloud.unity3d.com",
+        "config.uca.cloud.unity3d.com",
+        "prd-lender.cdp.internal.unity3d.com"
+      ]
+    }
+  ]
+}

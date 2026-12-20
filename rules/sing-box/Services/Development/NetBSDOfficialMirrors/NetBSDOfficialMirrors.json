@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cdn.netbsd.org",
+        "ftp.allbsd.org",
+        "ftp.fsn.hu",
+        "ftp.iij.ad.jp",
+        "ftp.jaist.ac.jp",
+        "ftp.kaist.ac.kr",
+        "ftp.netbsd.org",
+        "ftp.nluug.nl",
+        "ftp.uni-erlangen.de",
+        "mirror.isoc.org.il",
+        "mirror.planetunix.net",
+        "mirrors.up.pt",
+        "mirrorservice.org",
+        "netbsd.mirror-services.net",
+        "nyftp.netbsd.org",
+        "www.nic.funet.fi"
+      ]
+    }
+  ]
+}

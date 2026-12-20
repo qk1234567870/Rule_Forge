@@ -1,0 +1,2 @@
+host,tpu.googleapis.com,proxy
+host,tpu.mtls.googleapis.com,proxy

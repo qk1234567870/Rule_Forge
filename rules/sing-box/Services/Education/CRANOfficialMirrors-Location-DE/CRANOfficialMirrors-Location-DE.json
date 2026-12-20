@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.uni-muenster.de",
+        "ftp.fau.de",
+        "ftp.gwdg.de",
+        "mirror.clientvps.com",
+        "mirror.dogado.de",
+        "mirror.kamp.de",
+        "mirror.rabisu.com"
+      ]
+    }
+  ]
+}

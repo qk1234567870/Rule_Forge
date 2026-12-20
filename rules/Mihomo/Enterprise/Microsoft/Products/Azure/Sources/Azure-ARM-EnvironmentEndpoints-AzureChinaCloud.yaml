@@ -1,0 +1,9 @@
+payload:
+  - "DOMAIN,batch.chinacloudapi.cn"
+  - "DOMAIN,gallery.chinacloudapi.cn"
+  - "DOMAIN,graph.chinacloudapi.cn"
+  - "DOMAIN,login.chinacloudapi.cn"
+  - "DOMAIN,management.chinacloudapi.cn"
+  - "DOMAIN,management.core.chinacloudapi.cn"
+  - "DOMAIN,portal.azure.cn"
+  - "DOMAIN,rest.media.chinacloudapi.cn"

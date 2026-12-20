@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dashscope-intl.aliyuncs.com",
+        "trial.ap-southeast-1.maas.aliyuncs.com"
+      ]
+    }
+  ]
+}

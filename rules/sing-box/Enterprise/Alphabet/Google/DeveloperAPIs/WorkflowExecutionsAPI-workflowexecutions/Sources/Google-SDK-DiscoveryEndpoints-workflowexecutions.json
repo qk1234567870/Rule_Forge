@@ -1,0 +1,51 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "workflowexecutions.africa-south1.rep.googleapis.com",
+        "workflowexecutions.asia-east1.rep.googleapis.com",
+        "workflowexecutions.asia-east2.rep.googleapis.com",
+        "workflowexecutions.asia-northeast1.rep.googleapis.com",
+        "workflowexecutions.asia-northeast3.rep.googleapis.com",
+        "workflowexecutions.asia-south1.rep.googleapis.com",
+        "workflowexecutions.asia-south2.rep.googleapis.com",
+        "workflowexecutions.asia-southeast1.rep.googleapis.com",
+        "workflowexecutions.asia-southeast2.rep.googleapis.com",
+        "workflowexecutions.australia-southeast1.rep.googleapis.com",
+        "workflowexecutions.australia-southeast2.rep.googleapis.com",
+        "workflowexecutions.europe-central2.rep.googleapis.com",
+        "workflowexecutions.europe-north1.rep.googleapis.com",
+        "workflowexecutions.europe-southwest1.rep.googleapis.com",
+        "workflowexecutions.europe-west1.rep.googleapis.com",
+        "workflowexecutions.europe-west10.rep.googleapis.com",
+        "workflowexecutions.europe-west12.rep.googleapis.com",
+        "workflowexecutions.europe-west2.rep.googleapis.com",
+        "workflowexecutions.europe-west3.rep.googleapis.com",
+        "workflowexecutions.europe-west4.rep.googleapis.com",
+        "workflowexecutions.europe-west6.rep.googleapis.com",
+        "workflowexecutions.europe-west8.rep.googleapis.com",
+        "workflowexecutions.europe-west9.rep.googleapis.com",
+        "workflowexecutions.googleapis.com",
+        "workflowexecutions.me-central1.rep.googleapis.com",
+        "workflowexecutions.me-central2.rep.googleapis.com",
+        "workflowexecutions.me-west1.rep.googleapis.com",
+        "workflowexecutions.mtls.googleapis.com",
+        "workflowexecutions.northamerica-northeast1.rep.googleapis.com",
+        "workflowexecutions.northamerica-northeast2.rep.googleapis.com",
+        "workflowexecutions.southamerica-east1.rep.googleapis.com",
+        "workflowexecutions.southamerica-west1.rep.googleapis.com",
+        "workflowexecutions.us-central1.rep.googleapis.com",
+        "workflowexecutions.us-east1.rep.googleapis.com",
+        "workflowexecutions.us-east4.rep.googleapis.com",
+        "workflowexecutions.us-east5.rep.googleapis.com",
+        "workflowexecutions.us-south1.rep.googleapis.com",
+        "workflowexecutions.us-west1.rep.googleapis.com",
+        "workflowexecutions.us-west2.rep.googleapis.com",
+        "workflowexecutions.us-west3.rep.googleapis.com",
+        "workflowexecutions.us-west4.rep.googleapis.com",
+        "workflowexecutions.us-west8.rep.googleapis.com"
+      ]
+    }
+  ]
+}

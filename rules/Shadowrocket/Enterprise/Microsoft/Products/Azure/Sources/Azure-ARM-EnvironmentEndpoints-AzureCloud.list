@@ -1,0 +1,9 @@
+DOMAIN,batch.core.windows.net
+DOMAIN,datalake.azure.net
+DOMAIN,gallery.azure.com
+DOMAIN,graph.windows.net
+DOMAIN,login.microsoftonline.com
+DOMAIN,management.azure.com
+DOMAIN,management.core.windows.net
+DOMAIN,portal.azure.com
+DOMAIN,rest.media.azure.net

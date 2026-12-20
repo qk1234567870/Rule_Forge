@@ -1,0 +1,49 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "abstract.wikipedia.org",
+        "ar.wikimedia.org",
+        "bd.wikimedia.org",
+        "be.wikimedia.org",
+        "beta.wikiversity.org",
+        "br.wikimedia.org",
+        "ca.wikimedia.org",
+        "co.wikimedia.org",
+        "commons.wikimedia.org",
+        "dk.wikimedia.org",
+        "ee.wikimedia.org",
+        "fi.wikimedia.org",
+        "foundation.wikimedia.org",
+        "incubator.wikimedia.org",
+        "login.wikimedia.org",
+        "meta.wikimedia.org",
+        "mk.wikimedia.org",
+        "mx.wikimedia.org",
+        "nl.wikimedia.org",
+        "no.wikimedia.org",
+        "nyc.wikimedia.org",
+        "outreach.wikimedia.org",
+        "pl.wikimedia.org",
+        "pt.wikimedia.org",
+        "ru.wikimedia.org",
+        "se.wikimedia.org",
+        "species.wikimedia.org",
+        "test-commons.wikimedia.org",
+        "test.wikidata.org",
+        "test.wikipedia.org",
+        "test2.wikipedia.org",
+        "th.wikimedia.org",
+        "tr.wikimedia.org",
+        "ua.wikimedia.org",
+        "wikimania.wikimedia.org",
+        "wikisource.org",
+        "wikitech.wikimedia.org",
+        "www.mediawiki.org",
+        "www.wikidata.org",
+        "www.wikifunctions.org"
+      ]
+    }
+  ]
+}

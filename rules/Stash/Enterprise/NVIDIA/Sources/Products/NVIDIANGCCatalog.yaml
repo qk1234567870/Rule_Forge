@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,files.ngc.nvidia.com"
+  - "DOMAIN,xfiles.ngc.nvidia.com"
+  - "DOMAIN,xlfiles.ngc.nvidia.com"

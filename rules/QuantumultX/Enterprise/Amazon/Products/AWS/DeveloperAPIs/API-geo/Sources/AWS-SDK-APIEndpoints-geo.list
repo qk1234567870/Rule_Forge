@@ -1,0 +1,17 @@
+host,geo-fips.us-gov-west-1.amazonaws.com,proxy
+host,geo.ap-northeast-1.amazonaws.com,proxy
+host,geo.ap-south-1.amazonaws.com,proxy
+host,geo.ap-southeast-1.amazonaws.com,proxy
+host,geo.ap-southeast-2.amazonaws.com,proxy
+host,geo.ap-southeast-5.amazonaws.com,proxy
+host,geo.ca-central-1.amazonaws.com,proxy
+host,geo.eu-central-1.amazonaws.com,proxy
+host,geo.eu-north-1.amazonaws.com,proxy
+host,geo.eu-south-2.amazonaws.com,proxy
+host,geo.eu-west-1.amazonaws.com,proxy
+host,geo.eu-west-2.amazonaws.com,proxy
+host,geo.sa-east-1.amazonaws.com,proxy
+host,geo.us-east-1.amazonaws.com,proxy
+host,geo.us-east-2.amazonaws.com,proxy
+host,geo.us-gov-west-1.amazonaws.com,proxy
+host,geo.us-west-2.amazonaws.com,proxy

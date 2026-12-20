@@ -1,0 +1,14 @@
+[
+  "full:connect-campaigns-fips.us-east-1.amazonaws.com",
+  "full:connect-campaigns-fips.us-west-2.amazonaws.com",
+  "full:connect-campaigns.af-south-1.amazonaws.com",
+  "full:connect-campaigns.ap-northeast-1.amazonaws.com",
+  "full:connect-campaigns.ap-northeast-2.amazonaws.com",
+  "full:connect-campaigns.ap-southeast-1.amazonaws.com",
+  "full:connect-campaigns.ap-southeast-2.amazonaws.com",
+  "full:connect-campaigns.ca-central-1.amazonaws.com",
+  "full:connect-campaigns.eu-central-1.amazonaws.com",
+  "full:connect-campaigns.eu-west-2.amazonaws.com",
+  "full:connect-campaigns.us-east-1.amazonaws.com",
+  "full:connect-campaigns.us-west-2.amazonaws.com"
+]

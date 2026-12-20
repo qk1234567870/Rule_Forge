@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "trello-attachments.s3.amazonaws.com",
+        "trello-avatars.s3.amazonaws.com",
+        "trello-backgrounds.s3.amazonaws.com",
+        "trello-emoji.s3.amazonaws.com",
+        "trello-logos.s3.amazonaws.com",
+        "trello-stickers.s3.amazonaws.com"
+      ]
+    }
+  ]
+}

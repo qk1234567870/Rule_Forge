@@ -1,0 +1,3 @@
+host,ftp.linux.org.tr,proxy
+host,ftp.tr.debian.org,proxy
+host,mirror.alastyr.com,proxy

@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.web.trex.fi",
+        "mirror.eu.ossplanet.net",
+        "mirror.manutech.at",
+        "www.nic.funet.fi"
+      ]
+    }
+  ]
+}

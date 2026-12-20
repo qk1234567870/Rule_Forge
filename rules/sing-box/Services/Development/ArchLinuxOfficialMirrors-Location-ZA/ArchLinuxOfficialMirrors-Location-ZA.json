@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.mirror.net.za",
+        "archlinux.za.mirror.allworldit.com",
+        "johannesburg.mirror.pkgbuild.com",
+        "za.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

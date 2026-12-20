@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ly-tip-as328539.anchors.atlas.ripe.net",
+        "ly-tip-as329263-client.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

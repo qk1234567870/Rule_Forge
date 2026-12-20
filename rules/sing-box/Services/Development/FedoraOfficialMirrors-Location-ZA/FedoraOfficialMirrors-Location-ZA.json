@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fedora.as3741.net"
+      ]
+    }
+  ]
+}

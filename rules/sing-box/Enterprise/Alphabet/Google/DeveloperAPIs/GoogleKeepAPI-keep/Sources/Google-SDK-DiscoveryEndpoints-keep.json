@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "keep.googleapis.com",
+        "keep.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

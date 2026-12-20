@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gt-gua-as271885.anchors.atlas.ripe.net",
+        "gt-gua-as273149.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

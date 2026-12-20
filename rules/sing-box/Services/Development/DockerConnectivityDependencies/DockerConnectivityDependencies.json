@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cdn.auth0.com",
+        "docker-pinata-support.s3.amazonaws.com",
+        "notify.bugsnag.com",
+        "sessions.bugsnag.com"
+      ]
+    }
+  ]
+}

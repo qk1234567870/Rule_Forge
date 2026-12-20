@@ -1,0 +1,6 @@
+IP-CIDR,70.153.92.140/30,no-resolve
+IP-CIDR,70.153.92.160/27,no-resolve
+IP-CIDR,70.153.92.192/26,no-resolve
+IP-CIDR,70.153.93.0/24,no-resolve
+IP-CIDR,70.153.94.0/25,no-resolve
+IP-CIDR,70.153.94.128/28,no-resolve

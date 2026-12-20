@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "s3.dualstack.eu-south-1.amazonaws.com",
+        "s3.eu-south-1.amazonaws.com"
+      ]
+    }
+  ]
+}

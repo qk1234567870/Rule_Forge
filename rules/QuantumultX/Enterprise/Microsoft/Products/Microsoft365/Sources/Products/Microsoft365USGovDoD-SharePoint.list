@@ -1,0 +1,5 @@
+host,g.live.com,proxy
+host,oneclient.sfx.ms,proxy
+ip-cidr,20.34.12.0/22,proxy
+ip6-cidr,2001:489a:2204:902::/63,proxy
+ip6-cidr,2001:489a:2204:c00::/63,proxy

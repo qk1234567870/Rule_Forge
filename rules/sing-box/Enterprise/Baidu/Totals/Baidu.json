@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "aifanfan.baidu.com",
+        "aipage.baidu.com",
+        "aiqicha.baidu.com",
+        "anquan.baidu.com",
+        "b2b.baidu.com",
+        "bbc.bd.baidubce.com",
+        "bbc.bj.baidubce.com",
+        "bbc.fsh.baidubce.com",
+        "bbc.fwh.baidubce.com",
+        "bbc.gz.baidubce.com",
+        "bbc.hkg.baidubce.com",
+        "bbc.su.baidubce.com",
+        "bci.bd.baidubce.com",
+        "bci.bj.baidubce.com",
+        "bci.fwh.baidubce.com",
+        "bci.gz.baidubce.com",
+        "bci.su.baidubce.com",
+        "ca.bd.baidubce.com",
+        "ca.bj.baidubce.com",
+        "ca.fwh.baidubce.com",
+        "ca.gz.baidubce.com",
+        "ca.su.baidubce.com",
+        "cdp.baidu.com",
+        "cloud.baidu.com",
+        "dumall.baidu.com",
+        "easylearn.baidu.com",
+        "g.baidu.com",
+        "jiankang.baidu.com",
+        "juejin.baidu.com",
+        "open2.baidu.com",
+        "pan.baidu.com",
+        "photo.baidu.com",
+        "top.baidu.com",
+        "trust.baidu.com",
+        "wenxin.baidu.com",
+        "zhaopin.baidu.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "aiqicha.baidu.com",
+        "aiqicha.cn",
+        "aiqicha.com"
+      ]
+    }
+  ]
+}

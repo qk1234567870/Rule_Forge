@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.ecr-public.us-east-1.amazonaws.com",
+        "api.ecr-public.us-west-2.amazonaws.com",
+        "ecr-public.us-east-1.api.aws"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.c3sl.ufpr.br",
+        "debian.pop-sc.rnp.br",
+        "ftp.br.debian.org",
+        "mirror.blue3.com.br",
+        "mirror.uepg.br",
+        "mirror.ufscar.br",
+        "mirrors.ic.unicamp.br"
+      ]
+    }
+  ]
+}

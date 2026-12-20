@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian-mirror.behostings.net",
+        "ftp.be.debian.org",
+        "mirror.as35701.net",
+        "mirror.unix-solutions.be"
+      ]
+    }
+  ]
+}

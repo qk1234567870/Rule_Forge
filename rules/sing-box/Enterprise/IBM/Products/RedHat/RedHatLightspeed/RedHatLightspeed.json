@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.access.redhat.com",
+        "cert-api.access.redhat.com"
+      ]
+    }
+  ]
+}

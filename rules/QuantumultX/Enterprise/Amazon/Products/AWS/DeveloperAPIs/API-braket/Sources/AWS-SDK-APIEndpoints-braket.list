@@ -1,0 +1,10 @@
+host,braket.eu-north-1.amazonaws.com,proxy
+host,braket.eu-north-1.api.aws,proxy
+host,braket.eu-west-2.amazonaws.com,proxy
+host,braket.eu-west-2.api.aws,proxy
+host,braket.us-east-1.amazonaws.com,proxy
+host,braket.us-east-1.api.aws,proxy
+host,braket.us-west-1.amazonaws.com,proxy
+host,braket.us-west-1.api.aws,proxy
+host,braket.us-west-2.amazonaws.com,proxy
+host,braket.us-west-2.api.aws,proxy

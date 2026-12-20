@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "co-bog-as12008.anchors.atlas.ripe.net",
+        "co-bog-as273120.anchors.atlas.ripe.net",
+        "co-bog-as7195.anchors.atlas.ripe.net",
+        "co-ptx-as269907.anchors.atlas.ripe.net",
+        "co-sdq-as271927.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

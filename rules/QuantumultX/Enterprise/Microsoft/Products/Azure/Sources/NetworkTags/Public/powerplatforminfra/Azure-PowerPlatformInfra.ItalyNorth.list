@@ -1,0 +1,7 @@
+ip-cidr,4.232.50.136/29,proxy
+ip-cidr,4.232.50.160/27,proxy
+ip-cidr,4.232.50.192/26,proxy
+ip-cidr,4.232.51.128/30,proxy
+ip-cidr,4.232.100.30/31,proxy
+ip-cidr,172.213.127.64/26,proxy
+ip6-cidr,2603:1061:2002:a800::/57,proxy

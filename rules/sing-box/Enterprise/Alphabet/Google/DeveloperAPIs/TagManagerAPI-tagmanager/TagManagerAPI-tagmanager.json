@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "tagmanager.googleapis.com",
+        "tagmanager.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

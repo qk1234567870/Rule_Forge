@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "at-vie.soulharsh007.dev",
+        "at.arch.mirror.kescher.at",
+        "at.mirrors.cicku.me",
+        "mirror.alwyzon.net"
+      ]
+    }
+  ]
+}

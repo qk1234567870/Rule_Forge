@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.ma.imperial.ac.uk",
+        "www.stats.bris.ac.uk"
+      ]
+    }
+  ]
+}

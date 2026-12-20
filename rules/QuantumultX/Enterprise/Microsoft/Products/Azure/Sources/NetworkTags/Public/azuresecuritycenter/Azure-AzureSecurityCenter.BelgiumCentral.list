@@ -1,0 +1,6 @@
+ip-cidr,9.160.66.136/30,proxy
+ip-cidr,9.160.66.208/28,proxy
+ip-cidr,9.160.67.128/25,proxy
+ip-cidr,9.160.68.0/24,proxy
+ip-cidr,9.160.69.0/26,proxy
+ip-cidr,9.160.69.64/27,proxy

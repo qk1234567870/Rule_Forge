@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.elhacker.net",
+        "ftp.cixug.es",
+        "ftp.csuc.cat",
+        "mirror.raiolanetworks.com",
+        "repo.ifca.es"
+      ]
+    }
+  ]
+}

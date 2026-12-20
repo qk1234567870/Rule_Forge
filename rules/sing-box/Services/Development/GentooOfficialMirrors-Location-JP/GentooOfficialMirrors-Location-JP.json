@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.iij.ad.jp",
+        "ftp.jaist.ac.jp",
+        "ftp.riken.jp",
+        "jp.mirrors.cicku.me",
+        "kale.jp.ext.planetunix.net",
+        "mirror.hashy0917.net",
+        "repo.jing.rocks"
+      ]
+    }
+  ]
+}

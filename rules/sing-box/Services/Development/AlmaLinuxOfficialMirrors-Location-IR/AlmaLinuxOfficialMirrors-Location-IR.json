@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mobinhost.com",
+        "ir.almalinux.sindad.cloud",
+        "mirror.famaserver.com",
+        "mirror.hostbaran.com",
+        "mirror.rootlicense.com"
+      ]
+    }
+  ]
+}

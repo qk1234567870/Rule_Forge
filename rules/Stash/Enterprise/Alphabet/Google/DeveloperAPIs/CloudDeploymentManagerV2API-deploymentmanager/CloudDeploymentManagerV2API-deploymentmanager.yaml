@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,deploymentmanager.googleapis.com"
+  - "DOMAIN,deploymentmanager.mtls.googleapis.com"

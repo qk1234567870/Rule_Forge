@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,homegraph.googleapis.com"
+  - "DOMAIN,homegraph.mtls.googleapis.com"

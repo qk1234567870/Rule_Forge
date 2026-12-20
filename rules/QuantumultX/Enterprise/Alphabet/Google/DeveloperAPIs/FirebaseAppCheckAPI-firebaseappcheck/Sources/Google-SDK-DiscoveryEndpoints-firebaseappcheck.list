@@ -1,0 +1,2 @@
+host,firebaseappcheck.googleapis.com,proxy
+host,firebaseappcheck.mtls.googleapis.com,proxy

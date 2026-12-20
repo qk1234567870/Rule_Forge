@@ -1,0 +1,4 @@
+host,api.iotdeviceadvisor.ap-northeast-1.amazonaws.com,proxy
+host,api.iotdeviceadvisor.eu-west-1.amazonaws.com,proxy
+host,api.iotdeviceadvisor.us-east-1.amazonaws.com,proxy
+host,api.iotdeviceadvisor.us-west-2.amazonaws.com,proxy

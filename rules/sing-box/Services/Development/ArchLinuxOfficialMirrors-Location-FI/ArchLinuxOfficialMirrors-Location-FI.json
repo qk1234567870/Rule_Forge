@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "arch.yhtez.xyz",
+        "archlinux.doridian.net",
+        "cdnmirror.com",
+        "dornogal.falcao.org",
+        "fi.arch.niranjan.co",
+        "mirror.5i.fi",
+        "mirror.falcao.org",
+        "mirror.srv.fail",
+        "mirror.wuki.li",
+        "mirrors.vpspulse.com"
+      ]
+    }
+  ]
+}

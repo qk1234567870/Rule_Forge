@@ -1,0 +1,7 @@
+Contains public sector information licensed under the Open Government Licence v3.0.
+Government Digital Service and Central Digital and Data Office, List of .gov.uk domain names.
+Source: https://www.gov.uk/government/publications/list-of-gov-uk-domain-names
+License: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+Adaptation: DNS zone rules only; non-host service records excluded; deduplicated and sorted.
+CSV: https://assets.publishing.service.gov.uk/media/69cbd582024cdf09254f3f7d/List_of_.gov.uk_domain_names_as_of_31_March_2026_1.csv
+SHA256: 6a938390d4f3088b5777d83215bfc71194ef2fd2b318d20a5b3466aad5741493

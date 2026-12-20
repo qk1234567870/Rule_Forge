@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "vn-han-as131429.anchors.atlas.ripe.net",
+        "vn-sgn-as38731-client.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

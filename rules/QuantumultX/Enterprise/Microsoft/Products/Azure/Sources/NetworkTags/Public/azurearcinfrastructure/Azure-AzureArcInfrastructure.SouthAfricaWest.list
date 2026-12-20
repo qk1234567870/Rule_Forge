@@ -1,0 +1,4 @@
+ip-cidr,40.117.28.40/29,proxy
+ip-cidr,40.117.28.96/31,proxy
+ip-cidr,102.37.64.160/30,proxy
+ip-cidr,102.133.57.188/30,proxy

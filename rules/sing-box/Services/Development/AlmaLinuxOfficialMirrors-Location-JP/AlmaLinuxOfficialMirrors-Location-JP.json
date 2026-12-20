@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.iij.ad.jp",
+        "ftp.jaist.ac.jp",
+        "ftp.sakura.ad.jp",
+        "ftp.udx.icscoe.jp",
+        "ftp.yz.yamagata-u.ac.jp",
+        "mirror.hashy0917.net",
+        "mirror.nogame-no.life",
+        "mirrors.xtom.jp"
+      ]
+    }
+  ]
+}

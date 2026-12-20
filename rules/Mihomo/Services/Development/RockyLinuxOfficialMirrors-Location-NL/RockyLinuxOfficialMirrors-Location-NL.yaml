@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,ftp.nluug.nl"
+  - "DOMAIN,mirrors.hostiserver.com"
+  - "DOMAIN,rocky-linux-europe-west4.production.gcp.mirrors.ctrliq.cloud"

@@ -1,0 +1,22 @@
+[
+  "full:ai-backend-service.docker.com",
+  "full:api.docker.com",
+  "full:api.dso.docker.com",
+  "full:api.offload.docker.com",
+  "full:api.sandboxes-cloud.docker.com",
+  "full:auth.docker.com",
+  "full:auth.docker.io",
+  "full:desktop.docker.com",
+  "full:dhi.io",
+  "full:docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com",
+  "full:docker-pinata-support.s3.amazonaws.com",
+  "full:hub.docker.com",
+  "full:login.docker.com",
+  "full:production.cloudfront.docker.com",
+  "full:registry-1.docker.io",
+  "full:registry.scout.docker.com",
+  "domain:compose-spec.io",
+  "domain:docker.com",
+  "domain:docker.io",
+  "domain:dockerstatic.com"
+]

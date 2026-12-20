@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "batch.core.usgovcloudapi.net",
+        "gallery.usgovcloudapi.net",
+        "graph.windows.net",
+        "login.microsoftonline.us",
+        "management.core.usgovcloudapi.net",
+        "management.usgovcloudapi.net",
+        "portal.azure.us",
+        "rest.media.usgovcloudapi.net"
+      ]
+    }
+  ]
+}

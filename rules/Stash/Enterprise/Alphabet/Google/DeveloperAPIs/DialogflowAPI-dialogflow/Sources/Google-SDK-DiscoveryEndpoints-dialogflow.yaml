@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,dialogflow.googleapis.com"
+  - "DOMAIN,dialogflow.mtls.googleapis.com"
+  - "DOMAIN,dialogflow.us.rep.googleapis.com"

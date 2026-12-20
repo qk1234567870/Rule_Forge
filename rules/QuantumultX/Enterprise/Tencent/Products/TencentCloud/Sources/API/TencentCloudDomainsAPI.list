@@ -1,0 +1,17 @@
+host,domain.ap-bangkok.tencentcloudapi.com,proxy
+host,domain.ap-beijing.tencentcloudapi.com,proxy
+host,domain.ap-chengdu.tencentcloudapi.com,proxy
+host,domain.ap-chongqing.tencentcloudapi.com,proxy
+host,domain.ap-guangzhou.tencentcloudapi.com,proxy
+host,domain.ap-hongkong.tencentcloudapi.com,proxy
+host,domain.ap-jakarta.tencentcloudapi.com,proxy
+host,domain.ap-nanjing.tencentcloudapi.com,proxy
+host,domain.ap-seoul.tencentcloudapi.com,proxy
+host,domain.ap-shanghai.tencentcloudapi.com,proxy
+host,domain.ap-singapore.tencentcloudapi.com,proxy
+host,domain.ap-tokyo.tencentcloudapi.com,proxy
+host,domain.eu-frankfurt.tencentcloudapi.com,proxy
+host,domain.intl.tencentcloudapi.com,proxy
+host,domain.na-ashburn.tencentcloudapi.com,proxy
+host,domain.na-siliconvalley.tencentcloudapi.com,proxy
+host,domain.sa-saopaulo.tencentcloudapi.com,proxy

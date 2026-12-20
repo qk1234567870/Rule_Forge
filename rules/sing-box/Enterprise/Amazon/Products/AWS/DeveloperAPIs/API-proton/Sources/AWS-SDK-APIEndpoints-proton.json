@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "proton.ap-northeast-1.amazonaws.com",
+        "proton.ap-northeast-2.amazonaws.com",
+        "proton.ap-southeast-1.amazonaws.com",
+        "proton.ap-southeast-2.amazonaws.com",
+        "proton.ca-central-1.amazonaws.com",
+        "proton.eu-central-1.amazonaws.com",
+        "proton.eu-west-1.amazonaws.com",
+        "proton.eu-west-2.amazonaws.com",
+        "proton.us-east-1.amazonaws.com",
+        "proton.us-east-2.amazonaws.com",
+        "proton.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

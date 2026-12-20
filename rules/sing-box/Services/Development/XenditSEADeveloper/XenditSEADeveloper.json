@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "developers.xendit.co",
+        "docs.xendit.co"
+      ]
+    }
+  ]
+}

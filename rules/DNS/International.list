@@ -1,0 +1,1045 @@
+# ===== AdGuard DNS =====
+# 來源參考：https://adguard-dns.io/en/public-dns.html
+# 來源參考：https://adguard-dns.io/zh_tw/public-dns.html
+
+# 預設｜封鎖廣告及追蹤器
+# 官方端點：https://adguard-dns.io/zh_tw/public-dns.html
+# DNS-over-HTTPS (DoH)
+https://dns.adguard-dns.com/dns-query
+# DNS-over-TLS (DoT)
+tls://dns.adguard-dns.com
+# DNS-over-QUIC (DoQ)
+quic://dns.adguard-dns.com
+# DNSCrypt
+sdns://AQMAAAAAAAAAETk0LjE0MC4xNC4xNDo1NDQzINErR_JS3PLCu_iZEIbq95zkSV2LFsigxDIuUso_OQhzIjIuZG5zY3J5cHQuZGVmYXVsdC5uczEuYWRndWFyZC5jb20
+# 未加密 DNS / IPv4
+94.140.14.14
+94.140.15.15
+# 未加密 DNS / IPv6
+2a10:50c0::ad1:ff
+2a10:50c0::ad2:ff
+
+# 無過濾｜不過濾 DNS 請求
+# 官方端點：https://adguard-dns.io/zh_tw/public-dns.html
+# DNS-over-HTTPS (DoH)
+https://unfiltered.adguard-dns.com/dns-query
+# DNS-over-TLS (DoT)
+tls://unfiltered.adguard-dns.com
+# DNS-over-QUIC (DoQ)
+quic://unfiltered.adguard-dns.com
+# DNSCrypt
+sdns://AQMAAAAAAAAAEjk0LjE0MC4xNC4xNDA6NTQ0MyC16ETWuDo-PhJo62gfvqcN48X6aNvWiBQdvy7AZrLa-iUyLmRuc2NyeXB0LnVuZmlsdGVyZWQubnMxLmFkZ3VhcmQuY29t
+# 未加密 DNS / IPv4
+94.140.14.140
+94.140.14.141
+# 未加密 DNS / IPv6
+2a10:50c0::1:ff
+2a10:50c0::2:ff
+
+# 家庭保護｜廣告、追蹤器及成人內容過濾
+# 官方端點：https://adguard-dns.io/zh_tw/public-dns.html
+# DNS-over-HTTPS (DoH)
+https://family.adguard-dns.com/dns-query
+# DNS-over-TLS (DoT)
+tls://family.adguard-dns.com
+# DNS-over-QUIC (DoQ)
+quic://family.adguard-dns.com
+# DNSCrypt
+sdns://AQMAAAAAAAAAETk0LjE0MC4xNC4xNTo1NDQzILgxXdexS27jIKRw3C7Wsao5jMnlhvhdRUXWuMm1AFq6ITIuZG5zY3J5cHQuZmFtaWx5Lm5zMS5hZGd1YXJkLmNvbQ
+# 未加密 DNS / IPv4
+94.140.14.15
+94.140.15.16
+# 未加密 DNS / IPv6
+2a10:50c0::bad1:ff
+2a10:50c0::bad2:ff
+
+# ===== Cisco OpenDNS / Umbrella =====
+# 來源參考：https://www.cisco.com/c/en/us/support/docs/security/umbrella/225802-configure-opendns-on-windows-11-macos.html
+# 來源參考：https://www.cisco.com/c/en/us/support/docs/security/umbrella/225803-understand-opendns-familyshield.html
+# 來源參考：https://www.cisco.com/c/en/us/support/docs/security/umbrella/225331-understand-umbrella-support-for-ipv6.html
+# 來源參考：https://umbrella.cisco.com/blog/enhancing-support-dns-encryption-with-dns-over-https
+# 官方替代觀測來源：https://umbrella.cisco.com/free-trial-quick-start-guide
+# 官方替代觀測來源：https://www.opendns.com/setupguide/
+# 官方替代觀測來源：https://umbrella.cisco.com/products/recursive-dns-services
+
+# 一般解析
+# 官方端點：https://umbrella.cisco.com/blog/enhancing-support-dns-encryption-with-dns-over-https
+# DNS-over-HTTPS (DoH)
+https://dns.opendns.com/dns-query
+https://dns.umbrella.com/dns-query
+# 未加密 DNS / IPv4
+208.67.222.222
+208.67.220.220
+# 未加密 DNS / IPv6
+2620:119:35::35
+2620:119:53::53
+
+# FamilyShield｜家庭過濾
+# 官方端點：https://umbrella.cisco.com/blog/enhancing-support-dns-encryption-with-dns-over-https
+# DNS-over-HTTPS (DoH)
+https://familyshield.opendns.com/dns-query
+# 未加密 DNS / IPv4
+208.67.222.123
+208.67.220.123
+# 未加密 DNS / IPv6
+2620:119:35::123
+2620:119:53::123
+
+# Sandbox
+# 官方端點：https://umbrella.cisco.com/blog/enhancing-support-dns-encryption-with-dns-over-https
+# DNS-over-HTTPS (DoH)
+https://sandbox.opendns.com/dns-query
+# 未加密 DNS / IPv4
+208.67.222.2
+208.67.220.2
+# 未加密 DNS / IPv6
+2620:0:ccc::2
+2620:0:ccd::2
+
+# 既有 DoH 專用端點
+# 官方端點：https://umbrella.cisco.com/blog/enhancing-support-dns-encryption-with-dns-over-https
+# DNS-over-HTTPS (DoH)
+https://doh.opendns.com/dns-query
+https://doh.umbrella.com/dns-query
+# 未加密 DNS / IPv4
+146.112.41.2
+146.112.41.5
+
+# ===== CleanBrowsing =====
+# 來源參考：https://cleanbrowsing.org/filters
+# 來源參考：https://cleanbrowsing.org/support/operating-systems/dnscrypt
+# 官方替代觀測來源：https://cleanbrowsing.org/support/troubleshooting/firewall-dns-requirements
+# 官方替代觀測來源：https://cleanbrowsing.org/setup
+# 官方替代觀測來源：https://cleanbrowsing.org/support/routers/generic-router-configuration
+# 官方替代觀測來源：https://cleanbrowsing.org/support/troubleshooting/command-line-dns
+# 官方分項證據：https://cleanbrowsing.org/learn/configure-free-filtering
+# 官方分項證據：https://cleanbrowsing.org/support/troubleshooting/chrome-secure-dns
+# 查核備註：官方免費過濾頁與防火牆說明的成人次要 IPv4 不一致（185.228.169.11 / 185.228.169.10）；保留已審核基準，不自動增刪。
+
+# 家庭過濾｜成人、惡意網站及部分代理服務
+# 官方端點：https://cleanbrowsing.org/filters
+# DNS-over-HTTPS (DoH)
+https://doh.cleanbrowsing.org/doh/family-filter/
+# DNS-over-TLS (DoT)
+tls://family-filter-dns.cleanbrowsing.org
+# 未加密 DNS / IPv4
+185.228.168.168
+185.228.169.168
+# 未加密 DNS / IPv6
+2a0d:2a00:1::
+2a0d:2a00:2::
+
+# 成人內容過濾
+# 官方端點：https://cleanbrowsing.org/filters
+# DNS-over-HTTPS (DoH)
+https://doh.cleanbrowsing.org/doh/adult-filter/
+# DNS-over-TLS (DoT)
+tls://adult-filter-dns.cleanbrowsing.org
+# 未加密 DNS / IPv4
+185.228.168.10
+185.228.169.11
+# 未加密 DNS / IPv6
+2a0d:2a00:1::1
+2a0d:2a00:2::1
+
+# 安全過濾｜釣魚及惡意網站
+# 官方端點：https://cleanbrowsing.org/filters
+# DNS-over-HTTPS (DoH)
+https://doh.cleanbrowsing.org/doh/security-filter/
+# DNS-over-TLS (DoT)
+tls://security-filter-dns.cleanbrowsing.org
+# 未加密 DNS / IPv4
+185.228.168.9
+185.228.169.9
+# 未加密 DNS / IPv6
+2a0d:2a00:1::2
+2a0d:2a00:2::2
+
+# 家庭過濾｜DNSCrypt（公開 Stamp）
+# 官方端點：https://cleanbrowsing.org/support/operating-systems/dnscrypt
+# DNSCrypt
+sdns://AQMAAAAAAAAAFFsyYTBkOjJhMDA6MTo6XTo4NDQzILysMvrVQ2kXHwgy1gdQJ8MgjO7w6OmflBjcd2Bl1I8pEWNsZWFuYnJvd3Npbmcub3Jn
+
+# 成人內容過濾｜DNSCrypt（公開 Stamp）
+# 官方端點：https://cleanbrowsing.org/support/operating-systems/dnscrypt
+# DNSCrypt
+sdns://AQMAAAAAAAAAEzE4NS4yMjguMTY4LjEwOjg0NDMgvKwy-tVDaRcfCDLWB1AnwyCM7vDo6Z-UGNx3YGXUjykRY2xlYW5icm93c2luZy5vcmc
+sdns://AQMAAAAAAAAAFVsyYTBkOjJhMDA6MTo6MV06ODQ0MyC8rDL61UNpFx8IMtYHUCfDIIzu8Ojpn5QY3HdgZdSPKRFjbGVhbmJyb3dzaW5nLm9yZw
+
+# ===== Cloudflare =====
+# 來源參考：https://developers.cloudflare.com/1.1.1.1/ip-addresses/
+# 來源參考：https://developers.cloudflare.com/1.1.1.1/setup/
+# 來源參考：https://developers.cloudflare.com/1.1.1.1/infrastructure/network-operators/
+# 來源參考：https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/
+# 來源參考：https://developers.cloudflare.com/1.1.1.1/encryption/oblivious-dns-over-https/
+
+# 無內容過濾
+# 官方端點：https://developers.cloudflare.com/1.1.1.1/infrastructure/network-operators/
+# DNS-over-HTTPS (DoH)
+https://cloudflare-dns.com/dns-query
+# DNS-over-TLS (DoT)
+tls://one.one.one.one
+# 未加密 DNS / IPv4
+1.1.1.1
+1.0.0.1
+# 未加密 DNS / IPv6
+2606:4700:4700::1111
+2606:4700:4700::1001
+
+# 惡意網站過濾
+# 官方端點：https://developers.cloudflare.com/1.1.1.1/setup/
+# DNS-over-HTTPS (DoH)
+https://security.cloudflare-dns.com/dns-query
+# DNS-over-TLS (DoT)
+tls://security.cloudflare-dns.com
+# 未加密 DNS / IPv4
+1.1.1.2
+1.0.0.2
+# 未加密 DNS / IPv6
+2606:4700:4700::1112
+2606:4700:4700::1002
+
+# 惡意網站及成人內容過濾
+# 官方端點：https://developers.cloudflare.com/1.1.1.1/setup/
+# DNS-over-HTTPS (DoH)
+https://family.cloudflare-dns.com/dns-query
+# DNS-over-TLS (DoT)
+tls://family.cloudflare-dns.com
+# 未加密 DNS / IPv4
+1.1.1.3
+1.0.0.3
+# 未加密 DNS / IPv6
+2606:4700:4700::1113
+2606:4700:4700::1003
+
+# HTTP/3 公共解析
+# 官方端點：https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/
+# DNS-over-HTTP/3 (DoH3；h3:// 為客戶端表示法)
+h3://cloudflare-dns.com/dns-query
+
+# ODoH Target（官方主機；非完整代理組合）
+# 官方端點：https://developers.cloudflare.com/1.1.1.1/encryption/oblivious-dns-over-https/
+# Oblivious DoH Target（須搭配 Relay）
+odoh.cloudflare-dns.com
+
+# ===== Control D =====
+# 來源參考：https://docs.controld.com/docs/free-dns
+
+# 無過濾
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/p0
+# DNS-over-TLS (DoT)
+tls://p0.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://p0.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.0
+76.76.10.0
+# 未加密 DNS / IPv6
+2606:1a40::
+2606:1a40:1::
+
+# 惡意網站過濾
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/p1
+# DNS-over-TLS (DoT)
+tls://p1.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://p1.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.1
+76.76.10.1
+# 未加密 DNS / IPv6
+2606:1a40::1
+2606:1a40:1::1
+
+# 廣告及追蹤器過濾
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/p2
+# DNS-over-TLS (DoT)
+tls://p2.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://p2.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.2
+76.76.10.2
+# 未加密 DNS / IPv6
+2606:1a40::2
+2606:1a40:1::2
+
+# 社群網站過濾
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/p3
+# DNS-over-TLS (DoT)
+tls://p3.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://p3.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.3
+76.76.10.3
+# 未加密 DNS / IPv6
+2606:1a40::3
+2606:1a40:1::3
+
+# 家庭友善
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/family
+# DNS-over-TLS (DoT)
+tls://family.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://family.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.4
+76.76.10.4
+# 未加密 DNS / IPv6
+2606:1a40::4
+2606:1a40:1::4
+
+# Uncensored
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/uncensored
+# DNS-over-TLS (DoT)
+tls://uncensored.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://uncensored.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.5
+76.76.10.5
+# 未加密 DNS / IPv6
+2606:1a40::5
+2606:1a40:1::5
+
+# OISD Full
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-oisd
+# DNS-over-TLS (DoT)
+tls://x-oisd.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-oisd.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.32
+76.76.10.32
+# 未加密 DNS / IPv6
+2606:1a40::32
+2606:1a40:1::32
+
+# OISD Basic
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-oisd-basic
+# DNS-over-TLS (DoT)
+tls://x-oisd-basic.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-oisd-basic.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.33
+76.76.10.33
+# 未加密 DNS / IPv6
+2606:1a40::33
+2606:1a40:1::33
+
+# StevenBlack Unified
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-stevenblack
+# DNS-over-TLS (DoT)
+tls://x-stevenblack.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-stevenblack.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.35
+76.76.10.35
+# 未加密 DNS / IPv6
+2606:1a40::35
+2606:1a40:1::35
+
+# 1Hosts Lite
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-1hosts-lite
+# DNS-over-TLS (DoT)
+tls://x-1hosts-lite.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-1hosts-lite.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.38
+76.76.10.38
+# 未加密 DNS / IPv6
+2606:1a40::38
+2606:1a40:1::38
+
+# 1Hosts Pro
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-1hosts-pro
+# DNS-over-TLS (DoT)
+tls://x-1hosts-pro.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-1hosts-pro.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.39
+76.76.10.39
+# 未加密 DNS / IPv6
+2606:1a40::39
+2606:1a40:1::39
+
+# 1Hosts Xtra
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-1hosts-xtra
+# DNS-over-TLS (DoT)
+tls://x-1hosts-xtra.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-1hosts-xtra.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.48
+76.76.10.48
+# 未加密 DNS / IPv6
+2606:1a40::48
+2606:1a40:1::48
+
+# HaGeZi Light
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-hagezi-light
+# DNS-over-TLS (DoT)
+tls://x-hagezi-light.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-hagezi-light.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.37
+76.76.10.37
+# 未加密 DNS / IPv6
+2606:1a40::37
+2606:1a40:1::37
+
+# HaGeZi Normal
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-hagezi-normal
+# DNS-over-TLS (DoT)
+tls://x-hagezi-normal.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-hagezi-normal.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.40
+76.76.10.40
+# 未加密 DNS / IPv6
+2606:1a40::40
+2606:1a40:1::40
+
+# HaGeZi Pro
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-hagezi-pro
+# DNS-over-TLS (DoT)
+tls://x-hagezi-pro.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-hagezi-pro.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.41
+76.76.10.41
+# 未加密 DNS / IPv6
+2606:1a40::41
+2606:1a40:1::41
+
+# HaGeZi Pro Plus
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-hagezi-proplus
+# DNS-over-TLS (DoT)
+tls://x-hagezi-proplus.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-hagezi-proplus.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.42
+76.76.10.42
+# 未加密 DNS / IPv6
+2606:1a40::42
+2606:1a40:1::42
+
+# HaGeZi Ultimate
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-hagezi-ultimate
+# DNS-over-TLS (DoT)
+tls://x-hagezi-ultimate.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-hagezi-ultimate.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.45
+76.76.10.45
+# 未加密 DNS / IPv6
+2606:1a40::45
+2606:1a40:1::45
+
+# HaGeZi TIF
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-hagezi-tif
+# DNS-over-TLS (DoT)
+tls://x-hagezi-tif.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-hagezi-tif.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.46
+76.76.10.46
+# 未加密 DNS / IPv6
+2606:1a40::46
+2606:1a40:1::46
+
+# AdGuard Filter
+# 官方端點：https://docs.controld.com/docs/free-dns
+# DNS-over-HTTPS (DoH)
+https://freedns.controld.com/x-adguard
+# DNS-over-TLS (DoT)
+tls://x-adguard.freedns.controld.com
+# DNS-over-QUIC (DoQ)
+quic://x-adguard.freedns.controld.com
+# 未加密 DNS / IPv4
+76.76.2.44
+76.76.10.44
+# 未加密 DNS / IPv6
+2606:1a40::44
+2606:1a40:1::44
+
+# ===== Google Public DNS =====
+# 來源參考：https://developers.google.com/speed/public-dns/docs/using
+# 來源參考：https://developers.google.com/speed/public-dns/docs/troubleshooting
+# 來源參考：https://developers.google.com/speed/public-dns/docs/secure-transports
+
+# 一般公共解析
+# 官方端點：https://developers.google.com/speed/public-dns/docs/secure-transports
+# DNS-over-HTTPS (DoH)
+https://dns.google/dns-query
+# DNS-over-TLS (DoT)
+tls://dns.google
+# 未加密 DNS / IPv4
+8.8.8.8
+8.8.4.4
+# 未加密 DNS / IPv6
+2001:4860:4860::8888
+2001:4860:4860::8844
+
+# ===== Quad9 =====
+# 來源參考：https://docs.quad9.net/services/
+# 來源參考：https://quad9.net/news/blog/quad9-enables-dns-over-http-3-and-dns-over-quic/
+# 查核備註：DoH3 可使用原有 DoH URL 經 DDR、SVCB/HTTPS 或 Alt-Svc 協商；DoQ 端口 853。
+
+# 安全過濾
+# 官方端點：https://docs.quad9.net/services/
+# DNS-over-HTTPS (DoH)
+https://dns.quad9.net/dns-query
+# DNS-over-TLS (DoT)
+tls://dns.quad9.net
+# 未加密 DNS / IPv4
+9.9.9.9
+149.112.112.112
+# 未加密 DNS / IPv6
+2620:fe::fe
+2620:fe::9
+
+# 無威脅過濾
+# 官方端點：https://docs.quad9.net/services/
+# DNS-over-HTTPS (DoH)
+https://dns10.quad9.net/dns-query
+# DNS-over-TLS (DoT)
+tls://dns10.quad9.net
+# 未加密 DNS / IPv4
+9.9.9.10
+149.112.112.10
+# 未加密 DNS / IPv6
+2620:fe::10
+2620:fe::fe:10
+
+# 安全過濾及 ECS
+# 官方端點：https://docs.quad9.net/services/
+# DNS-over-HTTPS (DoH)
+https://dns11.quad9.net/dns-query
+# DNS-over-TLS (DoT)
+tls://dns11.quad9.net
+# 未加密 DNS / IPv4
+9.9.9.11
+149.112.112.11
+# 未加密 DNS / IPv6
+2620:fe::11
+2620:fe::fe:11
+
+# 無威脅過濾及 ECS
+# 官方端點：https://docs.quad9.net/services/
+# DNS-over-HTTPS (DoH)
+https://dns12.quad9.net/dns-query
+# DNS-over-TLS (DoT)
+tls://dns12.quad9.net
+# 未加密 DNS / IPv4
+9.9.9.12
+149.112.112.12
+# 未加密 DNS / IPv6
+2620:fe::12
+2620:fe::fe:12
+
+# 安全過濾／HTTP/3 及 QUIC
+# 官方端點：https://quad9.net/news/blog/quad9-enables-dns-over-http-3-and-dns-over-quic/
+# DNS-over-QUIC (DoQ)
+quic://dns.quad9.net:853
+# DNS-over-HTTP/3 (DoH3；h3:// 為客戶端表示法)
+h3://dns.quad9.net/dns-query
+
+# 無威脅過濾／HTTP/3 及 QUIC
+# 官方端點：https://quad9.net/news/blog/quad9-enables-dns-over-http-3-and-dns-over-quic/
+# DNS-over-QUIC (DoQ)
+quic://dns10.quad9.net:853
+# DNS-over-HTTP/3 (DoH3；h3:// 為客戶端表示法)
+h3://dns10.quad9.net/dns-query
+
+# 安全過濾及 ECS／HTTP/3 及 QUIC
+# 官方端點：https://quad9.net/news/blog/quad9-enables-dns-over-http-3-and-dns-over-quic/
+# DNS-over-QUIC (DoQ)
+quic://dns11.quad9.net:853
+# DNS-over-HTTP/3 (DoH3；h3:// 為客戶端表示法)
+h3://dns11.quad9.net/dns-query
+
+# 無威脅過濾及 ECS／HTTP/3 及 QUIC
+# 官方端點：https://quad9.net/news/blog/quad9-enables-dns-over-http-3-and-dns-over-quic/
+# DNS-over-QUIC (DoQ)
+quic://dns12.quad9.net:853
+# DNS-over-HTTP/3 (DoH3；h3:// 為客戶端表示法)
+h3://dns12.quad9.net/dns-query
+
+# ===== DNS.SB =====
+# 來源參考：https://dns.sb/guide/
+# 來源參考：https://dns.sb/doh/
+# 來源參考：https://dns.sb/dot/
+
+# 全球公共解析
+# 官方端點：https://dns.sb/guide/
+# 未加密 DNS / IPv4
+185.222.222.222
+45.11.45.11
+# 未加密 DNS / IPv6
+2a09::
+2a11::
+
+# 全球 DoH 與區域單播端點
+# 官方端點：https://dns.sb/doh/
+# DNS-over-HTTPS (DoH)
+https://doh.dns.sb/dns-query
+https://doh.sb/dns-query
+https://dns.sb/dns-query
+https://185.222.222.222/dns-query
+https://45.11.45.11/dns-query
+https://[2a09::]/dns-query
+https://[2a11::]/dns-query
+https://de-dus.doh.sb/dns-query
+https://de-fra.doh.sb/dns-query
+https://nl-ams.doh.sb/dns-query
+https://uk-lon.doh.sb/dns-query
+https://ee-tll.doh.sb/dns-query
+https://jp-kix.doh.sb/dns-query
+https://jp-nrt.doh.sb/dns-query
+https://hk-hkg.doh.sb/dns-query
+https://au-syd.doh.sb/dns-query
+https://us-chi.doh.sb/dns-query
+https://us-nyc.doh.sb/dns-query
+https://us-sjc.doh.sb/dns-query
+https://in-blr.doh.sb/dns-query
+https://sg-sin.doh.sb/dns-query
+https://kr-sel.doh.sb/dns-query
+https://ru-mow.doh.sb/dns-query
+https://ca-yyz.doh.sb/dns-query
+https://de-ber.doh.sb/dns-query
+
+# DoT
+# 官方端點：https://dns.sb/dot/
+# DNS-over-TLS (DoT)
+tls://dot.sb
+
+# ===== Mullvad DNS =====
+# 來源參考：https://mullvad.net/en/help/dns-over-https-and-dns-over-tls
+
+# 無過濾
+# 官方端點：https://mullvad.net/en/help/dns-over-https-and-dns-over-tls
+# DNS-over-HTTPS (DoH)
+https://dns.mullvad.net/dns-query
+# DNS-over-TLS (DoT)
+tls://dns.mullvad.net
+# 加密 DNS 專用 IPv4（非 Plain DNS）
+194.242.2.2
+# 加密 DNS 專用 IPv6（非 Plain DNS）
+2a07:e340::2
+
+# 廣告封鎖
+# 官方端點：https://mullvad.net/en/help/dns-over-https-and-dns-over-tls
+# DNS-over-HTTPS (DoH)
+https://adblock.dns.mullvad.net/dns-query
+# DNS-over-TLS (DoT)
+tls://adblock.dns.mullvad.net
+# 加密 DNS 專用 IPv4（非 Plain DNS）
+194.242.2.3
+# 加密 DNS 專用 IPv6（非 Plain DNS）
+2a07:e340::3
+
+# 基礎過濾
+# 官方端點：https://mullvad.net/en/help/dns-over-https-and-dns-over-tls
+# DNS-over-HTTPS (DoH)
+https://base.dns.mullvad.net/dns-query
+# DNS-over-TLS (DoT)
+tls://base.dns.mullvad.net
+# 加密 DNS 專用 IPv4（非 Plain DNS）
+194.242.2.4
+# 加密 DNS 專用 IPv6（非 Plain DNS）
+2a07:e340::4
+
+# 擴充過濾
+# 官方端點：https://mullvad.net/en/help/dns-over-https-and-dns-over-tls
+# DNS-over-HTTPS (DoH)
+https://extended.dns.mullvad.net/dns-query
+# DNS-over-TLS (DoT)
+tls://extended.dns.mullvad.net
+# 加密 DNS 專用 IPv4（非 Plain DNS）
+194.242.2.5
+# 加密 DNS 專用 IPv6（非 Plain DNS）
+2a07:e340::5
+
+# 家庭過濾
+# 官方端點：https://mullvad.net/en/help/dns-over-https-and-dns-over-tls
+# DNS-over-HTTPS (DoH)
+https://family.dns.mullvad.net/dns-query
+# DNS-over-TLS (DoT)
+tls://family.dns.mullvad.net
+# 加密 DNS 專用 IPv4（非 Plain DNS）
+194.242.2.6
+# 加密 DNS 專用 IPv6（非 Plain DNS）
+2a07:e340::6
+
+# 全部過濾
+# 官方端點：https://mullvad.net/en/help/dns-over-https-and-dns-over-tls
+# DNS-over-HTTPS (DoH)
+https://all.dns.mullvad.net/dns-query
+# DNS-over-TLS (DoT)
+tls://all.dns.mullvad.net
+# 加密 DNS 專用 IPv4（非 Plain DNS）
+194.242.2.9
+# 加密 DNS 專用 IPv6（非 Plain DNS）
+2a07:e340::9
+
+# ===== IIJ Public DNS =====
+# 來源參考：https://policy.public.dns.iij.jp/index.html
+
+# 公開加密 DNS
+# 官方端點：https://policy.public.dns.iij.jp/index.html
+# DNS-over-HTTPS (DoH)
+https://public.dns.iij.jp/dns-query
+# DNS-over-TLS (DoT)
+tls://public.dns.iij.jp
+
+# ===== DNS4EU =====
+# 來源參考：https://joindns4.eu/for-public
+
+# 安全防護
+# 官方端點：https://joindns4.eu/for-public
+# DNS-over-HTTPS (DoH)
+https://protective.joindns4.eu/dns-query
+# DNS-over-TLS (DoT)
+tls://protective.joindns4.eu
+# 未加密 DNS / IPv4
+86.54.11.1
+86.54.11.201
+# 未加密 DNS / IPv6
+2a13:1001::86:54:11:1
+2a13:1001::86:54:11:201
+
+# 安全及兒童保護
+# 官方端點：https://joindns4.eu/for-public
+# DNS-over-HTTPS (DoH)
+https://child.joindns4.eu/dns-query
+# DNS-over-TLS (DoT)
+tls://child.joindns4.eu
+# 未加密 DNS / IPv4
+86.54.11.12
+86.54.11.212
+# 未加密 DNS / IPv6
+2a13:1001::86:54:11:12
+2a13:1001::86:54:11:212
+
+# 安全及廣告過濾
+# 官方端點：https://joindns4.eu/for-public
+# DNS-over-HTTPS (DoH)
+https://noads.joindns4.eu/dns-query
+# DNS-over-TLS (DoT)
+tls://noads.joindns4.eu
+# 未加密 DNS / IPv4
+86.54.11.13
+86.54.11.213
+# 未加密 DNS / IPv6
+2a13:1001::86:54:11:13
+2a13:1001::86:54:11:213
+
+# 安全、兒童及廣告過濾
+# 官方端點：https://joindns4.eu/for-public
+# DNS-over-HTTPS (DoH)
+https://child-noads.joindns4.eu/dns-query
+# DNS-over-TLS (DoT)
+tls://child-noads.joindns4.eu
+# 未加密 DNS / IPv4
+86.54.11.11
+86.54.11.211
+# 未加密 DNS / IPv6
+2a13:1001::86:54:11:11
+2a13:1001::86:54:11:211
+
+# 無過濾
+# 官方端點：https://joindns4.eu/for-public
+# DNS-over-HTTPS (DoH)
+https://unfiltered.joindns4.eu/dns-query
+# DNS-over-TLS (DoT)
+tls://unfiltered.joindns4.eu
+# 未加密 DNS / IPv4
+86.54.11.100
+86.54.11.200
+# 未加密 DNS / IPv6
+2a13:1001::86:54:11:100
+2a13:1001::86:54:11:200
+
+# ===== CIRA Canadian Shield =====
+# 來源參考：https://www.cira.ca/en/canadian-shield/configure/summary-cira-canadian-shield-dns-resolver-addresses/
+
+# 一般解析
+# 官方端點：https://www.cira.ca/en/canadian-shield/configure/summary-cira-canadian-shield-dns-resolver-addresses/
+# DNS-over-HTTPS (DoH)
+https://private.canadianshield.cira.ca/dns-query
+# DNS-over-TLS (DoT)
+tls://private.canadianshield.cira.ca
+# 未加密 DNS / IPv4
+149.112.121.10
+149.112.122.10
+# 未加密 DNS / IPv6
+2620:10a:80bb::10
+2620:10a:80bc::10
+
+# 安全防護
+# 官方端點：https://www.cira.ca/en/canadian-shield/configure/summary-cira-canadian-shield-dns-resolver-addresses/
+# DNS-over-HTTPS (DoH)
+https://protected.canadianshield.cira.ca/dns-query
+# DNS-over-TLS (DoT)
+tls://protected.canadianshield.cira.ca
+# 未加密 DNS / IPv4
+149.112.121.20
+149.112.122.20
+# 未加密 DNS / IPv6
+2620:10a:80bb::20
+2620:10a:80bc::20
+
+# 家庭保護
+# 官方端點：https://www.cira.ca/en/canadian-shield/configure/summary-cira-canadian-shield-dns-resolver-addresses/
+# DNS-over-HTTPS (DoH)
+https://family.canadianshield.cira.ca/dns-query
+# DNS-over-TLS (DoT)
+tls://family.canadianshield.cira.ca
+# 未加密 DNS / IPv4
+149.112.121.30
+149.112.122.30
+# 未加密 DNS / IPv6
+2620:10a:80bb::30
+2620:10a:80bc::30
+
+# ===== TWNIC Quad101 =====
+# 來源參考：https://twnic-public-dns.twnic.tw/
+# 官方替代觀測來源：https://twnic-public-dns.twnic.tw/index_en.html
+# 官方替代觀測來源：https://twnic-public-dns.twnic.tw/index.html
+# 查核備註：原首頁曾發生憑證主機名不符；保留 TLS 驗證。英文及中文正式設定頁補足主副 IPv4、IPv6；同主機備援不保證能解決 TLS 錯誤。
+
+# 公共解析｜主副 IPv4 / IPv6
+# 官方端點：https://twnic-public-dns.twnic.tw/
+# 未加密 DNS / IPv4
+101.101.101.101
+101.102.103.104
+# 未加密 DNS / IPv6
+2001:de4::101
+2001:de4::102
+
+# ===== UncensoredDNS =====
+# 來源參考：https://blog.uncensoreddns.org/dns-servers/
+
+# Anycast 公共解析
+# 官方端點：https://blog.uncensoreddns.org/dns-servers/
+# DNS-over-HTTPS (DoH)
+https://anycast.uncensoreddns.org/dns-query
+# DNS-over-TLS (DoT)
+tls://anycast.uncensoreddns.org
+# 未加密 DNS / IPv4
+91.239.100.100
+# 未加密 DNS / IPv6
+2001:67c:28a4::
+
+# 丹麥 Unicast 公共解析
+# 官方端點：https://blog.uncensoreddns.org/dns-servers/
+# DNS-over-HTTPS (DoH)
+https://unicast.uncensoreddns.org/dns-query
+# DNS-over-TLS (DoT)
+tls://unicast.uncensoreddns.org
+# 未加密 DNS / IPv4
+89.233.43.71
+# 未加密 DNS / IPv6
+2a01:3a0:53:53::
+
+# ===== dnsforge =====
+# 來源參考：https://dnsforge.de/
+
+# Normal｜廣告及惡意網域過濾
+# 官方端點：https://dnsforge.de/
+# DNS-over-HTTPS (DoH)
+https://dnsforge.de/dns-query
+# DNS-over-TLS (DoT)
+tls://dnsforge.de
+# DNS-over-QUIC (DoQ)
+quic://dnsforge.de
+# 未加密 DNS / IPv4
+49.12.67.122
+91.99.154.175
+176.9.93.198
+176.9.1.117
+# 未加密 DNS / IPv6
+2a01:4f8:c013:29d::122
+2a01:4f8:c010:8c35::175
+2a01:4f8:151:34aa::198
+2a01:4f8:141:316d::117
+# DoH Stamp
+sdns://AgMAAAAAAAAADDE3Ni45LjkzLjE5OAALZG5zZm9yZ2UuZGUKL2Rucy1xdWVyeQ
+# DoT Stamp
+sdns://AwMAAAAAAAAADDE3Ni45LjkzLjE5OAALZG5zZm9yZ2UuZGU
+# DoQ Stamp
+sdns://BAMAAAAAAAAADDE3Ni45LjkzLjE5OAALZG5zZm9yZ2UuZGU
+
+# Clean｜家庭保護
+# 官方端點：https://dnsforge.de/
+# DNS-over-HTTPS (DoH)
+https://clean.dnsforge.de/dns-query
+# DNS-over-TLS (DoT)
+tls://clean.dnsforge.de
+# DNS-over-QUIC (DoQ)
+quic://clean.dnsforge.de
+# 未加密 DNS / IPv4
+49.12.223.2
+49.12.43.208
+# 未加密 DNS / IPv6
+2a01:4f8:c17:4fbc::2
+2a01:4f8:c012:ed89::208
+# DoH Stamp
+sdns://AgMAAAAAAAAACzQ5LjEyLjIyMy4yABFjbGVhbi5kbnNmb3JnZS5kZQovZG5zLXF1ZXJ5
+# DoT Stamp
+sdns://AwMAAAAAAAAACzQ5LjEyLjIyMy4yABFjbGVhbi5kbnNmb3JnZS5kZQ
+# DoQ Stamp
+sdns://BAMAAAAAAAAACzQ5LjEyLjIyMy4yABFjbGVhbi5kbnNmb3JnZS5kZQ
+
+# Hard｜嚴格過濾
+# 官方端點：https://dnsforge.de/
+# DNS-over-HTTPS (DoH)
+https://hard.dnsforge.de/dns-query
+# DNS-over-TLS (DoT)
+tls://hard.dnsforge.de
+# DNS-over-QUIC (DoQ)
+quic://hard.dnsforge.de
+# 未加密 DNS / IPv4
+49.12.222.213
+88.198.122.154
+# 未加密 DNS / IPv6
+2a01:4f8:c17:2c61::213
+2a01:4f8:c013:5ec0::154
+# DoH Stamp
+sdns://AgMAAAAAAAAADTQ5LjEyLjIyMi4yMTMAEGhhcmQuZG5zZm9yZ2UuZGUKL2Rucy1xdWVyeQ
+# DoT Stamp
+sdns://AwMAAAAAAAAADTQ5LjEyLjIyMi4yMTMAEGhhcmQuZG5zZm9yZ2UuZGU
+# DoQ Stamp
+sdns://BAMAAAAAAAAADTQ5LjEyLjIyMi4yMTMAEGhhcmQuZG5zZm9yZ2UuZGU
+
+# Blank｜無過濾
+# 官方端點：https://dnsforge.de/
+# DNS-over-HTTPS (DoH)
+https://blank.dnsforge.de/dns-query
+# DNS-over-TLS (DoT)
+tls://blank.dnsforge.de
+# DNS-over-QUIC (DoQ)
+quic://blank.dnsforge.de
+# 未加密 DNS / IPv4
+138.199.149.249
+78.47.71.194
+# 未加密 DNS / IPv6
+2a01:4f8:c17:7aa5::249
+2a01:4f8:c013:aae9::194
+# DoH Stamp
+sdns://AgcAAAAAAAAADzEzOC4xOTkuMTQ5LjI0OQARYmxhbmsuZG5zZm9yZ2UuZGUKL2Rucy1xdWVyeQ
+# DoT Stamp
+sdns://AwcAAAAAAAAADzEzOC4xOTkuMTQ5LjI0OQARYmxhbmsuZG5zZm9yZ2UuZGU
+# DoQ Stamp
+sdns://BAcAAAAAAAAADzEzOC4xOTkuMTQ5LjI0OQARYmxhbmsuZG5zZm9yZ2UuZGU
+
+# ===== Yandex DNS =====
+# 來源參考：https://dns.yandex.com/
+# 查核備註：官方頁公布 DoH 主機及埠，但未明列完整路徑；不推測 DoH URL。
+
+# Basic｜一般解析
+# 官方端點：https://dns.yandex.com/
+# DNS-over-TLS (DoT)
+tls://common.dot.dns.yandex.net
+# 未加密 DNS / IPv4
+77.88.8.8
+77.88.8.1
+# 未加密 DNS / IPv6
+2a02:6b8::feed:ff
+2a02:6b8:0:1::feed:ff
+
+# Safe｜安全過濾
+# 官方端點：https://dns.yandex.com/
+# DNS-over-TLS (DoT)
+tls://safe.dot.dns.yandex.net
+# 未加密 DNS / IPv4
+77.88.8.88
+77.88.8.2
+# 未加密 DNS / IPv6
+2a02:6b8::feed:bad
+2a02:6b8:0:1::feed:bad
+
+# Family｜家庭過濾
+# 官方端點：https://dns.yandex.com/
+# DNS-over-TLS (DoT)
+tls://family.dot.dns.yandex.net
+# 未加密 DNS / IPv4
+77.88.8.7
+77.88.8.3
+# 未加密 DNS / IPv6
+2a02:6b8::feed:a11
+2a02:6b8:0:1::feed:a11
+
+# ===== DNS.WATCH =====
+# 來源參考：https://dns.watch/
+
+# 無過濾公共解析
+# 官方端點：https://dns.watch/
+# 未加密 DNS / IPv4
+84.200.69.80
+84.200.70.40
+# 未加密 DNS / IPv6
+2001:1608:10:25::1c04:b12f
+2001:1608:10:25::9249:d69b
+
+# ===== Hurricane Electric =====
+# 來源參考：https://forums.he.net/index.php?topic=3996.0
+
+# 公共解析｜DoH/DoH3 完整 URL 尚待官方核實
+# 官方端點：https://forums.he.net/index.php?topic=3996.0
+# DNS-over-TLS (DoT)
+tls://ordns.he.net
+# DNS-over-QUIC (DoQ)
+quic://ordns.he.net
+# 未加密 DNS / IPv4
+74.82.42.42
+# 未加密 DNS / IPv6
+2001:470:20::2

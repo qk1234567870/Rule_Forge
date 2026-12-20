@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,helm.ngc.nvidia.com"
+  - "DOMAIN,layers.nvcr.io"
+  - "DOMAIN,nvcr.io"

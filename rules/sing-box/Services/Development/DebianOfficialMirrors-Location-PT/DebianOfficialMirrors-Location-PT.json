@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.uevora.pt",
+        "ftp.eq.uc.pt",
+        "ftp.pt.debian.org",
+        "mirrors.up.pt"
+      ]
+    }
+  ]
+}

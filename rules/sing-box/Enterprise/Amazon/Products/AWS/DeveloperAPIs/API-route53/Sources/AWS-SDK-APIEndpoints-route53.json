@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "route53-fips.amazonaws.com",
+        "route53.amazonaws.com",
+        "route53.amazonaws.com.cn",
+        "route53.us-gov.amazonaws.com"
+      ]
+    }
+  ]
+}

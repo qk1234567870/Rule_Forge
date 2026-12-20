@@ -1,0 +1,4 @@
+host,br.mirrors.cicku.me,proxy
+host,mirror.netplanety.com.br,proxy
+host,mirror.uepg.br,proxy
+host,rocky-linux-southamerica-east1.production.gcp.mirrors.ctrliq.cloud,proxy

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "workloadmanager.googleapis.com",
+        "workloadmanager.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

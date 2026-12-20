@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "firebasedataconnect.googleapis.com",
+        "firebasedataconnect.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

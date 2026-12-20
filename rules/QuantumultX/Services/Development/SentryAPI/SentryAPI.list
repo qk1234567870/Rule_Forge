@@ -1,0 +1,3 @@
+host,de.sentry.io,proxy
+host,sentry.io,proxy
+host,us.sentry.io,proxy

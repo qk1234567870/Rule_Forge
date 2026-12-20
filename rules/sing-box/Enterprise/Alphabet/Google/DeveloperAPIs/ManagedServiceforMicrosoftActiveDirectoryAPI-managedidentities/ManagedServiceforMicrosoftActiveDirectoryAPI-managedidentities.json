@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "managedidentities.googleapis.com",
+        "managedidentities.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

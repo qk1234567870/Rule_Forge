@@ -1,0 +1,53 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "managedkafka.africa-south1.rep.googleapis.com",
+        "managedkafka.asia-east1.rep.googleapis.com",
+        "managedkafka.asia-east2.rep.googleapis.com",
+        "managedkafka.asia-northeast1.rep.googleapis.com",
+        "managedkafka.asia-northeast2.rep.googleapis.com",
+        "managedkafka.asia-northeast3.rep.googleapis.com",
+        "managedkafka.asia-south1.rep.googleapis.com",
+        "managedkafka.asia-south2.rep.googleapis.com",
+        "managedkafka.asia-southeast1.rep.googleapis.com",
+        "managedkafka.asia-southeast2.rep.googleapis.com",
+        "managedkafka.australia-southeast1.rep.googleapis.com",
+        "managedkafka.australia-southeast2.rep.googleapis.com",
+        "managedkafka.europe-central2.rep.googleapis.com",
+        "managedkafka.europe-north1.rep.googleapis.com",
+        "managedkafka.europe-north2.rep.googleapis.com",
+        "managedkafka.europe-southwest1.rep.googleapis.com",
+        "managedkafka.europe-west1.rep.googleapis.com",
+        "managedkafka.europe-west10.rep.googleapis.com",
+        "managedkafka.europe-west12.rep.googleapis.com",
+        "managedkafka.europe-west2.rep.googleapis.com",
+        "managedkafka.europe-west3.rep.googleapis.com",
+        "managedkafka.europe-west4.rep.googleapis.com",
+        "managedkafka.europe-west6.rep.googleapis.com",
+        "managedkafka.europe-west8.rep.googleapis.com",
+        "managedkafka.europe-west9.rep.googleapis.com",
+        "managedkafka.googleapis.com",
+        "managedkafka.me-central1.rep.googleapis.com",
+        "managedkafka.me-central2.rep.googleapis.com",
+        "managedkafka.me-west1.rep.googleapis.com",
+        "managedkafka.mtls.googleapis.com",
+        "managedkafka.northamerica-northeast1.rep.googleapis.com",
+        "managedkafka.northamerica-northeast2.rep.googleapis.com",
+        "managedkafka.southamerica-east1.rep.googleapis.com",
+        "managedkafka.southamerica-west1.rep.googleapis.com",
+        "managedkafka.us-central1.rep.googleapis.com",
+        "managedkafka.us-east1.rep.googleapis.com",
+        "managedkafka.us-east4.rep.googleapis.com",
+        "managedkafka.us-east5.rep.googleapis.com",
+        "managedkafka.us-east7.rep.googleapis.com",
+        "managedkafka.us-south1.rep.googleapis.com",
+        "managedkafka.us-west1.rep.googleapis.com",
+        "managedkafka.us-west2.rep.googleapis.com",
+        "managedkafka.us-west3.rep.googleapis.com",
+        "managedkafka.us-west4.rep.googleapis.com"
+      ]
+    }
+  ]
+}

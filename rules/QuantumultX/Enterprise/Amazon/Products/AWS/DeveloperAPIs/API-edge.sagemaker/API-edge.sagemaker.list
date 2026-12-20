@@ -1,0 +1,6 @@
+host,edge.sagemaker.ap-northeast-1.amazonaws.com,proxy
+host,edge.sagemaker.eu-central-1.amazonaws.com,proxy
+host,edge.sagemaker.eu-west-1.amazonaws.com,proxy
+host,edge.sagemaker.us-east-1.amazonaws.com,proxy
+host,edge.sagemaker.us-east-2.amazonaws.com,proxy
+host,edge.sagemaker.us-west-2.amazonaws.com,proxy

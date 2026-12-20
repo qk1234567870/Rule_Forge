@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "af-south-1.console.aws.amazon.com",
+        "ap-east-1.console.aws.amazon.com",
+        "ap-east-2.console.aws.amazon.com",
+        "ap-northeast-2.console.aws.amazon.com",
+        "ap-northeast-3.console.aws.amazon.com",
+        "ap-south-1.console.aws.amazon.com",
+        "ap-south-2.console.aws.amazon.com",
+        "ap-southeast-1.console.aws.amazon.com",
+        "ap-southeast-2.console.aws.amazon.com",
+        "ap-southeast-3.console.aws.amazon.com",
+        "ap-southeast-4.console.aws.amazon.com",
+        "ap-southeast-5.console.aws.amazon.com",
+        "ap-southeast-6.console.aws.amazon.com",
+        "ap-southeast-7.console.aws.amazon.com",
+        "us-east-1.console.aws.amazon.com",
+        "us-east-2.console.aws.amazon.com",
+        "us-west-1.console.aws.amazon.com",
+        "us-west-2.console.aws.amazon.com"
+      ]
+    }
+  ]
+}

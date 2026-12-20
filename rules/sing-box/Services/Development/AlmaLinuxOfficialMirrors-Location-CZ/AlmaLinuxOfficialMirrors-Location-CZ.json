@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.nic.cz",
+        "ftp.linux.cz",
+        "ftp.sh.cvut.cz",
+        "mirror.karneval.cz"
+      ]
+    }
+  ]
+}

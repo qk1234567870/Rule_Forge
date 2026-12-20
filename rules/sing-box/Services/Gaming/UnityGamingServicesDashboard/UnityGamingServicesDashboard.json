@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dashboard.unityads.unity3d.com",
+        "developer.cloud.unity3d.com"
+      ]
+    }
+  ]
+}

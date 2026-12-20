@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "shield-fips.us-east-1.amazonaws.com",
+        "shield.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

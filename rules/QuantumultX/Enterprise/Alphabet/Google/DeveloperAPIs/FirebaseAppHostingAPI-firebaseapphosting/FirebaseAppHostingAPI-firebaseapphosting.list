@@ -1,0 +1,2 @@
+host,firebaseapphosting.googleapis.com,proxy
+host,firebaseapphosting.mtls.googleapis.com,proxy

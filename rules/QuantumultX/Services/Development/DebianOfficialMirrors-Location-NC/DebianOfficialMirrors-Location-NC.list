@@ -1,0 +1,3 @@
+host,debian.lagoon.nc,proxy
+host,debian.nautile.nc,proxy
+host,ftp.nc.debian.org,proxy

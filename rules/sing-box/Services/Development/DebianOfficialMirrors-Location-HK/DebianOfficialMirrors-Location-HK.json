@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.hk.debian.org",
+        "mirror.xtom.com.hk"
+      ]
+    }
+  ]
+}

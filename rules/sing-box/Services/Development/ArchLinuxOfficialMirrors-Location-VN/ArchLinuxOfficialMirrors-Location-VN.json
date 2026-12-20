@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.khoinet.dpdns.org",
+        "mirror.meowsmp.net",
+        "mirrors.huongnguyen.dev",
+        "mirrors.nguyenhoang.cloud"
+      ]
+    }
+  ]
+}

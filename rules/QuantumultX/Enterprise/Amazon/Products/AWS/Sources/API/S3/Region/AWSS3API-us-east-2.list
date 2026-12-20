@@ -1,0 +1,4 @@
+host,s3-fips.dualstack.us-east-2.amazonaws.com,proxy
+host,s3-fips.us-east-2.amazonaws.com,proxy
+host,s3.dualstack.us-east-2.amazonaws.com,proxy
+host,s3.us-east-2.amazonaws.com,proxy

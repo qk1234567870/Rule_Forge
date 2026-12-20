@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "br.mirrors.cicku.me",
+        "mirror.netplanety.com.br",
+        "mirror.uepg.br",
+        "rocky-linux-southamerica-east1.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

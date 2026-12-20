@@ -1,0 +1,5 @@
+host,debian.anexia.at,proxy
+host,debian.lagis.at,proxy
+host,ftp.at.debian.org,proxy
+host,ftp.tugraz.at,proxy
+host,mirror.alwyzon.net,proxy

@@ -1,0 +1,11 @@
+host,ftp.ludd.ltu.se,proxy
+host,ftp.lysator.liu.se,proxy
+host,ftp.myrveln.se,proxy
+host,mirror.accum.se,proxy
+host,mirror.bahnhof.net,proxy
+host,mirror.braindrainlan.nu,proxy
+host,mirror.osbeck.com,proxy
+host,mirror.retropc.se,proxy
+host,mirror.tedwall.se,proxy
+host,mirror.zyner.org,proxy
+host,umea.mirror.pkgbuild.com,proxy

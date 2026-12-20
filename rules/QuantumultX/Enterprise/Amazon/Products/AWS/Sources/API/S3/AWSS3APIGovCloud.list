@@ -1,0 +1,8 @@
+host,s3-fips.dualstack.us-gov-east-1.amazonaws.com,proxy
+host,s3-fips.dualstack.us-gov-west-1.amazonaws.com,proxy
+host,s3-fips.us-gov-east-1.amazonaws.com,proxy
+host,s3-fips.us-gov-west-1.amazonaws.com,proxy
+host,s3.dualstack.us-gov-east-1.amazonaws.com,proxy
+host,s3.dualstack.us-gov-west-1.amazonaws.com,proxy
+host,s3.us-gov-east-1.amazonaws.com,proxy
+host,s3.us-gov-west-1.amazonaws.com,proxy

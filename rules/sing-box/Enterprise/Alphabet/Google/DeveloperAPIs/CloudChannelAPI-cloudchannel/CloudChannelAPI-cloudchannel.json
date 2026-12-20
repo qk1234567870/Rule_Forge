@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudchannel.googleapis.com",
+        "cloudchannel.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

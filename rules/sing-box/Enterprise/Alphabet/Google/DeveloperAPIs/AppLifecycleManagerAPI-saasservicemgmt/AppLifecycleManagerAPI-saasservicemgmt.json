@@ -1,0 +1,34 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "saasservicemgmt.africa-south1.rep.googleapis.com",
+        "saasservicemgmt.asia-east1.rep.googleapis.com",
+        "saasservicemgmt.asia-east2.rep.googleapis.com",
+        "saasservicemgmt.asia-northeast1.rep.googleapis.com",
+        "saasservicemgmt.asia-northeast2.rep.googleapis.com",
+        "saasservicemgmt.asia-southeast2.rep.googleapis.com",
+        "saasservicemgmt.australia-southeast2.rep.googleapis.com",
+        "saasservicemgmt.europe-central2.rep.googleapis.com",
+        "saasservicemgmt.europe-north1.rep.googleapis.com",
+        "saasservicemgmt.europe-north2.rep.googleapis.com",
+        "saasservicemgmt.europe-southwest1.rep.googleapis.com",
+        "saasservicemgmt.europe-west15.rep.googleapis.com",
+        "saasservicemgmt.europe-west3.rep.googleapis.com",
+        "saasservicemgmt.europe-west6.rep.googleapis.com",
+        "saasservicemgmt.googleapis.com",
+        "saasservicemgmt.me-central1.rep.googleapis.com",
+        "saasservicemgmt.me-west1.rep.googleapis.com",
+        "saasservicemgmt.mtls.googleapis.com",
+        "saasservicemgmt.northamerica-northeast1.rep.googleapis.com",
+        "saasservicemgmt.northamerica-northeast2.rep.googleapis.com",
+        "saasservicemgmt.northamerica-south1.rep.googleapis.com",
+        "saasservicemgmt.us-east1.rep.googleapis.com",
+        "saasservicemgmt.us-east4.rep.googleapis.com",
+        "saasservicemgmt.us-south1.rep.googleapis.com",
+        "saasservicemgmt.us-west2.rep.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "webcontentpublisher.googleapis.com",
+        "webcontentpublisher.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

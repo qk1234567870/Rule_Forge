@@ -1,0 +1,10 @@
+IP-CIDR,134.70.222.0/23,no-resolve
+IP-CIDR,134.70.224.0/23,no-resolve
+IP-CIDR,140.91.104.0/23,no-resolve
+IP-CIDR,140.204.158.128/25,no-resolve
+IP-CIDR,168.129.192.0/19,no-resolve
+IP-CIDR,168.129.248.0/26,no-resolve
+IP-CIDR,168.129.248.128/25,no-resolve
+IP-CIDR,168.129.249.192/26,no-resolve
+IP-CIDR,168.129.250.0/23,no-resolve
+IP-CIDR,168.129.252.0/22,no-resolve

@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.usa.openbsd.org",
+        "mirrors.gigenet.com",
+        "mirrors.idacore.com",
+        "mirrors.mit.edu",
+        "mirrors.ocf.berkeley.edu",
+        "mirrors.sonic.net",
+        "openbsd.mirror.constant.com",
+        "plug-mirror.rcac.purdue.edu"
+      ]
+    }
+  ]
+}

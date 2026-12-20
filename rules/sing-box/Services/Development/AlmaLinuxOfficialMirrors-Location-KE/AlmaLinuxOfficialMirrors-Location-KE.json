@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mirror.liquidtelecom.com",
+        "mirror.xcobean.co.ke"
+      ]
+    }
+  ]
+}

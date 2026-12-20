@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "zamportal.gov.zm"
+      ]
+    }
+  ]
+}

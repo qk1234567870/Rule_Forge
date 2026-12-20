@@ -1,0 +1,10 @@
+host,debian.linux.n0c.ca,proxy
+host,debian.mirror.globo.tech,proxy
+host,debian.mirror.rafal.ca,proxy
+host,ftp.ca.debian.org,proxy
+host,mirror.cpsc.ucalgary.ca,proxy
+host,mirror.csclub.uwaterloo.ca,proxy
+host,mirror.dst.ca,proxy
+host,mirror.estone.ca,proxy
+host,mirror.it.ubc.ca,proxy
+host,mirror.radishnetworks.net,proxy

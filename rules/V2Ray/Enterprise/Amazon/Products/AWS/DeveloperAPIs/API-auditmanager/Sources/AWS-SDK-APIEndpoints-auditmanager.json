@@ -1,0 +1,18 @@
+[
+  "full:auditmanager-fips.us-east-1.amazonaws.com",
+  "full:auditmanager-fips.us-east-2.amazonaws.com",
+  "full:auditmanager-fips.us-west-1.amazonaws.com",
+  "full:auditmanager-fips.us-west-2.amazonaws.com",
+  "full:auditmanager.ap-northeast-1.amazonaws.com",
+  "full:auditmanager.ap-south-1.amazonaws.com",
+  "full:auditmanager.ap-southeast-1.amazonaws.com",
+  "full:auditmanager.ap-southeast-2.amazonaws.com",
+  "full:auditmanager.ca-central-1.amazonaws.com",
+  "full:auditmanager.eu-central-1.amazonaws.com",
+  "full:auditmanager.eu-west-1.amazonaws.com",
+  "full:auditmanager.eu-west-2.amazonaws.com",
+  "full:auditmanager.us-east-1.amazonaws.com",
+  "full:auditmanager.us-east-2.amazonaws.com",
+  "full:auditmanager.us-west-1.amazonaws.com",
+  "full:auditmanager.us-west-2.amazonaws.com"
+]

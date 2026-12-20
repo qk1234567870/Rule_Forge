@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "integrations.googleapis.com",
+        "integrations.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "firebasecrashlytics.googleapis.com",
+        "firebasecrashlytics.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

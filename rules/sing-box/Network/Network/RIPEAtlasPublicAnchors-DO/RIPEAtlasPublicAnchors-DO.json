@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "do-bno-as266734.anchors.atlas.ripe.net",
+        "do-lav-as273867.anchors.atlas.ripe.net",
+        "do-ssu-as265721.anchors.atlas.ripe.net",
+        "do-sti-as265695.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

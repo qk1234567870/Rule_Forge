@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "americas.api.riotgames.com",
+        "asia.api.riotgames.com",
+        "europe.api.riotgames.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+host,oracledatabase.asia-northeast2.rep.googleapis.com,proxy
+host,oracledatabase.asia-south1.rep.googleapis.com,proxy
+host,oracledatabase.asia-south2.rep.googleapis.com,proxy
+host,oracledatabase.australia-southeast2.rep.googleapis.com,proxy
+host,oracledatabase.europe-west8.rep.googleapis.com,proxy
+host,oracledatabase.googleapis.com,proxy
+host,oracledatabase.mtls.googleapis.com,proxy
+host,oracledatabase.northamerica-northeast2.rep.googleapis.com,proxy

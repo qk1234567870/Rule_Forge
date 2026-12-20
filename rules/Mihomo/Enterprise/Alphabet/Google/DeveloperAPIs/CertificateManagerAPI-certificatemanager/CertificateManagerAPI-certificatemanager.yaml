@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,certificatemanager.googleapis.com"
+  - "DOMAIN,certificatemanager.mtls.googleapis.com"

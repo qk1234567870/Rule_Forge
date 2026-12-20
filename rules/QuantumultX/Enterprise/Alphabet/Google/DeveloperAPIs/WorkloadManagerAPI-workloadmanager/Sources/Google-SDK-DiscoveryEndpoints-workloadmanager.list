@@ -1,0 +1,2 @@
+host,workloadmanager.googleapis.com,proxy
+host,workloadmanager.mtls.googleapis.com,proxy

@@ -1,0 +1,11 @@
+[
+  "full:api.ap1.datadoghq.com",
+  "full:api.ap2.datadoghq.com",
+  "full:api.datadoghq.com",
+  "full:api.datadoghq.eu",
+  "full:api.ddog-gov.com",
+  "full:api.uk1.datadoghq.com",
+  "full:api.us2.ddog-gov.com",
+  "full:api.us3.datadoghq.com",
+  "full:api.us5.datadoghq.com"
+]

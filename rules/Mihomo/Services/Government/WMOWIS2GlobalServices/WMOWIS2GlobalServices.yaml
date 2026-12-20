@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN,gb.wis.cma.cn"
+  - "DOMAIN,gdc.wis.cma.cn"
+  - "DOMAIN,globalbroker.inmet.gov.br"
+  - "DOMAIN,globalbroker.meteo.fr"
+  - "DOMAIN,wis2-gdc.weather.gc.ca"
+  - "DOMAIN,wis2.dwd.de"
+  - "DOMAIN,wis2broker.globaldata.nws.noaa.gov"

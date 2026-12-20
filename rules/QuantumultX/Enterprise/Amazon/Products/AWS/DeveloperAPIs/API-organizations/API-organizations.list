@@ -1,0 +1,4 @@
+host,organizations-fips.us-east-1.amazonaws.com,proxy
+host,organizations.cn-northwest-1.amazonaws.com.cn,proxy
+host,organizations.us-east-1.amazonaws.com,proxy
+host,organizations.us-gov-west-1.amazonaws.com,proxy

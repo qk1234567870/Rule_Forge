@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "arch.mirror.winslow.cloud",
+        "archlinux-mirror.techticity.com",
+        "ca.mirror.cx",
+        "ca.mirrors.cicku.me",
+        "ca.mirrors.mk",
+        "mirror.0xem.ma",
+        "mirror.acadielinux.ca",
+        "mirror.cpsc.ucalgary.ca",
+        "mirror.csclub.uwaterloo.ca",
+        "mirror.franscorack.com",
+        "mirror.quantum5.ca",
+        "mirror.scd31.com",
+        "mirror.xenyth.net",
+        "mirror2.evolution-host.com",
+        "mirrors.pablonara.com",
+        "muug.ca",
+        "upstream-1.pablonara.com"
+      ]
+    }
+  ]
+}

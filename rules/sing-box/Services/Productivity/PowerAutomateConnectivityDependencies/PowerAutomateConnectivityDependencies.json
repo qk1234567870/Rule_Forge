@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "admin.microsoft.com",
+        "api.bap.microsoft.com",
+        "config.centro.core.microsoft",
+        "config.edge.skype.com",
+        "download.microsoft.com",
+        "go.microsoft.com",
+        "graph.microsoft.com",
+        "login.live.com",
+        "login.microsoft.com",
+        "login.microsoftonline.com",
+        "login.partner.microsoftonline.cn",
+        "login.windows.net",
+        "oness.microsoft.com",
+        "petrol.office.microsoft.com",
+        "res.cdn.office.net",
+        "s2s.config.ecs.infra.gov.teams.microsoft.us",
+        "s2s.config.skype.com",
+        "secure.aadcdn.microsoftonline-p.com",
+        "use.config.skype.com",
+        "webshell.suite.office.com"
+      ]
+    }
+  ]
+}

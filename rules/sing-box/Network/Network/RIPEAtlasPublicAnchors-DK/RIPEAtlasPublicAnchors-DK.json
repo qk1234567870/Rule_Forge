@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "dk-blp-as39839.anchors.atlas.ripe.net",
+        "dk-cph-as196827.anchors.atlas.ripe.net",
+        "dk-cph-as59795.anchors.atlas.ripe.net",
+        "dk-hjb-as3292.anchors.atlas.ripe.net",
+        "dk-kol-as39642.anchors.atlas.ripe.net",
+        "dk-skg-as48854.anchors.atlas.ripe.net",
+        "dk-taa-as51468.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

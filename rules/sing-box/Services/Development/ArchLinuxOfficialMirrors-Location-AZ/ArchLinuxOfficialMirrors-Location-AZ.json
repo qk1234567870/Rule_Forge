@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.ourhost.az",
+        "mirror.yer.az"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.iij.ad.jp",
+        "ftp.jaist.ac.jp",
+        "ftp.yz.yamagata-u.ac.jp",
+        "rocky-linux-asia-northeast1.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-asia-northeast2.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

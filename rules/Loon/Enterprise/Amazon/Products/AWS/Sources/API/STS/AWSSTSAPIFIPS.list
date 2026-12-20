@@ -1,0 +1,12 @@
+DOMAIN,sts-fips.ca-central-1.amazonaws.com
+DOMAIN,sts-fips.ca-central-1.api.aws
+DOMAIN,sts-fips.ca-west-1.amazonaws.com
+DOMAIN,sts-fips.ca-west-1.api.aws
+DOMAIN,sts-fips.us-east-1.amazonaws.com
+DOMAIN,sts-fips.us-east-1.api.aws
+DOMAIN,sts-fips.us-east-2.amazonaws.com
+DOMAIN,sts-fips.us-east-2.api.aws
+DOMAIN,sts-fips.us-west-1.amazonaws.com
+DOMAIN,sts-fips.us-west-1.api.aws
+DOMAIN,sts-fips.us-west-2.amazonaws.com
+DOMAIN,sts-fips.us-west-2.api.aws

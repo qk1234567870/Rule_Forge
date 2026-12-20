@@ -1,0 +1,6 @@
+host,trello-attachments.s3.amazonaws.com,proxy
+host,trello-avatars.s3.amazonaws.com,proxy
+host,trello-backgrounds.s3.amazonaws.com,proxy
+host,trello-emoji.s3.amazonaws.com,proxy
+host,trello-logos.s3.amazonaws.com,proxy
+host,trello-stickers.s3.amazonaws.com,proxy

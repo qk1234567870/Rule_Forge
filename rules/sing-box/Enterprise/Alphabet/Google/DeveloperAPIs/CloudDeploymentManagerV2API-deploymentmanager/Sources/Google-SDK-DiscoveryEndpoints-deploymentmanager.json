@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "deploymentmanager.googleapis.com",
+        "deploymentmanager.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

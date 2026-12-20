@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "global.health.amazonaws.com",
+        "global.health.amazonaws.com.cn",
+        "global.health.us-gov.amazonaws.com",
+        "health-fips.us-east-2.amazonaws.com",
+        "health-fips.us-gov-west-1.amazonaws.com",
+        "health.eusc-de-east-1.amazonaws.eu",
+        "health.us-east-2.amazonaws.com",
+        "health.us-gov-west-1.amazonaws.com"
+      ]
+    }
+  ]
+}

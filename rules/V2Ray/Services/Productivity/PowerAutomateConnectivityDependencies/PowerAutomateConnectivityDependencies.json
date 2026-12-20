@@ -1,0 +1,22 @@
+[
+  "full:admin.microsoft.com",
+  "full:api.bap.microsoft.com",
+  "full:config.centro.core.microsoft",
+  "full:config.edge.skype.com",
+  "full:download.microsoft.com",
+  "full:go.microsoft.com",
+  "full:graph.microsoft.com",
+  "full:login.live.com",
+  "full:login.microsoft.com",
+  "full:login.microsoftonline.com",
+  "full:login.partner.microsoftonline.cn",
+  "full:login.windows.net",
+  "full:oness.microsoft.com",
+  "full:petrol.office.microsoft.com",
+  "full:res.cdn.office.net",
+  "full:s2s.config.ecs.infra.gov.teams.microsoft.us",
+  "full:s2s.config.skype.com",
+  "full:secure.aadcdn.microsoftonline-p.com",
+  "full:use.config.skype.com",
+  "full:webshell.suite.office.com"
+]

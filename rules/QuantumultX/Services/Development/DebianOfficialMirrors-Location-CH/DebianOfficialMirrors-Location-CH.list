@@ -1,0 +1,10 @@
+host,deb.nextgen.ch,proxy
+host,debian.ethz.ch,proxy
+host,ftp.ch.debian.org,proxy
+host,linuxsoft.cern.ch,proxy
+host,mirror.init7.net,proxy
+host,mirror.iway.ch,proxy
+host,mirror.sinavps.ch,proxy
+host,mirror1.infomaniak.com,proxy
+host,mirror2.infomaniak.com,proxy
+host,pkg.adfinis-on-exoscale.ch,proxy

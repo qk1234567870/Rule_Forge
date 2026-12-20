@@ -1,0 +1,12 @@
+host,archlinux.gay,proxy
+host,mirror.cachy-arch.ru,proxy
+host,mirror.kamtv.ru,proxy
+host,mirror.kpfu.ru,proxy
+host,mirror.nw-sys.ru,proxy
+host,mirror.truenetwork.ru,proxy
+host,mirror.yandex.ru,proxy
+host,repository.su,proxy
+host,ru.mirrors.cicku.me,proxy
+host,vlst.su,proxy
+host,wan.metrosg.ru,proxy
+host,web.sketserv.ru,proxy

@@ -1,0 +1,16 @@
+host,kendra-fips.ca-central-1.amazonaws.com,proxy
+host,kendra-fips.us-east-1.amazonaws.com,proxy
+host,kendra-fips.us-east-2.amazonaws.com,proxy
+host,kendra-fips.us-gov-west-1.amazonaws.com,proxy
+host,kendra-fips.us-west-2.amazonaws.com,proxy
+host,kendra.ap-northeast-1.amazonaws.com,proxy
+host,kendra.ap-south-1.amazonaws.com,proxy
+host,kendra.ap-southeast-1.amazonaws.com,proxy
+host,kendra.ap-southeast-2.amazonaws.com,proxy
+host,kendra.ca-central-1.amazonaws.com,proxy
+host,kendra.eu-west-1.amazonaws.com,proxy
+host,kendra.eu-west-2.amazonaws.com,proxy
+host,kendra.us-east-1.amazonaws.com,proxy
+host,kendra.us-east-2.amazonaws.com,proxy
+host,kendra.us-gov-west-1.amazonaws.com,proxy
+host,kendra.us-west-2.amazonaws.com,proxy

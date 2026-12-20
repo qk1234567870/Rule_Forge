@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudsearch.googleapis.com",
+        "cloudsearch.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

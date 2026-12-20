@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.mirror.digitalpacific.com.au",
+        "au.arch.niranjan.co",
+        "au.mirrors.cicku.me",
+        "gsl-syd.mm.fcix.net",
+        "mirror.aarnet.edu.au",
+        "syd.mirror.rackspace.com"
+      ]
+    }
+  ]
+}

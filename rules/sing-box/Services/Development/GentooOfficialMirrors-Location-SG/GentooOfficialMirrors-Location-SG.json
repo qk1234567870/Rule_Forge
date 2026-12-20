@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "enceladus.sg.ext.planetunix.net",
+        "mirror.freedif.org",
+        "sg.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

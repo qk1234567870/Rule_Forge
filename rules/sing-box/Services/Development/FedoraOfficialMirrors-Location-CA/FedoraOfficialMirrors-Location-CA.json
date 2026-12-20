@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ca.mirrors.cicku.me",
+        "lesnet.mm.fcix.net",
+        "mirror.cpsc.ucalgary.ca",
+        "mirror.csclub.uwaterloo.ca",
+        "mirror.dst.ca",
+        "mirror.xenyth.net"
+      ]
+    }
+  ]
+}

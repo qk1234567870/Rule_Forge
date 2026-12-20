@@ -1,0 +1,17 @@
+host,spanner.europe-southwest1.rep.googleapis.com,proxy
+host,spanner.europe-west8.rep.googleapis.com,proxy
+host,spanner.googleapis.com,proxy
+host,spanner.me-central2.rep.googleapis.com,proxy
+host,spanner.mtls.googleapis.com,proxy
+host,spanner.us-central1.rep.googleapis.com,proxy
+host,spanner.us-central2.rep.googleapis.com,proxy
+host,spanner.us-east1.rep.googleapis.com,proxy
+host,spanner.us-east4.rep.googleapis.com,proxy
+host,spanner.us-east5.rep.googleapis.com,proxy
+host,spanner.us-south1.rep.googleapis.com,proxy
+host,spanner.us-west1.rep.googleapis.com,proxy
+host,spanner.us-west2.rep.googleapis.com,proxy
+host,spanner.us-west3.rep.googleapis.com,proxy
+host,spanner.us-west4.rep.googleapis.com,proxy
+host,spanner.us-west8.rep.googleapis.com,proxy
+host,spanner.us.rep.googleapis.com,proxy

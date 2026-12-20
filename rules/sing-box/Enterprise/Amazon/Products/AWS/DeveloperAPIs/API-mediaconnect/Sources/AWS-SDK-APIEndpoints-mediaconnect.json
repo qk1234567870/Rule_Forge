@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mediaconnect.af-south-1.amazonaws.com",
+        "mediaconnect.ap-east-1.amazonaws.com",
+        "mediaconnect.ap-northeast-1.amazonaws.com",
+        "mediaconnect.ap-northeast-2.amazonaws.com",
+        "mediaconnect.ap-northeast-3.amazonaws.com",
+        "mediaconnect.ap-south-1.amazonaws.com",
+        "mediaconnect.ap-south-2.amazonaws.com",
+        "mediaconnect.ap-southeast-1.amazonaws.com",
+        "mediaconnect.ap-southeast-2.amazonaws.com",
+        "mediaconnect.ap-southeast-4.amazonaws.com",
+        "mediaconnect.ap-southeast-5.amazonaws.com",
+        "mediaconnect.ca-central-1.amazonaws.com",
+        "mediaconnect.eu-central-1.amazonaws.com",
+        "mediaconnect.eu-north-1.amazonaws.com",
+        "mediaconnect.eu-west-1.amazonaws.com",
+        "mediaconnect.eu-west-2.amazonaws.com",
+        "mediaconnect.eu-west-3.amazonaws.com",
+        "mediaconnect.me-central-1.amazonaws.com",
+        "mediaconnect.sa-east-1.amazonaws.com",
+        "mediaconnect.us-east-1.amazonaws.com",
+        "mediaconnect.us-east-2.amazonaws.com",
+        "mediaconnect.us-west-1.amazonaws.com",
+        "mediaconnect.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

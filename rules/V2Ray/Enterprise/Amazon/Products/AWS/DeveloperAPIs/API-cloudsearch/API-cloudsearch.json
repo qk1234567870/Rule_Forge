@@ -1,0 +1,12 @@
+[
+  "full:cloudsearch.ap-northeast-1.amazonaws.com",
+  "full:cloudsearch.ap-northeast-2.amazonaws.com",
+  "full:cloudsearch.ap-southeast-1.amazonaws.com",
+  "full:cloudsearch.ap-southeast-2.amazonaws.com",
+  "full:cloudsearch.eu-central-1.amazonaws.com",
+  "full:cloudsearch.eu-west-1.amazonaws.com",
+  "full:cloudsearch.sa-east-1.amazonaws.com",
+  "full:cloudsearch.us-east-1.amazonaws.com",
+  "full:cloudsearch.us-west-1.amazonaws.com",
+  "full:cloudsearch.us-west-2.amazonaws.com"
+]

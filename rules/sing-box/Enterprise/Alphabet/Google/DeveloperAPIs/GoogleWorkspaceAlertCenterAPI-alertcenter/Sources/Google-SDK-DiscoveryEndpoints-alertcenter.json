@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "alertcenter.googleapis.com",
+        "alertcenter.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

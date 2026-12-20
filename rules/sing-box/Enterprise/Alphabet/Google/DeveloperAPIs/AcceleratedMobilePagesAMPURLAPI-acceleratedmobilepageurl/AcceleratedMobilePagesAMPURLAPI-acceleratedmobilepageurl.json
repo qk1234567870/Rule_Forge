@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "acceleratedmobilepageurl.googleapis.com",
+        "acceleratedmobilepageurl.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

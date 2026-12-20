@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mirrors.behostings.net",
+        "ftp.belnet.be"
+      ]
+    }
+  ]
+}

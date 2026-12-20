@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cloudprofiler.googleapis.com"
+  - "DOMAIN,cloudprofiler.mtls.googleapis.com"

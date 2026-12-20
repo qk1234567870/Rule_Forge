@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sts.eu-west-1.amazonaws.com",
+        "sts.eu-west-1.api.aws"
+      ]
+    }
+  ]
+}

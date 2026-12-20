@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,prod-tt-sasportal.googleapis.com"
+  - "DOMAIN,prod-tt-sasportal.mtls.googleapis.com"

@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kozyatagi.mirror.guzel.net.tr",
+        "mirror.alastyr.com",
+        "mirror.cloudbt.com",
+        "mirror.domainhizmetleri.com",
+        "mirror.ekiphost.com",
+        "mirror.ixirhost.com",
+        "mirror.netlen.com.tr",
+        "mirror.olfe.tr",
+        "mirror.verinomi.com",
+        "mirror.veritescil.com.tr"
+      ]
+    }
+  ]
+}

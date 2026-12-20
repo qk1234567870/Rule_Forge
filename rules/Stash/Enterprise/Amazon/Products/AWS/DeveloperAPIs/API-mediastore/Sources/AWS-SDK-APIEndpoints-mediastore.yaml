@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN,mediastore.ap-northeast-1.amazonaws.com"
+  - "DOMAIN,mediastore.ap-northeast-2.amazonaws.com"
+  - "DOMAIN,mediastore.ap-southeast-2.amazonaws.com"
+  - "DOMAIN,mediastore.eu-central-1.amazonaws.com"
+  - "DOMAIN,mediastore.eu-north-1.amazonaws.com"
+  - "DOMAIN,mediastore.eu-west-1.amazonaws.com"
+  - "DOMAIN,mediastore.eu-west-2.amazonaws.com"
+  - "DOMAIN,mediastore.us-east-1.amazonaws.com"
+  - "DOMAIN,mediastore.us-west-2.amazonaws.com"

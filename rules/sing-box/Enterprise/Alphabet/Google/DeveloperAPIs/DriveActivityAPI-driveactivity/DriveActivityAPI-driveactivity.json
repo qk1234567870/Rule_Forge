@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "driveactivity.googleapis.com",
+        "driveactivity.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

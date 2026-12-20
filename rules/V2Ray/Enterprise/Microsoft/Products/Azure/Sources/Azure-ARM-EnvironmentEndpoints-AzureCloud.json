@@ -1,0 +1,11 @@
+[
+  "full:batch.core.windows.net",
+  "full:datalake.azure.net",
+  "full:gallery.azure.com",
+  "full:graph.windows.net",
+  "full:login.microsoftonline.com",
+  "full:management.azure.com",
+  "full:management.core.windows.net",
+  "full:portal.azure.com",
+  "full:rest.media.azure.net"
+]

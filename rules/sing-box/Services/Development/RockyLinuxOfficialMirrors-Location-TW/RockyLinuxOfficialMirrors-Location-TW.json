@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.twds.com.tw",
+        "rocky-linux-asia-east1.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

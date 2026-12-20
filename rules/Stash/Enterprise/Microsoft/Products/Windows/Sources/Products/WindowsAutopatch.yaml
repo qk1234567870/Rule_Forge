@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,device.autopatch.microsoft.com"
+  - "DOMAIN,devicelistenerprod.microsoft.com"
+  - "DOMAIN,devicelistenprod.eudb.microsoft.com"
+  - "DOMAIN,mmdcustomer.microsoft.com"
+  - "DOMAIN,mmdls.microsoft.com"
+  - "DOMAIN,services.autopatch.microsoft.com"

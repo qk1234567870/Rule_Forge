@@ -1,0 +1,9 @@
+host,ftp.agdsn.de,proxy
+host,ftp.fau.de,proxy
+host,ftp.halifax.rwth-aachen.de,proxy
+host,mirror.netzwerge.de,proxy
+host,mirror.plusline.net,proxy
+host,mirror.rabisu.com,proxy
+host,mirror.stadtwerke-soest.de,proxy
+host,mirror.vsm.sh,proxy
+host,rocky-linux-europe-west3.production.gcp.mirrors.ctrliq.cloud,proxy

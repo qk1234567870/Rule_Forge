@@ -1,0 +1,4 @@
+IP-CIDR,51.4.160.24/30,no-resolve
+IP-CIDR,51.4.224.16/30,no-resolve
+IP-CIDR6,2603:1040:1702:5::2d8/125,no-resolve
+IP-CIDR6,2603:1040:1702:400::40/125,no-resolve

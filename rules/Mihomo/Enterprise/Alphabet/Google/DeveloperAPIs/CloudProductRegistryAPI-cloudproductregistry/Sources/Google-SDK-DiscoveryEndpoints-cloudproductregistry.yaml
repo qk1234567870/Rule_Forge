@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cloudproductregistry.googleapis.com"
+  - "DOMAIN,cloudproductregistry.mtls.googleapis.com"

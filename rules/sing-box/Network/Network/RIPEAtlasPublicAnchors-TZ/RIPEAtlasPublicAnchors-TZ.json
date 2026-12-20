@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "tz-ark-as327852.anchors.atlas.ripe.net",
+        "tz-dar-as327844.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

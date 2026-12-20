@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "amplifyuibuilder.ap-northeast-1.amazonaws.com",
+        "amplifyuibuilder.ap-northeast-2.amazonaws.com",
+        "amplifyuibuilder.ap-northeast-3.amazonaws.com",
+        "amplifyuibuilder.ap-south-1.amazonaws.com",
+        "amplifyuibuilder.ap-southeast-1.amazonaws.com",
+        "amplifyuibuilder.ap-southeast-2.amazonaws.com",
+        "amplifyuibuilder.ca-central-1.amazonaws.com",
+        "amplifyuibuilder.eu-central-1.amazonaws.com",
+        "amplifyuibuilder.eu-north-1.amazonaws.com",
+        "amplifyuibuilder.eu-south-1.amazonaws.com",
+        "amplifyuibuilder.eu-west-1.amazonaws.com",
+        "amplifyuibuilder.eu-west-2.amazonaws.com",
+        "amplifyuibuilder.eu-west-3.amazonaws.com",
+        "amplifyuibuilder.me-south-1.amazonaws.com",
+        "amplifyuibuilder.sa-east-1.amazonaws.com",
+        "amplifyuibuilder.us-east-1.amazonaws.com",
+        "amplifyuibuilder.us-east-2.amazonaws.com",
+        "amplifyuibuilder.us-west-1.amazonaws.com",
+        "amplifyuibuilder.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

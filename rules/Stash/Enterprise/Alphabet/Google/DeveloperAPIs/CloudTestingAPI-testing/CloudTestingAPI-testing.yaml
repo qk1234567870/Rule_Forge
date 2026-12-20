@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,testing.googleapis.com"
+  - "DOMAIN,testing.mtls.googleapis.com"

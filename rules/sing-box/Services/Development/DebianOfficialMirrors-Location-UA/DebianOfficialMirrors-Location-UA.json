@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.volia.net",
+        "distrohub.kyiv.ua",
+        "mirror.mirohost.net",
+        "mirror.ukrnames.com"
+      ]
+    }
+  ]
+}

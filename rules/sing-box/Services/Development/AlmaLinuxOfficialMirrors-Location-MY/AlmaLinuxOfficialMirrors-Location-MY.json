@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mirror.thegigabit.com",
+        "mirror.serverfreak.com",
+        "mirrors.gbnetwork.com",
+        "mirrors.ipserverone.com",
+        "repo.shinjiru.com"
+      ]
+    }
+  ]
+}

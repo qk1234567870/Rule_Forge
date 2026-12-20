@@ -1,0 +1,8 @@
+ip-cidr,23.103.191.0/24,proxy
+ip-cidr,23.103.199.0/24,proxy
+ip-cidr,23.103.204.0/22,proxy
+ip-cidr,23.103.208.0/22,proxy
+ip6-cidr,2001:489a:2202::/49,proxy
+ip6-cidr,2001:489a:2207::/61,proxy
+ip6-cidr,2001:489a:2400:10::/60,proxy
+ip6-cidr,2001:489a:2400:20::/60,proxy

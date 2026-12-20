@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sts.mx-central-1.amazonaws.com",
+        "sts.mx-central-1.api.aws"
+      ]
+    }
+  ]
+}

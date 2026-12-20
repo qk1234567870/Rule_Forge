@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "apigeeregistry.googleapis.com",
+        "apigeeregistry.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

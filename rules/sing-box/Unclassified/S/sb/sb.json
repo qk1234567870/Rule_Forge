@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ip.gs",
+        "ip.sb",
+        "loli.net",
+        "sb.sb",
+        "sm.ms",
+        "u.nu",
+        "www.sb"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "lightsail.ap-east-1.amazonaws.com",
+        "lightsail.ap-northeast-1.amazonaws.com",
+        "lightsail.ap-northeast-2.amazonaws.com",
+        "lightsail.ap-south-1.amazonaws.com",
+        "lightsail.ap-southeast-1.amazonaws.com",
+        "lightsail.ap-southeast-2.amazonaws.com",
+        "lightsail.ap-southeast-3.amazonaws.com",
+        "lightsail.ap-southeast-5.amazonaws.com",
+        "lightsail.ca-central-1.amazonaws.com",
+        "lightsail.eu-central-1.amazonaws.com",
+        "lightsail.eu-north-1.amazonaws.com",
+        "lightsail.eu-south-2.amazonaws.com",
+        "lightsail.eu-west-1.amazonaws.com",
+        "lightsail.eu-west-2.amazonaws.com",
+        "lightsail.eu-west-3.amazonaws.com",
+        "lightsail.sa-east-1.amazonaws.com",
+        "lightsail.us-east-1.amazonaws.com",
+        "lightsail.us-east-2.amazonaws.com",
+        "lightsail.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

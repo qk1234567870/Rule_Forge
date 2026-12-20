@@ -1,0 +1,4 @@
+host,sts-fips.us-west-1.amazonaws.com,proxy
+host,sts-fips.us-west-1.api.aws,proxy
+host,sts.us-west-1.amazonaws.com,proxy
+host,sts.us-west-1.api.aws,proxy

@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "assuredworkloads.asia-east2.rep.googleapis.com",
+        "assuredworkloads.asia-northeast2.rep.googleapis.com",
+        "assuredworkloads.asia-south1.rep.googleapis.com",
+        "assuredworkloads.ca.rep.googleapis.com",
+        "assuredworkloads.eu.rep.googleapis.com",
+        "assuredworkloads.europe-southwest1.rep.googleapis.com",
+        "assuredworkloads.googleapis.com",
+        "assuredworkloads.mtls.googleapis.com",
+        "assuredworkloads.us-east4.rep.googleapis.com",
+        "assuredworkloads.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

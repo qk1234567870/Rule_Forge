@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "blr1.digitaloceanspaces.com"
+      ]
+    }
+  ]
+}

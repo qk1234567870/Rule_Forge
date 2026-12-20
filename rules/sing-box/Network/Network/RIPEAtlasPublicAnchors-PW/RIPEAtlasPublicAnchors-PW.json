@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "pw-ror-as17893.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

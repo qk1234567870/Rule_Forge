@@ -1,0 +1,4 @@
+IP-CIDR,20.140.48.72/29,no-resolve
+IP-CIDR,20.141.10.224/27,no-resolve
+IP-CIDR,52.127.2.176/29,no-resolve
+IP-CIDR6,2001:489a:3604::40/122,no-resolve

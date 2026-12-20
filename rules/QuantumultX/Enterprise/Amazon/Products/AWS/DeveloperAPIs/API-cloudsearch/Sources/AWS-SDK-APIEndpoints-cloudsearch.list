@@ -1,0 +1,10 @@
+host,cloudsearch.ap-northeast-1.amazonaws.com,proxy
+host,cloudsearch.ap-northeast-2.amazonaws.com,proxy
+host,cloudsearch.ap-southeast-1.amazonaws.com,proxy
+host,cloudsearch.ap-southeast-2.amazonaws.com,proxy
+host,cloudsearch.eu-central-1.amazonaws.com,proxy
+host,cloudsearch.eu-west-1.amazonaws.com,proxy
+host,cloudsearch.sa-east-1.amazonaws.com,proxy
+host,cloudsearch.us-east-1.amazonaws.com,proxy
+host,cloudsearch.us-west-1.amazonaws.com,proxy
+host,cloudsearch.us-west-2.amazonaws.com,proxy

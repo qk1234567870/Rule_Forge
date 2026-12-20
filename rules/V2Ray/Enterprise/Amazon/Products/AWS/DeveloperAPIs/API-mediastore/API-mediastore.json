@@ -1,0 +1,11 @@
+[
+  "full:mediastore.ap-northeast-1.amazonaws.com",
+  "full:mediastore.ap-northeast-2.amazonaws.com",
+  "full:mediastore.ap-southeast-2.amazonaws.com",
+  "full:mediastore.eu-central-1.amazonaws.com",
+  "full:mediastore.eu-north-1.amazonaws.com",
+  "full:mediastore.eu-west-1.amazonaws.com",
+  "full:mediastore.eu-west-2.amazonaws.com",
+  "full:mediastore.us-east-1.amazonaws.com",
+  "full:mediastore.us-west-2.amazonaws.com"
+]

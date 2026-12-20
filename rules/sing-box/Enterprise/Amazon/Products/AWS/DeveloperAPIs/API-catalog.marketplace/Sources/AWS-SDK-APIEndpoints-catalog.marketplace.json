@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "catalog.marketplace.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

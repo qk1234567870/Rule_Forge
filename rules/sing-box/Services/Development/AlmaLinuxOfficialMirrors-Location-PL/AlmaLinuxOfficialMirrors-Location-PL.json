@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "alma.idhosting.pl",
+        "ftp.psnc.pl"
+      ]
+    }
+  ]
+}

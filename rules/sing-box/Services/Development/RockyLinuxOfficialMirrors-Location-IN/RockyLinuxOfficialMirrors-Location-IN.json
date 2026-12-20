@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "in.mirrors.cicku.me",
+        "rocky-linux-asia-south1.production.gcp.mirrors.ctrliq.cloud",
+        "rocky-linux-asia-south2.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

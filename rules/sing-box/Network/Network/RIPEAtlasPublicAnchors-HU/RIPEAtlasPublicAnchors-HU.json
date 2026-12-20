@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "hu-bud-as12303.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

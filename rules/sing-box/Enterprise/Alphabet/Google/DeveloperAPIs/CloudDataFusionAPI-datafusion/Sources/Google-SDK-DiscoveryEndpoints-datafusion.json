@@ -1,0 +1,49 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "datafusion.africa-south1.rep.googleapis.com",
+        "datafusion.asia-east1.rep.googleapis.com",
+        "datafusion.asia-east2.rep.googleapis.com",
+        "datafusion.asia-northeast1.rep.googleapis.com",
+        "datafusion.asia-northeast2.rep.googleapis.com",
+        "datafusion.asia-northeast3.rep.googleapis.com",
+        "datafusion.asia-south1.rep.googleapis.com",
+        "datafusion.asia-south2.rep.googleapis.com",
+        "datafusion.asia-southeast1.rep.googleapis.com",
+        "datafusion.asia-southeast2.rep.googleapis.com",
+        "datafusion.australia-southeast1.rep.googleapis.com",
+        "datafusion.australia-southeast2.rep.googleapis.com",
+        "datafusion.europe-north1.rep.googleapis.com",
+        "datafusion.europe-north2.rep.googleapis.com",
+        "datafusion.europe-southwest1.rep.googleapis.com",
+        "datafusion.europe-west1.rep.googleapis.com",
+        "datafusion.europe-west12.rep.googleapis.com",
+        "datafusion.europe-west2.rep.googleapis.com",
+        "datafusion.europe-west3.rep.googleapis.com",
+        "datafusion.europe-west4.rep.googleapis.com",
+        "datafusion.europe-west6.rep.googleapis.com",
+        "datafusion.europe-west8.rep.googleapis.com",
+        "datafusion.europe-west9.rep.googleapis.com",
+        "datafusion.googleapis.com",
+        "datafusion.me-central1.rep.googleapis.com",
+        "datafusion.me-central2.rep.googleapis.com",
+        "datafusion.me-west1.rep.googleapis.com",
+        "datafusion.mtls.googleapis.com",
+        "datafusion.northamerica-northeast1.rep.googleapis.com",
+        "datafusion.northamerica-south1.rep.googleapis.com",
+        "datafusion.southamerica-east1.rep.googleapis.com",
+        "datafusion.southamerica-west1.rep.googleapis.com",
+        "datafusion.us-central1.rep.googleapis.com",
+        "datafusion.us-east1.rep.googleapis.com",
+        "datafusion.us-east4.rep.googleapis.com",
+        "datafusion.us-east5.rep.googleapis.com",
+        "datafusion.us-east7.rep.googleapis.com",
+        "datafusion.us-south1.rep.googleapis.com",
+        "datafusion.us-west1.rep.googleapis.com",
+        "datafusion.us-west2.rep.googleapis.com"
+      ]
+    }
+  ]
+}

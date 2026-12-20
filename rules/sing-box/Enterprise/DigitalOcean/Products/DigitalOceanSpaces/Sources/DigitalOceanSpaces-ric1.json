@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ric1.digitaloceanspaces.com"
+      ]
+    }
+  ]
+}

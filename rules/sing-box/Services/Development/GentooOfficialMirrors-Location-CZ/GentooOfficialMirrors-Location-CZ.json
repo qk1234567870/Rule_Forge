@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gentoo.nic.cz",
+        "gluttony.sin.cvut.cz",
+        "mirror.dkm.cz",
+        "mirror.it4i.cz",
+        "mirror.vpsfree.cz"
+      ]
+    }
+  ]
+}

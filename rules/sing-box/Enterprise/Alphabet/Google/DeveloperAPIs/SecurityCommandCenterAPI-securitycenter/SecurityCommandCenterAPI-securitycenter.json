@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "securitycenter.eu.rep.googleapis.com",
+        "securitycenter.googleapis.com",
+        "securitycenter.me-central2.rep.googleapis.com",
+        "securitycenter.mtls.googleapis.com",
+        "securitycenter.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

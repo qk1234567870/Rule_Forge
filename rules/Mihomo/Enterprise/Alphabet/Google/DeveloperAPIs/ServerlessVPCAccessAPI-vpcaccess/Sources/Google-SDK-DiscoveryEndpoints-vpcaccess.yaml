@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,vpcaccess.googleapis.com"
+  - "DOMAIN,vpcaccess.mtls.googleapis.com"

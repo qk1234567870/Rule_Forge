@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.c3sl.ufpr.br",
+        "br.mirrors.cicku.me",
+        "mirror.ufscar.br",
+        "mirrors.ic.unicamp.br"
+      ]
+    }
+  ]
+}

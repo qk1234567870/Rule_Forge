@@ -1,0 +1,14 @@
+host,archlinux.uk.mirror.allworldit.com,proxy
+host,gb.mirrors.cicku.me,proxy
+host,lon.mirror.rackspace.com,proxy
+host,london.mirror.pkgbuild.com,proxy
+host,mirror.cov.ukservers.com,proxy
+host,mirror.marcusn.net,proxy
+host,mirror.netweaver.uk,proxy
+host,mirror.server.net,proxy
+host,mirror.st2projects.com,proxy
+host,mirrors.melbourne.co.uk,proxy
+host,mirrors.ukfast.co.uk,proxy
+host,repo.c48.uk,proxy
+host,uk.arch.niranjan.co,proxy
+host,www.mirrorservice.org,proxy

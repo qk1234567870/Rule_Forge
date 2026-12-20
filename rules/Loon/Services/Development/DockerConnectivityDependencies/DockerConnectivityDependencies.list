@@ -1,0 +1,4 @@
+DOMAIN,cdn.auth0.com
+DOMAIN,docker-pinata-support.s3.amazonaws.com
+DOMAIN,notify.bugsnag.com
+DOMAIN,sessions.bugsnag.com

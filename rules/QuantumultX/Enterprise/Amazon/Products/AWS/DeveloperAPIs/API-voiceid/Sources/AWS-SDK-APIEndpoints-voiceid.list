@@ -1,0 +1,11 @@
+host,voiceid-fips.ca-central-1.amazonaws.com,proxy
+host,voiceid-fips.us-east-1.amazonaws.com,proxy
+host,voiceid-fips.us-west-2.amazonaws.com,proxy
+host,voiceid.ap-northeast-1.amazonaws.com,proxy
+host,voiceid.ap-southeast-1.amazonaws.com,proxy
+host,voiceid.ap-southeast-2.amazonaws.com,proxy
+host,voiceid.ca-central-1.amazonaws.com,proxy
+host,voiceid.eu-central-1.amazonaws.com,proxy
+host,voiceid.eu-west-2.amazonaws.com,proxy
+host,voiceid.us-east-1.amazonaws.com,proxy
+host,voiceid.us-west-2.amazonaws.com,proxy

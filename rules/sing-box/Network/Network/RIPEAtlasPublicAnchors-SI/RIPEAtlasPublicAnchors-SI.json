@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "si-lju-as198524.anchors.atlas.ripe.net",
+        "si-lju-as2107.anchors.atlas.ripe.net",
+        "si-lju-as42207.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

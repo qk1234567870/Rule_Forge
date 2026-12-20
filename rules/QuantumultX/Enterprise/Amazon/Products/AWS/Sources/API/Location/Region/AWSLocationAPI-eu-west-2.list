@@ -1,0 +1,6 @@
+host,geofencing.geo.eu-west-2.amazonaws.com,proxy
+host,maps.geo.eu-west-2.amazonaws.com,proxy
+host,metadata.geo.eu-west-2.amazonaws.com,proxy
+host,places.geo.eu-west-2.amazonaws.com,proxy
+host,routes.geo.eu-west-2.amazonaws.com,proxy
+host,tracking.geo.eu-west-2.amazonaws.com,proxy

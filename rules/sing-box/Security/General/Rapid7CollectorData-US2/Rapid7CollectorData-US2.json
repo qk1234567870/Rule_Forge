@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "us2.data.insight.rapid7.com"
+      ]
+    }
+  ]
+}

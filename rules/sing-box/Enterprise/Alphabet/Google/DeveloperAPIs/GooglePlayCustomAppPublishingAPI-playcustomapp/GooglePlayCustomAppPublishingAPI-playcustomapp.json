@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "playcustomapp.googleapis.com",
+        "playcustomapp.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

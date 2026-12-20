@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "callisto.gb.ext.planetunix.net",
+        "gb.mirrors.cicku.me",
+        "mirror.rackspace.com",
+        "mirrors.gethosted.online",
+        "www.mirrorservice.org"
+      ]
+    }
+  ]
+}

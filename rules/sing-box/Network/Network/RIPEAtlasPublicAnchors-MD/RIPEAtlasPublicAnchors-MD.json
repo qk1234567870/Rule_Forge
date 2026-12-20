@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "md-kiv-as60602.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

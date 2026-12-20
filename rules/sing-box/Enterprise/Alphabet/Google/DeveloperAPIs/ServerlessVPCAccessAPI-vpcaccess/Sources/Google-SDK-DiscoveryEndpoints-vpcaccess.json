@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "vpcaccess.googleapis.com",
+        "vpcaccess.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

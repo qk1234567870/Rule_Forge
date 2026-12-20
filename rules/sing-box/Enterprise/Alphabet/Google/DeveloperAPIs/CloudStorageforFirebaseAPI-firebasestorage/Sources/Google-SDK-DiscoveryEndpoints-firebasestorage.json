@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "firebasestorage.googleapis.com",
+        "firebasestorage.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

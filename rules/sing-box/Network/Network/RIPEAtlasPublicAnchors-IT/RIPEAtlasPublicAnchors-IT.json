@@ -1,0 +1,38 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "it-are-as31034.anchors.atlas.ripe.net",
+        "it-bzo-as49088.anchors.atlas.ripe.net",
+        "it-fic-as207013.anchors.atlas.ripe.net",
+        "it-men-as50178.anchors.atlas.ripe.net",
+        "it-mil-as16004.anchors.atlas.ripe.net",
+        "it-mil-as199524.anchors.atlas.ripe.net",
+        "it-mil-as20836.anchors.atlas.ripe.net",
+        "it-mil-as42473.anchors.atlas.ripe.net",
+        "it-mil-as51333.anchors.atlas.ripe.net",
+        "it-mil-as5602-client.anchors.atlas.ripe.net",
+        "it-mil-as8816.anchors.atlas.ripe.net",
+        "it-omo-as6517.anchors.atlas.ripe.net",
+        "it-pcz-as201333.anchors.atlas.ripe.net",
+        "it-pd4-as60943.anchors.atlas.ripe.net",
+        "it-pda-as215760.anchors.atlas.ripe.net",
+        "it-pda-as60943.anchors.atlas.ripe.net",
+        "it-pmo-as41327.anchors.atlas.ripe.net",
+        "it-psr-as21034.anchors.atlas.ripe.net",
+        "it-pvl-as208437.anchors.atlas.ripe.net",
+        "it-rni-as34428.anchors.atlas.ripe.net",
+        "it-rom-as24796.anchors.atlas.ripe.net",
+        "it-rom-as35574.anchors.atlas.ripe.net",
+        "it-rzo-as35574.anchors.atlas.ripe.net",
+        "it-sa5-as39120.anchors.atlas.ripe.net",
+        "it-sdb-as59715.anchors.atlas.ripe.net",
+        "it-the-as59829.anchors.atlas.ripe.net",
+        "it-trn-as12779.anchors.atlas.ripe.net",
+        "it-trn-as41364.anchors.atlas.ripe.net",
+        "it-trs-as204471.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

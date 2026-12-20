@@ -1,0 +1,3 @@
+host,accounts.google.com,proxy
+host,oauth2.googleapis.com,proxy
+host,openidconnect.googleapis.com,proxy

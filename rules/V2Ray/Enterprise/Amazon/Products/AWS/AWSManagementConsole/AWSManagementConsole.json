@@ -1,0 +1,20 @@
+[
+  "full:af-south-1.console.aws.amazon.com",
+  "full:ap-east-1.console.aws.amazon.com",
+  "full:ap-east-2.console.aws.amazon.com",
+  "full:ap-northeast-2.console.aws.amazon.com",
+  "full:ap-northeast-3.console.aws.amazon.com",
+  "full:ap-south-1.console.aws.amazon.com",
+  "full:ap-south-2.console.aws.amazon.com",
+  "full:ap-southeast-1.console.aws.amazon.com",
+  "full:ap-southeast-2.console.aws.amazon.com",
+  "full:ap-southeast-3.console.aws.amazon.com",
+  "full:ap-southeast-4.console.aws.amazon.com",
+  "full:ap-southeast-5.console.aws.amazon.com",
+  "full:ap-southeast-6.console.aws.amazon.com",
+  "full:ap-southeast-7.console.aws.amazon.com",
+  "full:us-east-1.console.aws.amazon.com",
+  "full:us-east-2.console.aws.amazon.com",
+  "full:us-west-1.console.aws.amazon.com",
+  "full:us-west-2.console.aws.amazon.com"
+]

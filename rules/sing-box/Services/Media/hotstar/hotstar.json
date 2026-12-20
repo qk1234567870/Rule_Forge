@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "hses.akamaized.net",
+        "hses1.akamaized.net",
+        "hses2.akamaized.net",
+        "hses3.akamaized.net",
+        "hses4.akamaized.net",
+        "hses5.akamaized.net",
+        "hses6.akamaized.net",
+        "hses7.akamaized.net"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "hotstar-cdn.net",
+        "hotstar-labs.com",
+        "hotstar.com",
+        "hotstarext.com",
+        "hsprepack.akamaized.net"
+      ]
+    }
+  ]
+}

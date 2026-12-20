@@ -1,0 +1,6 @@
+host,ecs.ap-southeast-1.volcengineapi.com,proxy
+host,ecs.ap-southeast-3.volcengineapi.com,proxy
+host,ecs.cn-beijing.volcengineapi.com,proxy
+host,ecs.cn-guangzhou.volcengineapi.com,proxy
+host,ecs.cn-hongkong.volcengineapi.com,proxy
+host,ecs.cn-shanghai.volcengineapi.com,proxy

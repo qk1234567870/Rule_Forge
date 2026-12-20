@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "codm.garena.com",
+        "deltaforce.garena.com",
+        "ff.garena.com",
+        "freecity.garena.com",
+        "haikyu-flyhigh.garena.com",
+        "main.aov.garena.co.id",
+        "official.garena.com",
+        "speed.garena.com",
+        "ud.garena.com",
+        "www.garena.sg"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,api.deepseek.com"
+  - "DOMAIN-SUFFIX,deepseek.com"
+  - "DOMAIN-SUFFIX,deepseeksvc.com"

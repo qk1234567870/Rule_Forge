@@ -1,0 +1,5 @@
+host,api.pricing.ap-south-1.amazonaws.com,proxy
+host,api.pricing.cn-northwest-1.amazonaws.com.cn,proxy
+host,api.pricing.eu-central-1.amazonaws.com,proxy
+host,api.pricing.eusc-de-east-1.amazonaws.eu,proxy
+host,api.pricing.us-east-1.amazonaws.com,proxy

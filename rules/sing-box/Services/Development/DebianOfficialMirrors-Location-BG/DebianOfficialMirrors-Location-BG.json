@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.a1.bg",
+        "debian.ipacct.com",
+        "debian.ludost.net",
+        "debian.mnet.bg",
+        "debian.telecoms.bg",
+        "ftp.bg.debian.org",
+        "ftp.uni-sofia.bg",
+        "mirror.telepoint.bg",
+        "mirrors.netix.net"
+      ]
+    }
+  ]
+}

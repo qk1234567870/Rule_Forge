@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "helm.ngc.nvidia.com",
+        "layers.nvcr.io",
+        "nvcr.io"
+      ]
+    }
+  ]
+}

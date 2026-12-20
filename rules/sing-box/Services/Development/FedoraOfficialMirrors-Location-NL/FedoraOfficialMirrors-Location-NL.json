@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "eu.edge.kernel.org",
+        "fedora.mirror.wearetriple.com",
+        "mirror.i3d.net",
+        "mirror.netone.nl",
+        "mirrors.hostiserver.com",
+        "nl.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

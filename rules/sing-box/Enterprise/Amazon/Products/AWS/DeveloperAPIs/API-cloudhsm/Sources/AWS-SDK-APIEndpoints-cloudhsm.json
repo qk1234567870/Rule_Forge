@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudhsm.us-east-1.amazonaws.com",
+        "cloudhsm.us-gov-west-1.amazonaws.com"
+      ]
+    }
+  ]
+}

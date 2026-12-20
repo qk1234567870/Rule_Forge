@@ -1,0 +1,5 @@
+host,home.lazada.sg,proxy
+host,member.lazada.sg,proxy
+host,pages.lazada.sg,proxy
+host,sellercenter.lazada.sg,proxy
+host,www.lazada.sg,proxy

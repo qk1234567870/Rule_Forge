@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,registry.npmjs.org"
+  - "DOMAIN-SUFFIX,npm.community"
+  - "DOMAIN-SUFFIX,npmjs.com"
+  - "DOMAIN-SUFFIX,npmjs.org"

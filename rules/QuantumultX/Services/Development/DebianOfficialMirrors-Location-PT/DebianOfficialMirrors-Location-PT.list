@@ -1,0 +1,4 @@
+host,debian.uevora.pt,proxy
+host,ftp.eq.uc.pt,proxy
+host,ftp.pt.debian.org,proxy
+host,mirrors.up.pt,proxy

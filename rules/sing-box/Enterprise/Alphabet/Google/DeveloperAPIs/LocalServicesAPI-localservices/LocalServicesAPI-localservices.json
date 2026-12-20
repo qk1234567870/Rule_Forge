@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "localservices.googleapis.com",
+        "localservices.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

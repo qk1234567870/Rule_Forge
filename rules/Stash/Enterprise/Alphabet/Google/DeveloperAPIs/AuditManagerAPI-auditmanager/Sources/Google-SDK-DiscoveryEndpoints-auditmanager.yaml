@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,auditmanager.asia-south1.rep.googleapis.com"
+  - "DOMAIN,auditmanager.europe-west1.rep.googleapis.com"
+  - "DOMAIN,auditmanager.googleapis.com"
+  - "DOMAIN,auditmanager.me-central2.rep.googleapis.com"
+  - "DOMAIN,auditmanager.mtls.googleapis.com"
+  - "DOMAIN,auditmanager.us-central1.rep.googleapis.com"

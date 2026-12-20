@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "pollen.googleapis.com",
+        "pollen.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

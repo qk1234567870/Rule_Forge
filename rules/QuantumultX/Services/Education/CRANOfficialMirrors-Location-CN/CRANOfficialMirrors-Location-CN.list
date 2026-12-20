@@ -1,0 +1,14 @@
+host,mirror-hk.koddos.net,proxy
+host,mirror.lzu.edu.cn,proxy
+host,mirrors.bfsu.edu.cn,proxy
+host,mirrors.hust.edu.cn,proxy
+host,mirrors.nju.edu.cn,proxy
+host,mirrors.nwafu.edu.cn,proxy
+host,mirrors.pku.edu.cn,proxy
+host,mirrors.qlu.edu.cn,proxy
+host,mirrors.sjtug.sjtu.edu.cn,proxy
+host,mirrors.sustech.edu.cn,proxy
+host,mirrors.tuna.tsinghua.edu.cn,proxy
+host,mirrors.ustc.edu.cn,proxy
+host,mirrors.xjtu.edu.cn,proxy
+host,mirrors.zju.edu.cn,proxy

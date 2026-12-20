@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "analyticsreporting.googleapis.com",
+        "analyticsreporting.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

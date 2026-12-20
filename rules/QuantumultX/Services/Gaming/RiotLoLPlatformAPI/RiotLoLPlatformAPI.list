@@ -1,0 +1,16 @@
+host,br1.api.riotgames.com,proxy
+host,eun1.api.riotgames.com,proxy
+host,euw1.api.riotgames.com,proxy
+host,jp1.api.riotgames.com,proxy
+host,kr.api.riotgames.com,proxy
+host,la1.api.riotgames.com,proxy
+host,la2.api.riotgames.com,proxy
+host,na1.api.riotgames.com,proxy
+host,oc1.api.riotgames.com,proxy
+host,ph2.api.riotgames.com,proxy
+host,ru.api.riotgames.com,proxy
+host,sg2.api.riotgames.com,proxy
+host,th2.api.riotgames.com,proxy
+host,tr1.api.riotgames.com,proxy
+host,tw2.api.riotgames.com,proxy
+host,vn2.api.riotgames.com,proxy

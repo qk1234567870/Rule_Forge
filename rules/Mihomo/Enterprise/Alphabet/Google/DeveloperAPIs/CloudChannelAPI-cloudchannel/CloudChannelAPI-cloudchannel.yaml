@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cloudchannel.googleapis.com"
+  - "DOMAIN,cloudchannel.mtls.googleapis.com"

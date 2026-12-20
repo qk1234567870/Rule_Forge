@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.carnet.hr",
+        "debian.iskon.hr",
+        "ftp.hr.debian.org"
+      ]
+    }
+  ]
+}

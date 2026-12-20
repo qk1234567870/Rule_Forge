@@ -1,0 +1,8 @@
+host,appldnld.apple.com.edgesuite.net,proxy
+host,apple-relay.cloudflare.com,proxy
+host,apple-relay.fastly-edge.com,proxy
+host,cp4.cloudflare.com,proxy
+host,crl3.digicert.com,proxy
+host,crl4.digicert.com,proxy
+host,ocsp.digicert.cn,proxy
+host,ocsp.digicert.com,proxy

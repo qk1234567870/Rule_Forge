@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "androidmanagement.googleapis.com",
+        "androidmanagement.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

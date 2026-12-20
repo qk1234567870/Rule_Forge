@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mturk-requester-sandbox.us-east-1.amazonaws.com",
+        "mturk-requester.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

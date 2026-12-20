@@ -1,0 +1,13 @@
+host,config.googleapis.com,proxy
+host,config.mtls.googleapis.com,proxy
+host,config.us-central1.rep.googleapis.com,proxy
+host,config.us-east1.rep.googleapis.com,proxy
+host,config.us-east4.rep.googleapis.com,proxy
+host,config.us-east5.rep.googleapis.com,proxy
+host,config.us-east7.rep.googleapis.com,proxy
+host,config.us-south1.rep.googleapis.com,proxy
+host,config.us-west1.rep.googleapis.com,proxy
+host,config.us-west2.rep.googleapis.com,proxy
+host,config.us-west3.rep.googleapis.com,proxy
+host,config.us-west4.rep.googleapis.com,proxy
+host,config.us.rep.googleapis.com,proxy

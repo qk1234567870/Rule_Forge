@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.jaist.ac.jp",
+        "ftp.yz.yamagata-u.ac.jp",
+        "jp.mirrors.cicku.me",
+        "mirror.aria-on-the-planet.es",
+        "mirror.hashy0917.net",
+        "mirror.rain.ne.jp",
+        "mirrors.cat.net",
+        "www.miraa.jp"
+      ]
+    }
+  ]
+}

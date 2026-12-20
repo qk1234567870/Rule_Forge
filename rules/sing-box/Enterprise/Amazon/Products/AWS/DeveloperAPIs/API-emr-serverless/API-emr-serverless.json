@@ -1,0 +1,53 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "emr-serverless-fips.ca-central-1.amazonaws.com",
+        "emr-serverless-fips.us-east-1.amazonaws.com",
+        "emr-serverless-fips.us-east-2.amazonaws.com",
+        "emr-serverless-fips.us-west-1.amazonaws.com",
+        "emr-serverless-fips.us-west-2.amazonaws.com",
+        "emr-serverless.af-south-1.amazonaws.com",
+        "emr-serverless.ap-east-1.amazonaws.com",
+        "emr-serverless.ap-east-2.amazonaws.com",
+        "emr-serverless.ap-northeast-1.amazonaws.com",
+        "emr-serverless.ap-northeast-2.amazonaws.com",
+        "emr-serverless.ap-northeast-3.amazonaws.com",
+        "emr-serverless.ap-south-1.amazonaws.com",
+        "emr-serverless.ap-south-2.amazonaws.com",
+        "emr-serverless.ap-southeast-1.amazonaws.com",
+        "emr-serverless.ap-southeast-2.amazonaws.com",
+        "emr-serverless.ap-southeast-3.amazonaws.com",
+        "emr-serverless.ap-southeast-4.amazonaws.com",
+        "emr-serverless.ap-southeast-5.amazonaws.com",
+        "emr-serverless.ap-southeast-6.amazonaws.com",
+        "emr-serverless.ap-southeast-7.amazonaws.com",
+        "emr-serverless.ca-central-1.amazonaws.com",
+        "emr-serverless.ca-west-1.amazonaws.com",
+        "emr-serverless.cn-north-1.amazonaws.com.cn",
+        "emr-serverless.cn-northwest-1.amazonaws.com.cn",
+        "emr-serverless.eu-central-1.amazonaws.com",
+        "emr-serverless.eu-central-2.amazonaws.com",
+        "emr-serverless.eu-north-1.amazonaws.com",
+        "emr-serverless.eu-south-1.amazonaws.com",
+        "emr-serverless.eu-south-2.amazonaws.com",
+        "emr-serverless.eu-west-1.amazonaws.com",
+        "emr-serverless.eu-west-2.amazonaws.com",
+        "emr-serverless.eu-west-3.amazonaws.com",
+        "emr-serverless.eusc-de-east-1.amazonaws.eu",
+        "emr-serverless.il-central-1.amazonaws.com",
+        "emr-serverless.me-central-1.amazonaws.com",
+        "emr-serverless.me-south-1.amazonaws.com",
+        "emr-serverless.mx-central-1.amazonaws.com",
+        "emr-serverless.sa-east-1.amazonaws.com",
+        "emr-serverless.us-east-1.amazonaws.com",
+        "emr-serverless.us-east-2.amazonaws.com",
+        "emr-serverless.us-gov-east-1.amazonaws.com",
+        "emr-serverless.us-gov-west-1.amazonaws.com",
+        "emr-serverless.us-west-1.amazonaws.com",
+        "emr-serverless.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

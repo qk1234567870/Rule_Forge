@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,lookoutequipment.ap-northeast-2.amazonaws.com"
+  - "DOMAIN,lookoutequipment.eu-west-1.amazonaws.com"
+  - "DOMAIN,lookoutequipment.us-east-1.amazonaws.com"

@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "iq-abl-as21277.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

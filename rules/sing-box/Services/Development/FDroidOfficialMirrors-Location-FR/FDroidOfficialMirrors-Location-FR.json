@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "fdroid.tetaneutral.net",
+        "mirror.cyberbits.eu"
+      ]
+    }
+  ]
+}

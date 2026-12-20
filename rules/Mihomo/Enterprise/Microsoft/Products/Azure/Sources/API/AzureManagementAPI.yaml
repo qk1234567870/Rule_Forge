@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,management.azure.com"
+  - "DOMAIN,management.chinacloudapi.cn"
+  - "DOMAIN,management.core.chinacloudapi.cn"
+  - "DOMAIN,management.core.usgovcloudapi.net"
+  - "DOMAIN,management.core.windows.net"
+  - "DOMAIN,management.usgovcloudapi.net"

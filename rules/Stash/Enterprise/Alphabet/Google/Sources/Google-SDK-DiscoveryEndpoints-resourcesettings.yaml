@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,resourcesettings.googleapis.com"
+  - "DOMAIN,resourcesettings.mtls.googleapis.com"

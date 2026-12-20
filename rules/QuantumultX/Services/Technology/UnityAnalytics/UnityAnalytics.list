@@ -1,0 +1,4 @@
+host,analytics.cloud.unity3d.com,proxy
+host,cdp.cloud.unity3d.com,proxy
+host,config.uca.cloud.unity3d.com,proxy
+host,prd-lender.cdp.internal.unity3d.com,proxy

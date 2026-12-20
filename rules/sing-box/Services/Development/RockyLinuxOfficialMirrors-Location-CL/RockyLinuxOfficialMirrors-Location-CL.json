@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.hnd.cl",
+        "rocky-linux-southamerica-west1.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

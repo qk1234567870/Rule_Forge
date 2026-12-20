@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "lv-rix-as202935.anchors.atlas.ripe.net",
+        "lv-rix-as24921.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.kaist.ac.kr",
+        "ftp.kr.debian.org",
+        "ftp.lanet.kr",
+        "mirror.siwoo.org",
+        "mirror.yuki.net.uk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN,managedblockchain.ap-northeast-1.amazonaws.com"
+  - "DOMAIN,managedblockchain.ap-northeast-2.amazonaws.com"
+  - "DOMAIN,managedblockchain.ap-southeast-1.amazonaws.com"
+  - "DOMAIN,managedblockchain.eu-west-1.amazonaws.com"
+  - "DOMAIN,managedblockchain.eu-west-2.amazonaws.com"
+  - "DOMAIN,managedblockchain.us-east-1.amazonaws.com"
+  - "DOMAIN,managedblockchain.us-gov-west-1.amazonaws.com"

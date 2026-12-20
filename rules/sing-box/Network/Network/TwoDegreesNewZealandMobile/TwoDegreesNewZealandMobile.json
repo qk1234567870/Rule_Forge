@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "topup.2degrees.nz",
+        "www.2degrees.nz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+host,sts-fips.ca-central-1.amazonaws.com,proxy
+host,sts-fips.ca-central-1.api.aws,proxy
+host,sts-fips.ca-west-1.amazonaws.com,proxy
+host,sts-fips.ca-west-1.api.aws,proxy
+host,sts-fips.us-east-1.amazonaws.com,proxy
+host,sts-fips.us-east-1.api.aws,proxy
+host,sts-fips.us-east-2.amazonaws.com,proxy
+host,sts-fips.us-east-2.api.aws,proxy
+host,sts-fips.us-west-1.amazonaws.com,proxy
+host,sts-fips.us-west-1.api.aws,proxy
+host,sts-fips.us-west-2.amazonaws.com,proxy
+host,sts-fips.us-west-2.api.aws,proxy

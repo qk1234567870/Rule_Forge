@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "auditmanager.asia-south1.rep.googleapis.com",
+        "auditmanager.europe-west1.rep.googleapis.com",
+        "auditmanager.googleapis.com",
+        "auditmanager.me-central2.rep.googleapis.com",
+        "auditmanager.mtls.googleapis.com",
+        "auditmanager.us-central1.rep.googleapis.com"
+      ]
+    }
+  ]
+}

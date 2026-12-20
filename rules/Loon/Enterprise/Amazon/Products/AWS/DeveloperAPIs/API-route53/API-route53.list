@@ -1,0 +1,4 @@
+DOMAIN,route53-fips.amazonaws.com
+DOMAIN,route53.amazonaws.com
+DOMAIN,route53.amazonaws.com.cn
+DOMAIN,route53.us-gov.amazonaws.com

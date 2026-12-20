@@ -1,0 +1,51 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "codebuild-fips.us-east-1.amazonaws.com",
+        "codebuild-fips.us-east-2.amazonaws.com",
+        "codebuild-fips.us-gov-east-1.amazonaws.com",
+        "codebuild-fips.us-gov-west-1.amazonaws.com",
+        "codebuild-fips.us-west-1.amazonaws.com",
+        "codebuild-fips.us-west-2.amazonaws.com",
+        "codebuild.af-south-1.amazonaws.com",
+        "codebuild.ap-east-1.amazonaws.com",
+        "codebuild.ap-northeast-1.amazonaws.com",
+        "codebuild.ap-northeast-2.amazonaws.com",
+        "codebuild.ap-northeast-3.amazonaws.com",
+        "codebuild.ap-south-1.amazonaws.com",
+        "codebuild.ap-south-2.amazonaws.com",
+        "codebuild.ap-southeast-1.amazonaws.com",
+        "codebuild.ap-southeast-2.amazonaws.com",
+        "codebuild.ap-southeast-3.amazonaws.com",
+        "codebuild.ap-southeast-4.amazonaws.com",
+        "codebuild.ap-southeast-5.amazonaws.com",
+        "codebuild.ap-southeast-6.amazonaws.com",
+        "codebuild.ap-southeast-7.amazonaws.com",
+        "codebuild.ca-central-1.amazonaws.com",
+        "codebuild.cn-north-1.amazonaws.com.cn",
+        "codebuild.cn-northwest-1.amazonaws.com.cn",
+        "codebuild.eu-central-1.amazonaws.com",
+        "codebuild.eu-central-2.amazonaws.com",
+        "codebuild.eu-north-1.amazonaws.com",
+        "codebuild.eu-south-1.amazonaws.com",
+        "codebuild.eu-south-2.amazonaws.com",
+        "codebuild.eu-west-1.amazonaws.com",
+        "codebuild.eu-west-2.amazonaws.com",
+        "codebuild.eu-west-3.amazonaws.com",
+        "codebuild.eusc-de-east-1.amazonaws.eu",
+        "codebuild.il-central-1.amazonaws.com",
+        "codebuild.me-central-1.amazonaws.com",
+        "codebuild.me-south-1.amazonaws.com",
+        "codebuild.sa-east-1.amazonaws.com",
+        "codebuild.us-east-1.amazonaws.com",
+        "codebuild.us-east-2.amazonaws.com",
+        "codebuild.us-gov-east-1.amazonaws.com",
+        "codebuild.us-gov-west-1.amazonaws.com",
+        "codebuild.us-west-1.amazonaws.com",
+        "codebuild.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

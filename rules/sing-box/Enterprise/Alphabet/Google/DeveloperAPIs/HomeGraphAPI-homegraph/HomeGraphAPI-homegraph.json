@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "homegraph.googleapis.com",
+        "homegraph.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

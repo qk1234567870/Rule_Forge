@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.gay",
+        "mirror.cachy-arch.ru",
+        "mirror.kamtv.ru",
+        "mirror.kpfu.ru",
+        "mirror.nw-sys.ru",
+        "mirror.truenetwork.ru",
+        "mirror.yandex.ru",
+        "repository.su",
+        "ru.mirrors.cicku.me",
+        "vlst.su",
+        "wan.metrosg.ru",
+        "web.sketserv.ru"
+      ]
+    }
+  ]
+}

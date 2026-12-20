@@ -1,0 +1,14 @@
+host,clouddeploy.asia-south1.rep.googleapis.com,proxy
+host,clouddeploy.asia-south2.rep.googleapis.com,proxy
+host,clouddeploy.googleapis.com,proxy
+host,clouddeploy.mtls.googleapis.com,proxy
+host,clouddeploy.us-central1.rep.googleapis.com,proxy
+host,clouddeploy.us-east1.rep.googleapis.com,proxy
+host,clouddeploy.us-east4.rep.googleapis.com,proxy
+host,clouddeploy.us-east5.rep.googleapis.com,proxy
+host,clouddeploy.us-east7.rep.googleapis.com,proxy
+host,clouddeploy.us-south1.rep.googleapis.com,proxy
+host,clouddeploy.us-west1.rep.googleapis.com,proxy
+host,clouddeploy.us-west2.rep.googleapis.com,proxy
+host,clouddeploy.us-west3.rep.googleapis.com,proxy
+host,clouddeploy.us-west4.rep.googleapis.com,proxy

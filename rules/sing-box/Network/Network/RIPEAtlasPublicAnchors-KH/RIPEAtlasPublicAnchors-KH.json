@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kh-pnh-as131207.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

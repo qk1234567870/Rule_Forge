@@ -1,0 +1,5 @@
+host,iam-fips.amazonaws.com,proxy
+host,iam.amazonaws.com,proxy
+host,iam.cn-north-1.amazonaws.com.cn,proxy
+host,iam.global.api.aws,proxy
+host,iam.us-gov.amazonaws.com,proxy

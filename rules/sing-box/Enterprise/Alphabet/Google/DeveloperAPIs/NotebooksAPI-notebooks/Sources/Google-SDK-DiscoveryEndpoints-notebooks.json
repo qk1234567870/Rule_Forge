@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "notebooks.googleapis.com",
+        "notebooks.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

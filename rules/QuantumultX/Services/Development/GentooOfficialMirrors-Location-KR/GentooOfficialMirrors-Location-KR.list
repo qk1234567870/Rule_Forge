@@ -1,0 +1,5 @@
+host,ftp.kaist.ac.kr,proxy
+host,ftp.lanet.kr,proxy
+host,kr.mirrors.cicku.me,proxy
+host,mirror.keiminem.com,proxy
+host,mirror2.keiminem.com,proxy

@@ -1,0 +1,10 @@
+host,trustedadvisor-fips.us-east-1.api.aws,proxy
+host,trustedadvisor-fips.us-east-2.api.aws,proxy
+host,trustedadvisor-fips.us-west-2.api.aws,proxy
+host,trustedadvisor.ap-northeast-2.amazonaws.com,proxy
+host,trustedadvisor.ap-southeast-2.amazonaws.com,proxy
+host,trustedadvisor.eu-west-1.amazonaws.com,proxy
+host,trustedadvisor.eusc-de-east-1.amazonaws.eu,proxy
+host,trustedadvisor.us-east-1.amazonaws.com,proxy
+host,trustedadvisor.us-east-2.amazonaws.com,proxy
+host,trustedadvisor.us-west-2.amazonaws.com,proxy

@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.balt.net",
+        "debian.mirror.vu.lt",
+        "ftp.lt.debian.org",
+        "mirror.litnet.lt"
+      ]
+    }
+  ]
+}

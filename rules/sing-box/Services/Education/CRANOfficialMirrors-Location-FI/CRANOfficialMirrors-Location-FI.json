@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.030-datenrettung.de"
+      ]
+    }
+  ]
+}

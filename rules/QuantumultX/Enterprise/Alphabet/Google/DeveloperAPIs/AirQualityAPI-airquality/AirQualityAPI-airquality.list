@@ -1,0 +1,2 @@
+host,airquality.googleapis.com,proxy
+host,airquality.mtls.googleapis.com,proxy

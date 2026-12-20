@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,ftp.fr.openbsd.org"
+  - "DOMAIN,ftp.lip6.fr"
+  - "DOMAIN,mirror.ibcp.fr"

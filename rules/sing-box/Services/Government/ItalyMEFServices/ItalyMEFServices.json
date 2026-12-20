@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "portaleservizi.mef.gov.it"
+      ]
+    }
+  ]
+}

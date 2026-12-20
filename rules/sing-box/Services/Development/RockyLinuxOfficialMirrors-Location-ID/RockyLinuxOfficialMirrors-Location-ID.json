@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "rocky-linux-asia-southeast2.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

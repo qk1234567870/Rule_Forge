@@ -1,0 +1,12 @@
+IP-CIDR,51.170.128.0/20,no-resolve
+IP-CIDR,51.170.152.0/21,no-resolve
+IP-CIDR,84.8.192.0/26,no-resolve
+IP-CIDR,84.8.192.128/25,no-resolve
+IP-CIDR,84.8.193.192/26,no-resolve
+IP-CIDR,84.8.194.0/23,no-resolve
+IP-CIDR,84.8.196.0/22,no-resolve
+IP-CIDR,84.8.200.0/22,no-resolve
+IP-CIDR,84.8.208.0/23,no-resolve
+IP-CIDR,84.8.210.128/25,no-resolve
+IP-CIDR,84.8.216.0/21,no-resolve
+IP-CIDR,92.4.202.0/23,no-resolve

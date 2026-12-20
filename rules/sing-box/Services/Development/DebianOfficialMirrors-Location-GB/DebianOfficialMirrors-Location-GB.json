@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archive.debian.org",
+        "debian-iso.mirror.anlx.net",
+        "debian.mirror.uk.sargasso.net",
+        "free.hands.com",
+        "ftp.ticklers.org",
+        "ftp.uk.debian.org",
+        "mirror.cov.ukservers.com",
+        "mirror.lchost.net",
+        "mirror.mythic-beasts.com",
+        "mirror.ox.ac.uk",
+        "mirror.positive-internet.com",
+        "mirror.uk.hyehost.net",
+        "mirror.vinehost.net",
+        "mirrors.coreix.net",
+        "mirrorservice.org",
+        "uk.mirrors.clouvider.net",
+        "ukdebian.mirror.anlx.net"
+      ]
+    }
+  ]
+}

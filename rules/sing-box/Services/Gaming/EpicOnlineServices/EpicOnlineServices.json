@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "eoshelp.epicgames.com",
+        "epic-social-game-overlay-prod.ol.epicgames.com"
+      ]
+    }
+  ]
+}

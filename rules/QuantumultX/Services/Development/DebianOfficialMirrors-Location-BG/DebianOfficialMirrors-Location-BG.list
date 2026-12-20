@@ -1,0 +1,9 @@
+host,debian.a1.bg,proxy
+host,debian.ipacct.com,proxy
+host,debian.ludost.net,proxy
+host,debian.mnet.bg,proxy
+host,debian.telecoms.bg,proxy
+host,ftp.bg.debian.org,proxy
+host,ftp.uni-sofia.bg,proxy
+host,mirror.telepoint.bg,proxy
+host,mirrors.netix.net,proxy

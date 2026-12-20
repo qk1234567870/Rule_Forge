@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "merchantapi.googleapis.com",
+        "merchantapi.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

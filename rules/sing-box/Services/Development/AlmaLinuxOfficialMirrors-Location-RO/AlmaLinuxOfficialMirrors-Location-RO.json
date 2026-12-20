@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.eu.4psacloud.com",
+        "mirror.flo.c-f.ro",
+        "mirrors.chroot.ro",
+        "mirrors.hosterion.ro",
+        "mirrors.hostico.ro",
+        "mirrors.nav.ro",
+        "mirrors.nxthost.com",
+        "ro.mirror.flokinet.net"
+      ]
+    }
+  ]
+}

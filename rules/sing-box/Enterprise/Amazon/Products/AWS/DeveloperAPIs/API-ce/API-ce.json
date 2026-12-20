@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ce.cn-northwest-1.amazonaws.com.cn",
+        "ce.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

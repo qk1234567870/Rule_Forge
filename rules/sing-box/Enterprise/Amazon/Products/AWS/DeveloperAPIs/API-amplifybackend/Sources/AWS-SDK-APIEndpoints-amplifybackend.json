@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "amplifybackend.ap-northeast-1.amazonaws.com",
+        "amplifybackend.ap-northeast-2.amazonaws.com",
+        "amplifybackend.ap-northeast-3.amazonaws.com",
+        "amplifybackend.ap-south-1.amazonaws.com",
+        "amplifybackend.ap-southeast-1.amazonaws.com",
+        "amplifybackend.ap-southeast-2.amazonaws.com",
+        "amplifybackend.ca-central-1.amazonaws.com",
+        "amplifybackend.eu-central-1.amazonaws.com",
+        "amplifybackend.eu-north-1.amazonaws.com",
+        "amplifybackend.eu-south-1.amazonaws.com",
+        "amplifybackend.eu-west-1.amazonaws.com",
+        "amplifybackend.eu-west-2.amazonaws.com",
+        "amplifybackend.eu-west-3.amazonaws.com",
+        "amplifybackend.me-south-1.amazonaws.com",
+        "amplifybackend.sa-east-1.amazonaws.com",
+        "amplifybackend.us-east-1.amazonaws.com",
+        "amplifybackend.us-east-2.amazonaws.com",
+        "amplifybackend.us-west-1.amazonaws.com",
+        "amplifybackend.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "streetviewpublish.googleapis.com",
+        "streetviewpublish.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

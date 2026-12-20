@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.ip-connect.vn.ua",
+        "distrohub.kyiv.ua",
+        "mirror.hostiko.network",
+        "mirror.mirohost.net",
+        "mirror.trapmaid.org",
+        "mirrors.reitarovskyi.com.ua",
+        "repo.hyron.dev"
+      ]
+    }
+  ]
+}

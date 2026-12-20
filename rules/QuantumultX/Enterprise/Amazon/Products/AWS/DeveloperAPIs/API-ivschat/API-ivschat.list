@@ -1,0 +1,7 @@
+host,ivschat.ap-northeast-1.amazonaws.com,proxy
+host,ivschat.ap-northeast-2.amazonaws.com,proxy
+host,ivschat.ap-south-1.amazonaws.com,proxy
+host,ivschat.eu-central-1.amazonaws.com,proxy
+host,ivschat.eu-west-1.amazonaws.com,proxy
+host,ivschat.us-east-1.amazonaws.com,proxy
+host,ivschat.us-west-2.amazonaws.com,proxy

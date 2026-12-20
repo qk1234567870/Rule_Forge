@@ -1,0 +1,6 @@
+host,frontend.mercadolibre.com,proxy
+host,login-mobile.mercadolibre.com,proxy
+host,mobile.mercadolibre.com,proxy
+host,mobile.mercadolibre.com.ar,proxy
+host,www.mercadolibre.com.ar,proxy
+host,www.mercadolibre.com.co,proxy

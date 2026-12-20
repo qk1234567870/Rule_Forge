@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,ces.eu.rep.googleapis.com"
+  - "DOMAIN,ces.googleapis.com"
+  - "DOMAIN,ces.mtls.googleapis.com"
+  - "DOMAIN,ces.us.rep.googleapis.com"

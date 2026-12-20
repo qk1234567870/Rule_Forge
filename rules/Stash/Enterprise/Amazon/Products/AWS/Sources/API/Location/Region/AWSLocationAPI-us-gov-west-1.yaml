@@ -1,0 +1,13 @@
+payload:
+  - "DOMAIN,geofencing.geo-fips.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,geofencing.geo.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,maps.geo-fips.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,maps.geo.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,metadata.geo-fips.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,metadata.geo.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,places.geo-fips.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,places.geo.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,routes.geo-fips.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,routes.geo.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,tracking.geo-fips.us-gov-west-1.amazonaws.com"
+  - "DOMAIN,tracking.geo.us-gov-west-1.amazonaws.com"

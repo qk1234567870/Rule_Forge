@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "synthetics-horde.eu01.nr-data.net",
+        "synthetics-horde.jp.nr-data.net",
+        "synthetics-horde.nr-data.net"
+      ]
+    }
+  ]
+}

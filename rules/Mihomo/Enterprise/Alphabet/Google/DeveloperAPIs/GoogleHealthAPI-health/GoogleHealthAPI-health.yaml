@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,health.googleapis.com"
+  - "DOMAIN,health.mtls.googleapis.com"

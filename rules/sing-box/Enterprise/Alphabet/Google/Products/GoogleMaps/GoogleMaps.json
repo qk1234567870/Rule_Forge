@@ -1,0 +1,24 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "keyhole-pa.googleapis.com",
+        "khm.google.com",
+        "khm.googleapis.com",
+        "khm0.google.com",
+        "khm0.googleapis.com",
+        "khm1.google.com",
+        "khm1.googleapis.com",
+        "khmdb0.google.com",
+        "khmdb0.googleapis.com",
+        "khmdb1.google.com",
+        "khmdb1.googleapis.com",
+        "maps.googleapis.com",
+        "maps.gstatic.com",
+        "maps.l.google.com",
+        "mapsresources-pa.googleapis.com"
+      ]
+    }
+  ]
+}

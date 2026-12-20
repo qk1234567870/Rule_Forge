@@ -1,0 +1,16 @@
+[
+  "full:clouddeploy.asia-south1.rep.googleapis.com",
+  "full:clouddeploy.asia-south2.rep.googleapis.com",
+  "full:clouddeploy.googleapis.com",
+  "full:clouddeploy.mtls.googleapis.com",
+  "full:clouddeploy.us-central1.rep.googleapis.com",
+  "full:clouddeploy.us-east1.rep.googleapis.com",
+  "full:clouddeploy.us-east4.rep.googleapis.com",
+  "full:clouddeploy.us-east5.rep.googleapis.com",
+  "full:clouddeploy.us-east7.rep.googleapis.com",
+  "full:clouddeploy.us-south1.rep.googleapis.com",
+  "full:clouddeploy.us-west1.rep.googleapis.com",
+  "full:clouddeploy.us-west2.rep.googleapis.com",
+  "full:clouddeploy.us-west3.rep.googleapis.com",
+  "full:clouddeploy.us-west4.rep.googleapis.com"
+]

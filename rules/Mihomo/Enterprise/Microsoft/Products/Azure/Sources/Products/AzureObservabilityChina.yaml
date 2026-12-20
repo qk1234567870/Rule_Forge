@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,api.applicationinsights.azure.cn"
+  - "DOMAIN,api.loganalytics.azure.cn"
+  - "DOMAIN,dc.applicationinsights.azure.cn"

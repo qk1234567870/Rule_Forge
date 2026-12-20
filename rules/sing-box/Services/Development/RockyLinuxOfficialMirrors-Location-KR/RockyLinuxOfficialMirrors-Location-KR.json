@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.kaist.ac.kr",
+        "mirror.krfoss.org",
+        "mirror.wonchan.net",
+        "mirror5.krfoss.org",
+        "mirror6.krfoss.org",
+        "rocky-linux-asia-northeast3.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

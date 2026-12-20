@@ -1,0 +1,5 @@
+host,accounts.unity3d.com,proxy
+host,activation.unity3d.com,proxy
+host,api.unity.com,proxy
+host,id.unity.com,proxy
+host,license.unity3d.com,proxy

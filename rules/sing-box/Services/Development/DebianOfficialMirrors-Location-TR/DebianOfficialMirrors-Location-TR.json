@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.linux.org.tr",
+        "ftp.tr.debian.org",
+        "mirror.alastyr.com"
+      ]
+    }
+  ]
+}

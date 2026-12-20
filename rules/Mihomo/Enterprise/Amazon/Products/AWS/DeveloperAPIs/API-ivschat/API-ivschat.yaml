@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN,ivschat.ap-northeast-1.amazonaws.com"
+  - "DOMAIN,ivschat.ap-northeast-2.amazonaws.com"
+  - "DOMAIN,ivschat.ap-south-1.amazonaws.com"
+  - "DOMAIN,ivschat.eu-central-1.amazonaws.com"
+  - "DOMAIN,ivschat.eu-west-1.amazonaws.com"
+  - "DOMAIN,ivschat.us-east-1.amazonaws.com"
+  - "DOMAIN,ivschat.us-west-2.amazonaws.com"

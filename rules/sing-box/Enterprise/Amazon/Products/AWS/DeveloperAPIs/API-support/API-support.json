@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "support.cn-north-1.amazonaws.com.cn",
+        "support.us-east-1.amazonaws.com",
+        "support.us-gov-west-1.amazonaws.com"
+      ]
+    }
+  ]
+}

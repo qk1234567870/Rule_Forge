@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "belinda.it.ext.planetunix.net",
+        "gentoo.mirror.garr.it",
+        "gentoo.mirrors.ovh.net",
+        "it.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

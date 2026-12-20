@@ -1,0 +1,53 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "guardduty-fips.ca-west-1.amazonaws.com",
+        "guardduty-fips.us-east-1.amazonaws.com",
+        "guardduty-fips.us-east-2.amazonaws.com",
+        "guardduty-fips.us-west-1.amazonaws.com",
+        "guardduty-fips.us-west-2.amazonaws.com",
+        "guardduty.af-south-1.amazonaws.com",
+        "guardduty.ap-east-1.amazonaws.com",
+        "guardduty.ap-east-2.amazonaws.com",
+        "guardduty.ap-northeast-1.amazonaws.com",
+        "guardduty.ap-northeast-2.amazonaws.com",
+        "guardduty.ap-northeast-3.amazonaws.com",
+        "guardduty.ap-south-1.amazonaws.com",
+        "guardduty.ap-south-2.amazonaws.com",
+        "guardduty.ap-southeast-1.amazonaws.com",
+        "guardduty.ap-southeast-2.amazonaws.com",
+        "guardduty.ap-southeast-3.amazonaws.com",
+        "guardduty.ap-southeast-4.amazonaws.com",
+        "guardduty.ap-southeast-5.amazonaws.com",
+        "guardduty.ap-southeast-6.amazonaws.com",
+        "guardduty.ap-southeast-7.amazonaws.com",
+        "guardduty.ca-central-1.amazonaws.com",
+        "guardduty.ca-west-1.amazonaws.com",
+        "guardduty.cn-north-1.amazonaws.com.cn",
+        "guardduty.cn-northwest-1.amazonaws.com.cn",
+        "guardduty.eu-central-1.amazonaws.com",
+        "guardduty.eu-central-2.amazonaws.com",
+        "guardduty.eu-north-1.amazonaws.com",
+        "guardduty.eu-south-1.amazonaws.com",
+        "guardduty.eu-south-2.amazonaws.com",
+        "guardduty.eu-west-1.amazonaws.com",
+        "guardduty.eu-west-2.amazonaws.com",
+        "guardduty.eu-west-3.amazonaws.com",
+        "guardduty.eusc-de-east-1.amazonaws.eu",
+        "guardduty.il-central-1.amazonaws.com",
+        "guardduty.me-central-1.amazonaws.com",
+        "guardduty.me-south-1.amazonaws.com",
+        "guardduty.mx-central-1.amazonaws.com",
+        "guardduty.sa-east-1.amazonaws.com",
+        "guardduty.us-east-1.amazonaws.com",
+        "guardduty.us-east-2.amazonaws.com",
+        "guardduty.us-gov-east-1.amazonaws.com",
+        "guardduty.us-gov-west-1.amazonaws.com",
+        "guardduty.us-west-1.amazonaws.com",
+        "guardduty.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

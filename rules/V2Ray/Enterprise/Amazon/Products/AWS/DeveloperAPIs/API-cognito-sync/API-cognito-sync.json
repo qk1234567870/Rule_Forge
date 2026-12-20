@@ -1,0 +1,13 @@
+[
+  "full:cognito-sync.ap-northeast-1.amazonaws.com",
+  "full:cognito-sync.ap-northeast-2.amazonaws.com",
+  "full:cognito-sync.ap-south-1.amazonaws.com",
+  "full:cognito-sync.ap-southeast-1.amazonaws.com",
+  "full:cognito-sync.ap-southeast-2.amazonaws.com",
+  "full:cognito-sync.eu-central-1.amazonaws.com",
+  "full:cognito-sync.eu-west-1.amazonaws.com",
+  "full:cognito-sync.eu-west-2.amazonaws.com",
+  "full:cognito-sync.us-east-1.amazonaws.com",
+  "full:cognito-sync.us-east-2.amazonaws.com",
+  "full:cognito-sync.us-west-2.amazonaws.com"
+]

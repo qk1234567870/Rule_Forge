@@ -1,0 +1,4 @@
+host,debian.koyanet.lv,proxy
+host,ftp.linux.edu.lv,proxy
+host,mirror.cloudhosting.lv,proxy
+host,mirror.veesp.com,proxy

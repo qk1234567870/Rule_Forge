@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.nyist.edu.cn",
+        "mirrors.bfsu.edu.cn",
+        "mirrors.huaweicloud.com",
+        "mirrors.jlu.edu.cn",
+        "mirrors.qlu.edu.cn",
+        "mirrors.tuna.tsinghua.edu.cn",
+        "mirrors.ustc.edu.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+host,archive.debian.org,proxy
+host,debian.snt.utwente.nl,proxy
+host,ftp.nl.debian.org,proxy
+host,mirror.bgp.rodeo,proxy
+host,mirror.duocast.net,proxy
+host,mirror.nl.cdn-perfprod.com,proxy
+host,mirror.nl.leaseweb.net,proxy
+host,mirror.pixelhosting.nl,proxy
+host,mirror.tngnet.com,proxy
+host,mirror.vpgrp.io,proxy
+host,mirrors.hostiserver.com,proxy
+host,mirrors.xtom.nl,proxy

@@ -1,0 +1,12 @@
+host,omics-fips.us-east-1.amazonaws.com,proxy
+host,omics-fips.us-west-2.amazonaws.com,proxy
+host,omics.ap-northeast-1.amazonaws.com,proxy
+host,omics.ap-northeast-2.amazonaws.com,proxy
+host,omics.ap-southeast-1.amazonaws.com,proxy
+host,omics.eu-central-1.amazonaws.com,proxy
+host,omics.eu-west-1.amazonaws.com,proxy
+host,omics.eu-west-2.amazonaws.com,proxy
+host,omics.il-central-1.amazonaws.com,proxy
+host,omics.us-east-1.amazonaws.com,proxy
+host,omics.us-east-2.amazonaws.com,proxy
+host,omics.us-west-2.amazonaws.com,proxy

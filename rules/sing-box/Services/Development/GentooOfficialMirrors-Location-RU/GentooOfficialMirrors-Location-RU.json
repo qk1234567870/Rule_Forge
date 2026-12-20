@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gentoo-mirror.alexxy.name",
+        "mirror.yandex.ru",
+        "ru.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

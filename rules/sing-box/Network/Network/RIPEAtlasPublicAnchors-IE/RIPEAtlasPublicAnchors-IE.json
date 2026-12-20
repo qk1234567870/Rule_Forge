@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ie-dub-as1213.anchors.atlas.ripe.net",
+        "ie-ork-as42953.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+ip-cidr,9.205.43.240/31,proxy
+ip-cidr,9.205.43.244/30,proxy
+ip-cidr,9.205.43.248/29,proxy
+ip-cidr,9.205.58.176/28,proxy
+ip-cidr,9.205.58.192/28,proxy
+ip-cidr,9.205.223.80/28,proxy
+ip6-cidr,2603:1020:1602:2::1a0/123,proxy
+ip6-cidr,2603:1020:1602:2::300/122,proxy

@@ -1,0 +1,7 @@
+host,discovery.ap-northeast-1.amazonaws.com,proxy
+host,discovery.ap-southeast-2.amazonaws.com,proxy
+host,discovery.eu-central-1.amazonaws.com,proxy
+host,discovery.eu-west-1.amazonaws.com,proxy
+host,discovery.eu-west-2.amazonaws.com,proxy
+host,discovery.us-east-1.amazonaws.com,proxy
+host,discovery.us-west-2.amazonaws.com,proxy

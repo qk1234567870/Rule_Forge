@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ftp.ludd.ltu.se",
+        "ftp.lysator.liu.se",
+        "ftp.myrveln.se",
+        "mirror.accum.se",
+        "mirror.bahnhof.net",
+        "mirror.braindrainlan.nu",
+        "mirror.osbeck.com",
+        "mirror.retropc.se",
+        "mirror.tedwall.se",
+        "mirror.zyner.org",
+        "umea.mirror.pkgbuild.com"
+      ]
+    }
+  ]
+}

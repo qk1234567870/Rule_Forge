@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "iam-fips.amazonaws.com",
+        "iam.amazonaws.com",
+        "iam.cn-north-1.amazonaws.com.cn",
+        "iam.global.api.aws",
+        "iam.us-gov.amazonaws.com"
+      ]
+    }
+  ]
+}

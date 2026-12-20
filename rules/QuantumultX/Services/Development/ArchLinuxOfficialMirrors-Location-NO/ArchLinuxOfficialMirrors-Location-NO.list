@@ -1,0 +1,4 @@
+host,archlinux.lysakermoen.com,proxy
+host,mirror.archlinux.no,proxy
+host,mirror.neuf.no,proxy
+host,no.mirror.cx,proxy

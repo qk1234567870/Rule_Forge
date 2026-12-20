@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "kmsinventory.googleapis.com",
+        "kmsinventory.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

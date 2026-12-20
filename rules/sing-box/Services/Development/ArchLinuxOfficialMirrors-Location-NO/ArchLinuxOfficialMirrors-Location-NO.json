@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "archlinux.lysakermoen.com",
+        "mirror.archlinux.no",
+        "mirror.neuf.no",
+        "no.mirror.cx"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "thinclient.ap-south-1.amazonaws.com",
+        "thinclient.ca-central-1.amazonaws.com",
+        "thinclient.eu-central-1.amazonaws.com",
+        "thinclient.eu-west-1.amazonaws.com",
+        "thinclient.eu-west-2.amazonaws.com",
+        "thinclient.us-east-1.amazonaws.com",
+        "thinclient.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

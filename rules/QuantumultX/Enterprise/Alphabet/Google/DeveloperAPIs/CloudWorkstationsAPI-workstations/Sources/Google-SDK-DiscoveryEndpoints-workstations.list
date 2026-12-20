@@ -1,0 +1,10 @@
+host,workstations.asia-south1.rep.googleapis.com,proxy
+host,workstations.europe-west6.rep.googleapis.com,proxy
+host,workstations.googleapis.com,proxy
+host,workstations.mtls.googleapis.com,proxy
+host,workstations.us-central1.rep.googleapis.com,proxy
+host,workstations.us-east1.rep.googleapis.com,proxy
+host,workstations.us-east4.rep.googleapis.com,proxy
+host,workstations.us-east5.rep.googleapis.com,proxy
+host,workstations.us-west1.rep.googleapis.com,proxy
+host,workstations.us-west4.rep.googleapis.com,proxy

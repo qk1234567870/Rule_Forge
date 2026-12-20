@@ -1,0 +1,14 @@
+[
+  "full:omics-fips.us-east-1.amazonaws.com",
+  "full:omics-fips.us-west-2.amazonaws.com",
+  "full:omics.ap-northeast-1.amazonaws.com",
+  "full:omics.ap-northeast-2.amazonaws.com",
+  "full:omics.ap-southeast-1.amazonaws.com",
+  "full:omics.eu-central-1.amazonaws.com",
+  "full:omics.eu-west-1.amazonaws.com",
+  "full:omics.eu-west-2.amazonaws.com",
+  "full:omics.il-central-1.amazonaws.com",
+  "full:omics.us-east-1.amazonaws.com",
+  "full:omics.us-east-2.amazonaws.com",
+  "full:omics.us-west-2.amazonaws.com"
+]

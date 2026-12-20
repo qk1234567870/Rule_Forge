@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.isoc.org.il",
+        "rocky-linux-me-west1.production.gcp.mirrors.ctrliq.cloud"
+      ]
+    }
+  ]
+}

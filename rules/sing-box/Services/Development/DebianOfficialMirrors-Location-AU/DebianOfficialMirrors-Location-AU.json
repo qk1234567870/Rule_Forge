@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.mirror.serversaustralia.com.au",
+        "ftp.au.debian.org",
+        "mirror.aarnet.edu.au",
+        "mirror.amaze.com.au",
+        "mirror.gsl.icu",
+        "mirror.linux.org.au",
+        "mirror.overthewire.com.au",
+        "mirrors.xtom.au"
+      ]
+    }
+  ]
+}

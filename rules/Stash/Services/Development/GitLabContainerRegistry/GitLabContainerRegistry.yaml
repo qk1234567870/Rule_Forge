@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,cdn.registry.gitlab-static.net"
+  - "DOMAIN,registry.gitlab.com"

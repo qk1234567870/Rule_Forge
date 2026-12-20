@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,fr.mirrors.cicku.me"
+  - "DOMAIN,rocky-linux-europe-west9.production.gcp.mirrors.ctrliq.cloud"
+  - "DOMAIN,rocky.reloumirrors.net"
+  - "DOMAIN,rockylinux.mirrors.ovh.net"

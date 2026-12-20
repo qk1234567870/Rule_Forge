@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,agreement-marketplace.eusc-de-east-1.amazonaws.eu"
+  - "DOMAIN,agreement-marketplace.us-east-1.amazonaws.com"
+  - "DOMAIN,agreement-marketplace.us-east-1.api.aws"

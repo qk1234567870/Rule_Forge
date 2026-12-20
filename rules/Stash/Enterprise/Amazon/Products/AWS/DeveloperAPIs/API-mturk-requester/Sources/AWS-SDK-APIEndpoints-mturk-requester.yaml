@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,mturk-requester-sandbox.us-east-1.amazonaws.com"
+  - "DOMAIN,mturk-requester.us-east-1.amazonaws.com"

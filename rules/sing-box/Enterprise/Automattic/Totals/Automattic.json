@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "gravatar.com",
+        "pca.st",
+        "pocketcasts.com",
+        "tumblr.com"
+      ]
+    }
+  ]
+}

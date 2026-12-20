@@ -1,0 +1,6 @@
+host,ca.mirrors.cicku.me,proxy
+host,mirror.cpsc.ucalgary.ca,proxy
+host,mirror.dst.ca,proxy
+host,mirror.reenigne.net,proxy
+host,rocky-linux-northamerica-northeast1.production.gcp.mirrors.ctrliq.cloud,proxy
+host,rocky-linux-northamerica-northeast2.production.gcp.mirrors.ctrliq.cloud,proxy

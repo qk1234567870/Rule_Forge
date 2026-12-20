@@ -1,0 +1,32 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "greengrass-ats.iot.us-gov-east-1.amazonaws.com",
+        "greengrass-ats.iot.us-gov-west-1.amazonaws.com",
+        "greengrass-fips.ca-central-1.amazonaws.com",
+        "greengrass-fips.us-east-1.amazonaws.com",
+        "greengrass-fips.us-east-2.amazonaws.com",
+        "greengrass-fips.us-west-2.amazonaws.com",
+        "greengrass.ap-northeast-1.amazonaws.com",
+        "greengrass.ap-northeast-2.amazonaws.com",
+        "greengrass.ap-south-1.amazonaws.com",
+        "greengrass.ap-southeast-1.amazonaws.com",
+        "greengrass.ap-southeast-2.amazonaws.com",
+        "greengrass.ap-southeast-5.amazonaws.com",
+        "greengrass.ca-central-1.amazonaws.com",
+        "greengrass.cn-north-1.amazonaws.com.cn",
+        "greengrass.eu-central-1.amazonaws.com",
+        "greengrass.eu-south-2.amazonaws.com",
+        "greengrass.eu-west-1.amazonaws.com",
+        "greengrass.eu-west-2.amazonaws.com",
+        "greengrass.us-east-1.amazonaws.com",
+        "greengrass.us-east-2.amazonaws.com",
+        "greengrass.us-gov-east-1.amazonaws.com",
+        "greengrass.us-gov-west-1.amazonaws.com",
+        "greengrass.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

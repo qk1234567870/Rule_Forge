@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.ccns.ncku.edu.tw",
+        "debian.cs.nycu.edu.tw",
+        "debian.csie.ntu.edu.tw",
+        "ftp.ncnu.edu.tw",
+        "ftp.tw.debian.org",
+        "mirror.twds.com.tw",
+        "opensource.nchc.org.tw",
+        "tw1.mirror.blendbyte.net"
+      ]
+    }
+  ]
+}

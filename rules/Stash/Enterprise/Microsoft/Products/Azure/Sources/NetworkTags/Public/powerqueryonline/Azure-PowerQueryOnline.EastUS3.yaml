@@ -1,0 +1,5 @@
+payload:
+  - "IP-CIDR,134.138.64.32/29,no-resolve"
+  - "IP-CIDR,134.138.95.224/27,no-resolve"
+  - "IP-CIDR6,2603:1030:1402::1a0/123,no-resolve"
+  - "IP-CIDR6,2603:1030:1402:4::680/122,no-resolve"

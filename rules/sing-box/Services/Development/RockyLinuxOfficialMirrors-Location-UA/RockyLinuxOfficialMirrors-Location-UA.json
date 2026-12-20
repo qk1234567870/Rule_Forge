@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "distrohub.kyiv.ua",
+        "rockylinux.netforce.hosting",
+        "rockylinux.volia.net"
+      ]
+    }
+  ]
+}

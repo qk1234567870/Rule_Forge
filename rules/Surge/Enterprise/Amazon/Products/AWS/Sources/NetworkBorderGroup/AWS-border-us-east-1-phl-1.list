@@ -1,0 +1,7 @@
+IP-CIDR,15.181.144.0/20,no-resolve
+IP-CIDR,15.181.242.0/24,no-resolve
+IP-CIDR,15.181.243.0/24,no-resolve
+IP-CIDR,15.181.244.0/24,no-resolve
+IP-CIDR,15.220.248.0/23,no-resolve
+IP-CIDR,96.0.104.0/22,no-resolve
+IP-CIDR6,2600:f0fb:ec00::/40,no-resolve

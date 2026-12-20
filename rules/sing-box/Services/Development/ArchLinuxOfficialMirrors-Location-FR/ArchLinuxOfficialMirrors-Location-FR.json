@@ -1,0 +1,35 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "arch.syxpi.fr",
+        "arch.yourlabs.org",
+        "archlinux.mailtunnel.eu",
+        "archlinux.mirrors.ovh.net",
+        "archmirror.hogwarts.fr",
+        "f.matthieul.dev",
+        "fr.mirror.shibe.party",
+        "fr.mirrors.cicku.me",
+        "ftp.u-strasbg.fr",
+        "mirror.bakertelekom.fr",
+        "mirror.cosmiclinux.com",
+        "mirror.cyberbits.eu",
+        "mirror.fr.cdn-perfprod.com",
+        "mirror.its-tps.fr",
+        "mirror.oldsql.cc",
+        "mirror.peeres-telecom.fr",
+        "mirror.rznet.fr",
+        "mirror.smayzy.ovh",
+        "mirror.thekinrar.fr",
+        "mirror.theo546.fr",
+        "mirror.trap.moe",
+        "mirror.wormhole.eu",
+        "mirrors.eric.ovh",
+        "mirrors.gandi.net",
+        "mirrors.jtremesay.org",
+        "prism.viarezo.fr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "atl1.digitaloceanspaces.com"
+      ]
+    }
+  ]
+}

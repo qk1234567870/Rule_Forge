@@ -1,0 +1,16 @@
+DOMAIN,auditmanager-fips.us-east-1.amazonaws.com
+DOMAIN,auditmanager-fips.us-east-2.amazonaws.com
+DOMAIN,auditmanager-fips.us-west-1.amazonaws.com
+DOMAIN,auditmanager-fips.us-west-2.amazonaws.com
+DOMAIN,auditmanager.ap-northeast-1.amazonaws.com
+DOMAIN,auditmanager.ap-south-1.amazonaws.com
+DOMAIN,auditmanager.ap-southeast-1.amazonaws.com
+DOMAIN,auditmanager.ap-southeast-2.amazonaws.com
+DOMAIN,auditmanager.ca-central-1.amazonaws.com
+DOMAIN,auditmanager.eu-central-1.amazonaws.com
+DOMAIN,auditmanager.eu-west-1.amazonaws.com
+DOMAIN,auditmanager.eu-west-2.amazonaws.com
+DOMAIN,auditmanager.us-east-1.amazonaws.com
+DOMAIN,auditmanager.us-east-2.amazonaws.com
+DOMAIN,auditmanager.us-west-1.amazonaws.com
+DOMAIN,auditmanager.us-west-2.amazonaws.com

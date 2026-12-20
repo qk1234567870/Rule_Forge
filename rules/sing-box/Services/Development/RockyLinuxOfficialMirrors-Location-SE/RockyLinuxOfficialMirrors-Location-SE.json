@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.accum.se",
+        "mirror.admax.se",
+        "mirror.bahnhof.net",
+        "mirror.nsc.liu.se",
+        "mirror.zyner.org"
+      ]
+    }
+  ]
+}

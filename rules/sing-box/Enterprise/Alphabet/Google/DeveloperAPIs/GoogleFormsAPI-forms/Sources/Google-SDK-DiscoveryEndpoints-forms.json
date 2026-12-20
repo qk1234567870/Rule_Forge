@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "forms.googleapis.com",
+        "forms.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

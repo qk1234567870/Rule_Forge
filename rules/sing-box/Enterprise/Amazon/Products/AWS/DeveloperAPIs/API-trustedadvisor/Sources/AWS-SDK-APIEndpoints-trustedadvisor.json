@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "trustedadvisor-fips.us-east-1.api.aws",
+        "trustedadvisor-fips.us-east-2.api.aws",
+        "trustedadvisor-fips.us-west-2.api.aws",
+        "trustedadvisor.ap-northeast-2.amazonaws.com",
+        "trustedadvisor.ap-southeast-2.amazonaws.com",
+        "trustedadvisor.eu-west-1.amazonaws.com",
+        "trustedadvisor.eusc-de-east-1.amazonaws.eu",
+        "trustedadvisor.us-east-1.amazonaws.com",
+        "trustedadvisor.us-east-2.amazonaws.com",
+        "trustedadvisor.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

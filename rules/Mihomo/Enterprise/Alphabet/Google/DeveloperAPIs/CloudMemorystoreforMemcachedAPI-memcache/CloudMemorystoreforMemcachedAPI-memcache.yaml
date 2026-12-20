@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,memcache.googleapis.com"
+  - "DOMAIN,memcache.mtls.googleapis.com"

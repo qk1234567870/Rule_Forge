@@ -1,0 +1,2 @@
+host,texttospeech.googleapis.com,proxy
+host,texttospeech.mtls.googleapis.com,proxy

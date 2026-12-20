@@ -1,0 +1,8 @@
+host,sdb.amazonaws.com,proxy
+host,sdb.ap-northeast-1.amazonaws.com,proxy
+host,sdb.ap-southeast-1.amazonaws.com,proxy
+host,sdb.ap-southeast-2.amazonaws.com,proxy
+host,sdb.eu-west-1.amazonaws.com,proxy
+host,sdb.sa-east-1.amazonaws.com,proxy
+host,sdb.us-west-1.amazonaws.com,proxy
+host,sdb.us-west-2.amazonaws.com,proxy

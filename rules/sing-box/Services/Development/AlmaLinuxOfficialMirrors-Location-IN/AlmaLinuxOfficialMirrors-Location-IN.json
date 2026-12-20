@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.excellmedia.net",
+        "blr.aws.repo.almalinux.org",
+        "mirror.bharatdatacenter.com",
+        "mum.aws.repo.almalinux.org",
+        "repo.extreme-ix.org"
+      ]
+    }
+  ]
+}

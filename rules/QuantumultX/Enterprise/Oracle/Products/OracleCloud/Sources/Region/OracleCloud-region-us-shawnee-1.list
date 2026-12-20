@@ -1,0 +1,10 @@
+ip-cidr,107.186.224.0/19,proxy
+ip-cidr,192.22.0.0/19,proxy
+ip-cidr,192.22.32.0/26,proxy
+ip-cidr,192.22.32.128/25,proxy
+ip-cidr,192.22.33.192/26,proxy
+ip-cidr,192.22.34.0/23,proxy
+ip-cidr,192.22.36.0/22,proxy
+ip-cidr,192.22.40.0/22,proxy
+ip-cidr,192.22.44.128/25,proxy
+ip-cidr,192.22.48.0/23,proxy

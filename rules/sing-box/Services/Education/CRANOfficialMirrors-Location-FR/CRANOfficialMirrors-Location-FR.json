@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.asnr.fr",
+        "mirror.ibcp.fr",
+        "pbil.univ-lyon1.fr"
+      ]
+    }
+  ]
+}

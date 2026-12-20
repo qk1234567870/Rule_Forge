@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "assets.sarvam.ai",
+        "indus.sarvam.ai",
+        "www.sarvam.ai"
+      ]
+    }
+  ]
+}

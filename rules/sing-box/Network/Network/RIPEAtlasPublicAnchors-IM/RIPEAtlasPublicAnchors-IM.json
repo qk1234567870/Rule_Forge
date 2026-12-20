@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "im-dgs-as201898.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

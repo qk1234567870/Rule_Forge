@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "no-alf-as206557.anchors.atlas.ripe.net",
+        "no-bgo-as60163.anchors.atlas.ripe.net",
+        "no-boo-as29695-client.anchors.atlas.ripe.net",
+        "no-fde-as35132.anchors.atlas.ripe.net",
+        "no-ork-as206260.anchors.atlas.ripe.net",
+        "no-osl-as207788.anchors.atlas.ripe.net",
+        "no-osl-as39029.anchors.atlas.ripe.net",
+        "no-osl-as62371.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

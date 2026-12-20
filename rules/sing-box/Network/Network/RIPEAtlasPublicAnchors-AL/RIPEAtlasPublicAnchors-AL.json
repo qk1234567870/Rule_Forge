@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "al-tia-as24796.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

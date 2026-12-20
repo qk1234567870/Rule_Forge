@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "aifanfan.baidu.com",
+        "aipage.baidu.com",
+        "aiqicha.baidu.com",
+        "anquan.baidu.com",
+        "b2b.baidu.com",
+        "cdp.baidu.com",
+        "cloud.baidu.com",
+        "dumall.baidu.com",
+        "easylearn.baidu.com",
+        "g.baidu.com",
+        "jiankang.baidu.com",
+        "juejin.baidu.com",
+        "open2.baidu.com",
+        "pan.baidu.com",
+        "photo.baidu.com",
+        "top.baidu.com",
+        "trust.baidu.com",
+        "wenxin.baidu.com",
+        "zhaopin.baidu.com"
+      ]
+    }
+  ]
+}

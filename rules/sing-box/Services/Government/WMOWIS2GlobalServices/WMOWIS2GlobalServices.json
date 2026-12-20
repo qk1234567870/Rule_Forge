@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "gb.wis.cma.cn",
+        "gdc.wis.cma.cn",
+        "globalbroker.inmet.gov.br",
+        "globalbroker.meteo.fr",
+        "wis2-gdc.weather.gc.ca",
+        "wis2.dwd.de",
+        "wis2broker.globaldata.nws.noaa.gov"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "ck-rar-as10131.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

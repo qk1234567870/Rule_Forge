@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN,iam-fips.amazonaws.com"
+  - "DOMAIN,iam.amazonaws.com"
+  - "DOMAIN,iam.cn-north-1.amazonaws.com.cn"
+  - "DOMAIN,iam.global.api.aws"
+  - "DOMAIN,iam.us-gov.amazonaws.com"

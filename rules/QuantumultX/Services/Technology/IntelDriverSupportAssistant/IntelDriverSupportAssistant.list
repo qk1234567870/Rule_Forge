@@ -1,0 +1,3 @@
+host,downloadmirror.intel.com,proxy
+host,dsadata.intel.com,proxy
+host,www.intel.com,proxy

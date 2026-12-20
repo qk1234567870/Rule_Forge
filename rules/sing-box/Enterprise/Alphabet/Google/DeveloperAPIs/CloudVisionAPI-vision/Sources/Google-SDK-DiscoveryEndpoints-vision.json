@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "vision.googleapis.com",
+        "vision.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "adsense.googleapis.com",
+        "adsense.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

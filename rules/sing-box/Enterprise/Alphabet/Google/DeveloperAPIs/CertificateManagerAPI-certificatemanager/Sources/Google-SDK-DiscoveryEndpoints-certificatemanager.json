@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "certificatemanager.googleapis.com",
+        "certificatemanager.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

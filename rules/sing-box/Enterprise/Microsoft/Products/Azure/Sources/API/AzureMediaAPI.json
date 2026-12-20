@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "rest.media.azure.net",
+        "rest.media.chinacloudapi.cn",
+        "rest.media.usgovcloudapi.net"
+      ]
+    }
+  ]
+}

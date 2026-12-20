@@ -1,0 +1,2 @@
+host,metastore.googleapis.com,proxy
+host,metastore.mtls.googleapis.com,proxy

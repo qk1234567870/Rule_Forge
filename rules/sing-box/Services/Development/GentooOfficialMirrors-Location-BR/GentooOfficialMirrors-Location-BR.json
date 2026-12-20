@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "br.mirrors.cicku.me",
+        "gentoo.c3sl.ufpr.br",
+        "umbriel.br.ext.planetunix.net"
+      ]
+    }
+  ]
+}

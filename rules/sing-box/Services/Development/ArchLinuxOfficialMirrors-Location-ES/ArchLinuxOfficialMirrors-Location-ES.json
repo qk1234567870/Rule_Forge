@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "es.mirrors.cicku.me",
+        "ftp.rediris.es",
+        "mirror.es.cdn-perfprod.com",
+        "mirror.raiolanetworks.com"
+      ]
+    }
+  ]
+}

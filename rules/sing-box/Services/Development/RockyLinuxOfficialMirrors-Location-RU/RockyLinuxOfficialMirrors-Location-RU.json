@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mirror.yandex.ru",
+        "ru.mirrors.cicku.me"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  "full:trustedadvisor-fips.us-east-1.api.aws",
+  "full:trustedadvisor-fips.us-east-2.api.aws",
+  "full:trustedadvisor-fips.us-west-2.api.aws",
+  "full:trustedadvisor.ap-northeast-2.amazonaws.com",
+  "full:trustedadvisor.ap-southeast-2.amazonaws.com",
+  "full:trustedadvisor.eu-west-1.amazonaws.com",
+  "full:trustedadvisor.eusc-de-east-1.amazonaws.eu",
+  "full:trustedadvisor.us-east-1.amazonaws.com",
+  "full:trustedadvisor.us-east-2.amazonaws.com",
+  "full:trustedadvisor.us-west-2.amazonaws.com"
+]

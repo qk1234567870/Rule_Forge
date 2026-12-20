@@ -1,0 +1,8 @@
+host,debian.mirror.serversaustralia.com.au,proxy
+host,ftp.au.debian.org,proxy
+host,mirror.aarnet.edu.au,proxy
+host,mirror.amaze.com.au,proxy
+host,mirror.gsl.icu,proxy
+host,mirror.linux.org.au,proxy
+host,mirror.overthewire.com.au,proxy
+host,mirrors.xtom.au,proxy

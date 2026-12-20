@@ -1,0 +1,3 @@
+host,api.applicationinsights.azure.cn,proxy
+host,api.loganalytics.azure.cn,proxy
+host,dc.applicationinsights.azure.cn,proxy

@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.csie.ntu.edu.tw"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "documentai.asia-south1.rep.googleapis.com",
+        "documentai.asia-southeast1.rep.googleapis.com",
+        "documentai.australia-southeast1.rep.googleapis.com",
+        "documentai.eu.rep.googleapis.com",
+        "documentai.europe-west2.rep.googleapis.com",
+        "documentai.europe-west3.rep.googleapis.com",
+        "documentai.googleapis.com",
+        "documentai.mtls.googleapis.com",
+        "documentai.northamerica-northeast1.rep.googleapis.com",
+        "documentai.us.rep.googleapis.com"
+      ]
+    }
+  ]
+}

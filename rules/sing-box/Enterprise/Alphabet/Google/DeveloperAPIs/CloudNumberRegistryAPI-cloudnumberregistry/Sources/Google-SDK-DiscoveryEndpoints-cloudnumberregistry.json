@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cloudnumberregistry.googleapis.com",
+        "cloudnumberregistry.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

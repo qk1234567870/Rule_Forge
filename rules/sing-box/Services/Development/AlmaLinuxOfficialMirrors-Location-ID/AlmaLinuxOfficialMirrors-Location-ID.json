@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "linux.domainesia.com",
+        "mirror.amscloud.co.id",
+        "mirror.dewabiz.com",
+        "mirror.herza.id",
+        "mirror.jagoanhosting.id",
+        "mirror.nevacloud.com",
+        "mirror.qdei.co",
+        "mirrors.idcloudhost.com",
+        "mr.heru.id"
+      ]
+    }
+  ]
+}

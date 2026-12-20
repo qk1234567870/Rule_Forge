@@ -1,0 +1,28 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "de.mirrors.cicku.me",
+        "ftp-stud.hs-esslingen.de",
+        "ftp.agdsn.de",
+        "ftp.fau.de",
+        "ftp.gwdg.de",
+        "ftp.halifax.rwth-aachen.de",
+        "ftp.spline.inf.fu-berlin.de",
+        "ftp.tu-ilmenau.de",
+        "ftp.uni-hannover.de",
+        "ftp.uni-stuttgart.de",
+        "linux.rz.ruhr-uni-bochum.de",
+        "mirror.diyarciftci.xyz",
+        "mirror.dogado.de",
+        "mirror.eu.oneandone.net",
+        "mirror.leaseweb.com",
+        "mirror.netcologne.de",
+        "mirror.netzwerge.de",
+        "mirror.rabisu.com",
+        "oberon.de.ext.planetunix.net"
+      ]
+    }
+  ]
+}

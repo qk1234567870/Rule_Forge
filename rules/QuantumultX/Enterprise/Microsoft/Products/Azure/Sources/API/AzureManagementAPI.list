@@ -1,0 +1,6 @@
+host,management.azure.com,proxy
+host,management.chinacloudapi.cn,proxy
+host,management.core.chinacloudapi.cn,proxy
+host,management.core.usgovcloudapi.net,proxy
+host,management.core.windows.net,proxy
+host,management.usgovcloudapi.net,proxy

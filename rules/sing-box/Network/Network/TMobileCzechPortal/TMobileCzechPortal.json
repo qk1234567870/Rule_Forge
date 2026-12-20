@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "eshop.t-mobile.cz",
+        "www.t-mobile.cz"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "apt.datadoghq.com",
+        "install.datadoghq.com",
+        "keys.datadoghq.com",
+        "windows-agent.datadoghq.com",
+        "yum.datadoghq.com"
+      ]
+    }
+  ]
+}

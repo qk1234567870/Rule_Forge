@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "sts-fips.ca-central-1.amazonaws.com",
+        "sts-fips.ca-central-1.api.aws",
+        "sts.ca-central-1.amazonaws.com",
+        "sts.ca-central-1.api.aws"
+      ]
+    }
+  ]
+}

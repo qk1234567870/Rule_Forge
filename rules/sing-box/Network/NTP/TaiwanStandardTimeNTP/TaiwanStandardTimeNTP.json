@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "clock.stdtime.gov.tw",
+        "tick.stdtime.gov.tw",
+        "time.stdtime.gov.tw",
+        "tock.stdtime.gov.tw",
+        "watch.stdtime.gov.tw"
+      ]
+    }
+  ]
+}

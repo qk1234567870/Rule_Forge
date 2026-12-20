@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "subscriptions": [
+    {
+      "path": "rules/Loon/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Loon/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Loon/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365China-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Loon/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365China-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Loon/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovDoD-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Loon/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovDoD-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Loon/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Loon/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "matches": 0,
+      "path": "rules/Loon/Services/Development/FedoraOfficialMirrors-Location-BD/FedoraOfficialMirrors-Location-BD.list",
+      "reference": "https://mirrormanager.fedoraproject.org/mirrors/Fedora?country=BD",
+      "status": "inactive"
+    },
+    {
+      "path": "rules/Mihomo/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365-Skype.yaml",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Mihomo/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365-MicrosoftTeams.yaml",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Mihomo/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365China-Skype.yaml",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Mihomo/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365China-MicrosoftTeams.yaml",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Mihomo/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovDoD-Skype.yaml",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Mihomo/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovDoD-MicrosoftTeams.yaml",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Mihomo/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-Skype.yaml",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Mihomo/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-MicrosoftTeams.yaml",
+      "status": "alias"
+    },
+    {
+      "matches": 0,
+      "path": "rules/Mihomo/Services/Development/FedoraOfficialMirrors-Location-BD/FedoraOfficialMirrors-Location-BD.yaml",
+      "reference": "https://mirrormanager.fedoraproject.org/mirrors/Fedora?country=BD",
+      "status": "inactive"
+    },
+    {
+      "path": "rules/QuantumultX/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/QuantumultX/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/QuantumultX/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365China-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/QuantumultX/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365China-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/QuantumultX/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovDoD-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/QuantumultX/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovDoD-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/QuantumultX/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/QuantumultX/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "matches": 0,
+      "path": "rules/QuantumultX/Services/Development/FedoraOfficialMirrors-Location-BD/FedoraOfficialMirrors-Location-BD.list",
+      "reference": "https://mirrormanager.fedoraproject.org/mirrors/Fedora?country=BD",
+      "status": "inactive"
+    },
+    {
+      "path": "rules/Shadowrocket/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Shadowrocket/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Shadowrocket/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365China-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Shadowrocket/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365China-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Shadowrocket/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovDoD-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Shadowrocket/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovDoD-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Shadowrocket/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Shadowrocket/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "matches": 0,
+      "path": "rules/Shadowrocket/Services/Development/FedoraOfficialMirrors-Location-BD/FedoraOfficialMirrors-Location-BD.list",
+      "reference": "https://mirrormanager.fedoraproject.org/mirrors/Fedora?country=BD",
+      "status": "inactive"
+    },
+    {
+      "path": "rules/Stash/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365-Skype.yaml",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Stash/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365-MicrosoftTeams.yaml",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Stash/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365China-Skype.yaml",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Stash/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365China-MicrosoftTeams.yaml",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Stash/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovDoD-Skype.yaml",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Stash/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovDoD-MicrosoftTeams.yaml",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Stash/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-Skype.yaml",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Stash/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-MicrosoftTeams.yaml",
+      "status": "alias"
+    },
+    {
+      "matches": 0,
+      "path": "rules/Stash/Services/Development/FedoraOfficialMirrors-Location-BD/FedoraOfficialMirrors-Location-BD.yaml",
+      "reference": "https://mirrormanager.fedoraproject.org/mirrors/Fedora?country=BD",
+      "status": "inactive"
+    },
+    {
+      "path": "rules/Surge/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Surge/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Surge/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365China-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Surge/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365China-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Surge/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovDoD-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Surge/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovDoD-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "path": "rules/Surge/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-Skype.list",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/Surge/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-MicrosoftTeams.list",
+      "status": "alias"
+    },
+    {
+      "matches": 0,
+      "path": "rules/Surge/Services/Development/FedoraOfficialMirrors-Location-BD/FedoraOfficialMirrors-Location-BD.list",
+      "reference": "https://mirrormanager.fedoraproject.org/mirrors/Fedora?country=BD",
+      "status": "inactive"
+    },
+    {
+      "path": "rules/V2Ray/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365-Skype.ip.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/V2Ray/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365-MicrosoftTeams.ip.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/V2Ray/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365-Skype.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/V2Ray/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365-MicrosoftTeams.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/V2Ray/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365China-Skype.ip.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/V2Ray/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365China-MicrosoftTeams.ip.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/V2Ray/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365China-Skype.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/V2Ray/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365China-MicrosoftTeams.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/V2Ray/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovDoD-Skype.ip.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/V2Ray/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovDoD-MicrosoftTeams.ip.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/V2Ray/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovDoD-Skype.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/V2Ray/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovDoD-MicrosoftTeams.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/V2Ray/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-Skype.ip.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/V2Ray/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-MicrosoftTeams.ip.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/V2Ray/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-Skype.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/V2Ray/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-MicrosoftTeams.json",
+      "status": "alias"
+    },
+    {
+      "matches": 0,
+      "path": "rules/V2Ray/Services/Development/FedoraOfficialMirrors-Location-BD/FedoraOfficialMirrors-Location-BD.json",
+      "reference": "https://mirrormanager.fedoraproject.org/mirrors/Fedora?country=BD",
+      "status": "inactive"
+    },
+    {
+      "path": "rules/sing-box/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365-Skype.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/sing-box/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365-MicrosoftTeams.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/sing-box/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365China-Skype.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/sing-box/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365China-MicrosoftTeams.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/sing-box/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovDoD-Skype.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/sing-box/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovDoD-MicrosoftTeams.json",
+      "status": "alias"
+    },
+    {
+      "path": "rules/sing-box/Enterprise/Microsoft/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-Skype.json",
+      "reference": "https://learn.microsoft.com/microsoft-365/enterprise/microsoft-365-ip-web-service",
+      "replacement": "rules/sing-box/Enterprise/Microsoft/Products/Microsoft365/Sources/Products/Microsoft365USGovGCCHigh-MicrosoftTeams.json",
+      "status": "alias"
+    },
+    {
+      "matches": 0,
+      "path": "rules/sing-box/Services/Development/FedoraOfficialMirrors-Location-BD/FedoraOfficialMirrors-Location-BD.json",
+      "reference": "https://mirrormanager.fedoraproject.org/mirrors/Fedora?country=BD",
+      "status": "inactive"
+    }
+  ]
+}

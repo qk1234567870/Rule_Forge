@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "apig.ap-southeast-1.volcengineapi.com",
+        "apig.ap-southeast-3.volcengineapi.com",
+        "apig.cn-beijing.volcengineapi.com",
+        "apig.cn-guangzhou.volcengineapi.com",
+        "apig.cn-hongkong.volcengineapi.com",
+        "apig.cn-shanghai.volcengineapi.com"
+      ]
+    }
+  ]
+}

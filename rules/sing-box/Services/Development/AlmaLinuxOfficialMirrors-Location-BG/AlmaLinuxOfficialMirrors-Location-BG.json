@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "almalinux.mirror.sofia.incognet.io",
+        "mirror.telepoint.bg",
+        "mirrors.neterra.net",
+        "mirrors.storpool.com",
+        "mirrors.uni-ruse.bg"
+      ]
+    }
+  ]
+}

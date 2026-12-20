@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "billingconductor.us-east-1.amazonaws.com"
+      ]
+    }
+  ]
+}

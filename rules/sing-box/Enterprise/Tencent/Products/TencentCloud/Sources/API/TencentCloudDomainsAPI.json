@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "domain.ap-bangkok.tencentcloudapi.com",
+        "domain.ap-beijing.tencentcloudapi.com",
+        "domain.ap-chengdu.tencentcloudapi.com",
+        "domain.ap-chongqing.tencentcloudapi.com",
+        "domain.ap-guangzhou.tencentcloudapi.com",
+        "domain.ap-hongkong.tencentcloudapi.com",
+        "domain.ap-jakarta.tencentcloudapi.com",
+        "domain.ap-nanjing.tencentcloudapi.com",
+        "domain.ap-seoul.tencentcloudapi.com",
+        "domain.ap-shanghai.tencentcloudapi.com",
+        "domain.ap-singapore.tencentcloudapi.com",
+        "domain.ap-tokyo.tencentcloudapi.com",
+        "domain.eu-frankfurt.tencentcloudapi.com",
+        "domain.intl.tencentcloudapi.com",
+        "domain.na-ashburn.tencentcloudapi.com",
+        "domain.na-siliconvalley.tencentcloudapi.com",
+        "domain.sa-saopaulo.tencentcloudapi.com"
+      ]
+    }
+  ]
+}

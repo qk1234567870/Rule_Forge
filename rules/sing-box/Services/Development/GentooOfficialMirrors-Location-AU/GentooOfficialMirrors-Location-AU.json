@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "au.mirrors.cicku.me",
+        "gentoo.mirrors.ovh.net",
+        "metis.au.ext.planetunix.net",
+        "mirror.aarnet.edu.au",
+        "mirror.rackspace.com"
+      ]
+    }
+  ]
+}

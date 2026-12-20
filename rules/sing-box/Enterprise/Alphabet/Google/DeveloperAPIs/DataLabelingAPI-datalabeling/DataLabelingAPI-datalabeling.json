@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "datalabeling.googleapis.com",
+        "datalabeling.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

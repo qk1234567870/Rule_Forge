@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "rds.ap-northeast-1.amazonaws.com",
+        "rds.ap-northeast-2.amazonaws.com",
+        "rds.ap-south-1.amazonaws.com",
+        "rds.ap-southeast-1.amazonaws.com",
+        "rds.ap-southeast-2.amazonaws.com",
+        "rds.ca-central-1.amazonaws.com",
+        "rds.cn-northwest-1.amazonaws.com.cn",
+        "rds.eu-central-1.amazonaws.com",
+        "rds.eu-west-1.amazonaws.com",
+        "rds.eu-west-2.amazonaws.com",
+        "rds.eu-west-3.amazonaws.com",
+        "rds.sa-east-1.amazonaws.com",
+        "rds.us-east-1.amazonaws.com",
+        "rds.us-east-2.amazonaws.com",
+        "rds.us-gov-west-1.amazonaws.com",
+        "rds.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

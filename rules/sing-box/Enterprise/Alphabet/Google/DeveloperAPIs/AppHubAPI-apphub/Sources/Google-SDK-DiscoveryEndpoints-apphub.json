@@ -1,0 +1,53 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "apphub.africa-south1.rep.googleapis.com",
+        "apphub.asia-east1.rep.googleapis.com",
+        "apphub.asia-east2.rep.googleapis.com",
+        "apphub.asia-northeast1.rep.googleapis.com",
+        "apphub.asia-northeast2.rep.googleapis.com",
+        "apphub.asia-northeast3.rep.googleapis.com",
+        "apphub.asia-south1.rep.googleapis.com",
+        "apphub.asia-south2.rep.googleapis.com",
+        "apphub.asia-southeast1.rep.googleapis.com",
+        "apphub.asia-southeast2.rep.googleapis.com",
+        "apphub.asia-southeast3.rep.googleapis.com",
+        "apphub.australia-southeast1.rep.googleapis.com",
+        "apphub.australia-southeast2.rep.googleapis.com",
+        "apphub.europe-central2.rep.googleapis.com",
+        "apphub.europe-north1.rep.googleapis.com",
+        "apphub.europe-north2.rep.googleapis.com",
+        "apphub.europe-southwest1.rep.googleapis.com",
+        "apphub.europe-west1.rep.googleapis.com",
+        "apphub.europe-west10.rep.googleapis.com",
+        "apphub.europe-west12.rep.googleapis.com",
+        "apphub.europe-west2.rep.googleapis.com",
+        "apphub.europe-west3.rep.googleapis.com",
+        "apphub.europe-west4.rep.googleapis.com",
+        "apphub.europe-west6.rep.googleapis.com",
+        "apphub.europe-west8.rep.googleapis.com",
+        "apphub.europe-west9.rep.googleapis.com",
+        "apphub.googleapis.com",
+        "apphub.me-central1.rep.googleapis.com",
+        "apphub.me-central2.rep.googleapis.com",
+        "apphub.me-west1.rep.googleapis.com",
+        "apphub.mtls.googleapis.com",
+        "apphub.northamerica-northeast1.rep.googleapis.com",
+        "apphub.northamerica-northeast2.rep.googleapis.com",
+        "apphub.southamerica-east1.rep.googleapis.com",
+        "apphub.southamerica-west1.rep.googleapis.com",
+        "apphub.us-central1.rep.googleapis.com",
+        "apphub.us-east1.rep.googleapis.com",
+        "apphub.us-east4.rep.googleapis.com",
+        "apphub.us-east5.rep.googleapis.com",
+        "apphub.us-south1.rep.googleapis.com",
+        "apphub.us-west1.rep.googleapis.com",
+        "apphub.us-west2.rep.googleapis.com",
+        "apphub.us-west3.rep.googleapis.com",
+        "apphub.us-west4.rep.googleapis.com"
+      ]
+    }
+  ]
+}

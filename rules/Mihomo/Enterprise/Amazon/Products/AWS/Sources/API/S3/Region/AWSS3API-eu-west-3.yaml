@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN,s3.dualstack.eu-west-3.amazonaws.com"
+  - "DOMAIN,s3.eu-west-3.amazonaws.com"

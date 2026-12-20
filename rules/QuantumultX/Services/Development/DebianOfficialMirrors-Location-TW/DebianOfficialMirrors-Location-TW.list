@@ -1,0 +1,8 @@
+host,debian.ccns.ncku.edu.tw,proxy
+host,debian.cs.nycu.edu.tw,proxy
+host,debian.csie.ntu.edu.tw,proxy
+host,ftp.ncnu.edu.tw,proxy
+host,ftp.tw.debian.org,proxy
+host,mirror.twds.com.tw,proxy
+host,opensource.nchc.org.tw,proxy
+host,tw1.mirror.blendbyte.net,proxy

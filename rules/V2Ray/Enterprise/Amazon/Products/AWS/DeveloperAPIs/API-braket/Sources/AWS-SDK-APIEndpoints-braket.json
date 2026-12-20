@@ -1,0 +1,12 @@
+[
+  "full:braket.eu-north-1.amazonaws.com",
+  "full:braket.eu-north-1.api.aws",
+  "full:braket.eu-west-2.amazonaws.com",
+  "full:braket.eu-west-2.api.aws",
+  "full:braket.us-east-1.amazonaws.com",
+  "full:braket.us-east-1.api.aws",
+  "full:braket.us-west-1.amazonaws.com",
+  "full:braket.us-west-1.api.aws",
+  "full:braket.us-west-2.amazonaws.com",
+  "full:braket.us-west-2.api.aws"
+]

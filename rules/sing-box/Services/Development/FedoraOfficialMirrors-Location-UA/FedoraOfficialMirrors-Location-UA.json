@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "distrohub.kyiv.ua",
+        "fedora.ip-connect.info",
+        "fedora.ip-connect.vn.ua"
+      ]
+    }
+  ]
+}

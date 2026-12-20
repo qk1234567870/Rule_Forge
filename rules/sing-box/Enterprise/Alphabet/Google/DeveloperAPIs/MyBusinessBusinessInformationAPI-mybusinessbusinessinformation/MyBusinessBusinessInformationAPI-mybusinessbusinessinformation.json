@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "mybusinessbusinessinformation.googleapis.com",
+        "mybusinessbusinessinformation.mtls.googleapis.com"
+      ]
+    }
+  ]
+}

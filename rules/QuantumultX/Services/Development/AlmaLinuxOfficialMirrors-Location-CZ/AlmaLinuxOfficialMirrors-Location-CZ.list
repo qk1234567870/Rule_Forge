@@ -1,0 +1,4 @@
+host,almalinux.nic.cz,proxy
+host,ftp.linux.cz,proxy
+host,ftp.sh.cvut.cz,proxy
+host,mirror.karneval.cz,proxy

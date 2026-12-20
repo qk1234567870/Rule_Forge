@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "accompany.com",
+        "ciscospark.com",
+        "wbx2.com",
+        "webex.com",
+        "webexapis.com",
+        "webexcontent.com"
+      ]
+    }
+  ]
+}

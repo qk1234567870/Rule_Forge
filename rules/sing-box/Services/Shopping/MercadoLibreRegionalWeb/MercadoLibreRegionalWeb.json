@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "frontend.mercadolibre.com",
+        "login-mobile.mercadolibre.com",
+        "mobile.mercadolibre.com",
+        "mobile.mercadolibre.com.ar",
+        "www.mercadolibre.com.ar",
+        "www.mercadolibre.com.co"
+      ]
+    }
+  ]
+}

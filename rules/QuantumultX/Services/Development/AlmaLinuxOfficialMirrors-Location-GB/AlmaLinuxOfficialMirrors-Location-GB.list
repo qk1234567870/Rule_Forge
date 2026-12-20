@@ -1,0 +1,9 @@
+host,almalinux.mirror.katapult.io,proxy
+host,almalinux.mirrorservice.org,proxy
+host,lon.mirror.rackspace.com,proxy
+host,mirror.arc.kcl.ac.uk,proxy
+host,mirror.cov.ukservers.com,proxy
+host,mirror.freethought.uk,proxy
+host,mirror.server.net,proxy
+host,mirrors.melbourne.co.uk,proxy
+host,mirrors.ukfast.co.uk,proxy

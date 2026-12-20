@@ -1,0 +1,5 @@
+DOMAIN,apt.datadoghq.com
+DOMAIN,install.datadoghq.com
+DOMAIN,keys.datadoghq.com
+DOMAIN,windows-agent.datadoghq.com
+DOMAIN,yum.datadoghq.com

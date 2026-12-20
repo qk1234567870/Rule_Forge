@@ -1,0 +1,6 @@
+host,vke.ap-southeast-1.volcengineapi.com,proxy
+host,vke.ap-southeast-3.volcengineapi.com,proxy
+host,vke.cn-beijing.volcengineapi.com,proxy
+host,vke.cn-guangzhou.volcengineapi.com,proxy
+host,vke.cn-hongkong.volcengineapi.com,proxy
+host,vke.cn-shanghai.volcengineapi.com,proxy

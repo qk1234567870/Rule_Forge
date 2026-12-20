@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.koyanet.lv",
+        "ftp.linux.edu.lv",
+        "mirror.cloudhosting.lv",
+        "mirror.veesp.com"
+      ]
+    }
+  ]
+}

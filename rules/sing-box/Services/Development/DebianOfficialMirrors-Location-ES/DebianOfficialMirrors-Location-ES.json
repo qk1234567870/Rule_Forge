@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "debian.grn.cat",
+        "debian.redimadrid.es",
+        "debian.redparra.com",
+        "ftp.caliu.cat",
+        "ftp.cica.es",
+        "ftp.udc.es",
+        "mirror.raiolanetworks.com",
+        "repo.ifca.es",
+        "softlibre.unizar.es"
+      ]
+    }
+  ]
+}

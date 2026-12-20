@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "cran.mirror.rafal.ca",
+        "mirror.csclub.uwaterloo.ca",
+        "muug.ca"
+      ]
+    }
+  ]
+}

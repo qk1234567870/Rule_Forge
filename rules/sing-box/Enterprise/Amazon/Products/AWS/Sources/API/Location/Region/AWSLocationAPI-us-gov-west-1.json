@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "geofencing.geo-fips.us-gov-west-1.amazonaws.com",
+        "geofencing.geo.us-gov-west-1.amazonaws.com",
+        "maps.geo-fips.us-gov-west-1.amazonaws.com",
+        "maps.geo.us-gov-west-1.amazonaws.com",
+        "metadata.geo-fips.us-gov-west-1.amazonaws.com",
+        "metadata.geo.us-gov-west-1.amazonaws.com",
+        "places.geo-fips.us-gov-west-1.amazonaws.com",
+        "places.geo.us-gov-west-1.amazonaws.com",
+        "routes.geo-fips.us-gov-west-1.amazonaws.com",
+        "routes.geo.us-gov-west-1.amazonaws.com",
+        "tracking.geo-fips.us-gov-west-1.amazonaws.com",
+        "tracking.geo.us-gov-west-1.amazonaws.com"
+      ]
+    }
+  ]
+}

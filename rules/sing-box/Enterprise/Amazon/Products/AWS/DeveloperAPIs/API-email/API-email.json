@@ -1,0 +1,52 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "email-fips.ca-central-1.amazonaws.com",
+        "email-fips.us-east-1.amazonaws.com",
+        "email-fips.us-east-2.amazonaws.com",
+        "email-fips.us-gov-east-1.amazonaws.com",
+        "email-fips.us-gov-west-1.amazonaws.com",
+        "email-fips.us-west-1.amazonaws.com",
+        "email-fips.us-west-2.amazonaws.com",
+        "email.af-south-1.amazonaws.com",
+        "email.ap-east-2.amazonaws.com",
+        "email.ap-northeast-1.amazonaws.com",
+        "email.ap-northeast-2.amazonaws.com",
+        "email.ap-northeast-3.amazonaws.com",
+        "email.ap-south-1.amazonaws.com",
+        "email.ap-south-2.amazonaws.com",
+        "email.ap-southeast-1.amazonaws.com",
+        "email.ap-southeast-2.amazonaws.com",
+        "email.ap-southeast-3.amazonaws.com",
+        "email.ap-southeast-4.amazonaws.com",
+        "email.ap-southeast-5.amazonaws.com",
+        "email.ap-southeast-6.amazonaws.com",
+        "email.ap-southeast-7.amazonaws.com",
+        "email.ca-central-1.amazonaws.com",
+        "email.ca-west-1.amazonaws.com",
+        "email.eu-central-1.amazonaws.com",
+        "email.eu-central-2.amazonaws.com",
+        "email.eu-north-1.amazonaws.com",
+        "email.eu-south-1.amazonaws.com",
+        "email.eu-south-2.amazonaws.com",
+        "email.eu-west-1.amazonaws.com",
+        "email.eu-west-2.amazonaws.com",
+        "email.eu-west-3.amazonaws.com",
+        "email.eusc-de-east-1.amazonaws.eu",
+        "email.il-central-1.amazonaws.com",
+        "email.me-central-1.amazonaws.com",
+        "email.me-south-1.amazonaws.com",
+        "email.mx-central-1.amazonaws.com",
+        "email.sa-east-1.amazonaws.com",
+        "email.us-east-1.amazonaws.com",
+        "email.us-east-2.amazonaws.com",
+        "email.us-gov-east-1.amazonaws.com",
+        "email.us-gov-west-1.amazonaws.com",
+        "email.us-west-1.amazonaws.com",
+        "email.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

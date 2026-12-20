@@ -1,0 +1,39 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "api.access.redhat.com",
+        "cert-api.access.redhat.com",
+        "quay.io",
+        "registry.redhat.io"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "appdomain.cloud",
+        "bluemix.com",
+        "bluemix.net",
+        "consul.io",
+        "hashicorp.com",
+        "ibm",
+        "ibm.com",
+        "ibm.eu",
+        "ibm.net",
+        "ibm.us",
+        "nomadproject.io",
+        "packer.io",
+        "redhat.com",
+        "redhat.org",
+        "s-bluemix.net",
+        "s81c.com",
+        "terraform.io",
+        "vagrantcloud.com",
+        "vagrantup.com",
+        "vaultproject.io",
+        "weather",
+        "weatherchannel"
+      ]
+    }
+  ]
+}

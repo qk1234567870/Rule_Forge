@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "geofencing.geo-fips.us-gov-west-1.amazonaws.com",
+        "geofencing.geo.ap-northeast-1.amazonaws.com",
+        "geofencing.geo.ap-south-1.amazonaws.com",
+        "geofencing.geo.ap-southeast-1.amazonaws.com",
+        "geofencing.geo.ap-southeast-2.amazonaws.com",
+        "geofencing.geo.ap-southeast-5.amazonaws.com",
+        "geofencing.geo.ca-central-1.amazonaws.com",
+        "geofencing.geo.eu-central-1.amazonaws.com",
+        "geofencing.geo.eu-north-1.amazonaws.com",
+        "geofencing.geo.eu-south-2.amazonaws.com",
+        "geofencing.geo.eu-west-1.amazonaws.com",
+        "geofencing.geo.eu-west-2.amazonaws.com",
+        "geofencing.geo.sa-east-1.amazonaws.com",
+        "geofencing.geo.us-east-1.amazonaws.com",
+        "geofencing.geo.us-east-2.amazonaws.com",
+        "geofencing.geo.us-gov-west-1.amazonaws.com",
+        "geofencing.geo.us-west-2.amazonaws.com"
+      ]
+    }
+  ]
+}

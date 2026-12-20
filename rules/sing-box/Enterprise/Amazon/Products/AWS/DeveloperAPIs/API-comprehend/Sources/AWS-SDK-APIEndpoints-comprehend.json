@@ -1,0 +1,45 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "comprehend-fips.ca-central-1.amazonaws.com",
+        "comprehend-fips.ca-central-1.api.aws",
+        "comprehend-fips.us-east-1.amazonaws.com",
+        "comprehend-fips.us-east-1.api.aws",
+        "comprehend-fips.us-east-2.amazonaws.com",
+        "comprehend-fips.us-east-2.api.aws",
+        "comprehend-fips.us-gov-west-1.amazonaws.com",
+        "comprehend-fips.us-gov-west-1.api.aws",
+        "comprehend-fips.us-west-2.amazonaws.com",
+        "comprehend-fips.us-west-2.api.aws",
+        "comprehend.ap-northeast-1.amazonaws.com",
+        "comprehend.ap-northeast-1.api.aws",
+        "comprehend.ap-northeast-2.amazonaws.com",
+        "comprehend.ap-northeast-2.api.aws",
+        "comprehend.ap-south-1.amazonaws.com",
+        "comprehend.ap-south-1.api.aws",
+        "comprehend.ap-southeast-1.amazonaws.com",
+        "comprehend.ap-southeast-1.api.aws",
+        "comprehend.ap-southeast-2.amazonaws.com",
+        "comprehend.ap-southeast-2.api.aws",
+        "comprehend.ca-central-1.amazonaws.com",
+        "comprehend.ca-central-1.api.aws",
+        "comprehend.eu-central-1.amazonaws.com",
+        "comprehend.eu-central-1.api.aws",
+        "comprehend.eu-west-1.amazonaws.com",
+        "comprehend.eu-west-1.api.aws",
+        "comprehend.eu-west-2.amazonaws.com",
+        "comprehend.eu-west-2.api.aws",
+        "comprehend.us-east-1.amazonaws.com",
+        "comprehend.us-east-1.api.aws",
+        "comprehend.us-east-2.amazonaws.com",
+        "comprehend.us-east-2.api.aws",
+        "comprehend.us-gov-west-1.amazonaws.com",
+        "comprehend.us-gov-west-1.api.aws",
+        "comprehend.us-west-2.amazonaws.com",
+        "comprehend.us-west-2.api.aws"
+      ]
+    }
+  ]
+}

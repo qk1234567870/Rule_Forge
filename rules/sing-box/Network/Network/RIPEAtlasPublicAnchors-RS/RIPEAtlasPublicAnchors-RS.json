@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "rs-beg-as13004.anchors.atlas.ripe.net",
+        "rs-beg-as51859.anchors.atlas.ripe.net",
+        "rs-ini-as13303.anchors.atlas.ripe.net"
+      ]
+    }
+  ]
+}

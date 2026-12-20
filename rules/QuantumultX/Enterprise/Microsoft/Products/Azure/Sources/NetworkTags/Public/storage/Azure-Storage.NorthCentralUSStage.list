@@ -1,0 +1,7 @@
+ip-cidr,168.62.96.192/29,proxy
+ip-cidr,168.62.96.200/30,proxy
+ip-cidr,168.62.96.204/32,proxy
+ip-cidr,168.62.96.206/31,proxy
+ip-cidr,168.62.96.208/32,proxy
+ip-cidr,168.62.96.212/30,proxy
+ip-cidr,168.62.96.216/29,proxy

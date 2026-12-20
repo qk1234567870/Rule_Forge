@@ -1,0 +1,46 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "account.jetbrains.com",
+        "api.jetbrains.ai",
+        "data.services.jetbrains.com",
+        "download.jetbrains.com",
+        "downloads.marketplace.jetbrains.com",
+        "jetbrains.com",
+        "plugins.jetbrains.com",
+        "resources.jetbrains.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "cdn.jetbrains.com",
+        "datalore.io",
+        "grazie.ai",
+        "grazie.aws.intellij.net",
+        "intellij.com",
+        "intellij.net",
+        "intellij.org",
+        "jb.gg",
+        "jetbrains.ai",
+        "jetbrains.cloud",
+        "jetbrains.com",
+        "jetbrains.com.cn",
+        "jetbrains.dev",
+        "jetbrains.net",
+        "jetbrains.org",
+        "jetbrains.ru",
+        "jetbrains.space",
+        "jetbrains.team",
+        "kotl.in",
+        "kotlinconf.com",
+        "kotlinlang.org",
+        "ktor.io",
+        "myjetbrains.com",
+        "talkingkotlin.com",
+        "youtrack.cloud"
+      ]
+    }
+  ]
+}
